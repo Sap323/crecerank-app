@@ -1,0 +1,377 @@
+.post-reg-onboarding [data-hidescroll]::-webkit-scrollbar {
+  display: none;
+}
+
+.post-reg-onboarding [data-hidescroll] {
+  scrollbar-width: none;
+}
+
+@keyframes crBar1 {
+  0%,
+  4% {
+    width: 10%;
+  }
+  30%,
+  100% {
+    width: 100%;
+  }
+}
+
+@keyframes crChk1 {
+  0%,
+  30% {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+  36%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes crRing {
+  0%,
+  8% {
+    stroke-dashoffset: 138;
+  }
+  55%,
+  100% {
+    stroke-dashoffset: 60.8;
+  }
+}
+
+@keyframes crNum {
+  0%,
+  22% {
+    opacity: 0;
+  }
+  46%,
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes crTaskOn1 {
+  0%,
+  14% {
+    opacity: 0;
+  }
+  20%,
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes crTaskOn2 {
+  0%,
+  40% {
+    opacity: 0;
+  }
+  46%,
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes crTaskOn3 {
+  0%,
+  66% {
+    opacity: 0;
+  }
+  72%,
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes crProg {
+  0%,
+  14% {
+    width: 10%;
+  }
+  20%,
+  40% {
+    width: 40%;
+  }
+  46%,
+  66% {
+    width: 70%;
+  }
+  72%,
+  100% {
+    width: 100%;
+  }
+}
+
+@keyframes o2Row1 {
+  0%,
+  4% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  10%,
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes o2Row2 {
+  0%,
+  18% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  24%,
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes o2Row3 {
+  0%,
+  32% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  38%,
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes o2Row4 {
+  0%,
+  46% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  52%,
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes o2Chk1 {
+  0%,
+  12% {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+  17%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes o2Chk2 {
+  0%,
+  26% {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+  31%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes o2Chk3 {
+  0%,
+  40% {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+  45%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes o2Chk4 {
+  0%,
+  54% {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+  59%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes o2Caret {
+  0%,
+  45% {
+    opacity: 1;
+  }
+  50%,
+  95% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes o2Str1 {
+  0%,
+  20% {
+    width: 0;
+  }
+  26%,
+  100% {
+    width: 100%;
+  }
+}
+
+@keyframes o2Str2 {
+  0%,
+  46% {
+    width: 0;
+  }
+  52%,
+  100% {
+    width: 100%;
+  }
+}
+
+@keyframes o2Str3 {
+  0%,
+  72% {
+    width: 0;
+  }
+  78%,
+  100% {
+    width: 100%;
+  }
+}
+
+@keyframes o2Badge {
+  0%,
+  80% {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+  86%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes o2Float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes o2Glow {
+  0%,
+  100% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 0.8;
+  }
+}
+
+.post-reg-onboarding .anim-crBar1 {
+  animation: crBar1 5s infinite;
+}
+
+.post-reg-onboarding .anim-crRing {
+  animation: crRing 5s infinite;
+}
+
+.post-reg-onboarding .anim-crNum {
+  animation: crNum 5s infinite;
+}
+
+.post-reg-onboarding .anim-crTaskOn1 {
+  animation: crTaskOn1 5s infinite;
+}
+
+.post-reg-onboarding .anim-crTaskOn2 {
+  animation: crTaskOn2 5s infinite;
+}
+
+.post-reg-onboarding .anim-crTaskOn3 {
+  animation: crTaskOn3 5s infinite;
+}
+
+.post-reg-onboarding .anim-crProg {
+  animation: crProg 5s infinite;
+}
+
+.post-reg-onboarding .anim-o2Row1 {
+  animation: o2Row1 5s infinite;
+}
+
+.post-reg-onboarding .anim-o2Row2 {
+  animation: o2Row2 5s infinite;
+}
+
+.post-reg-onboarding .anim-o2Row3 {
+  animation: o2Row3 5s infinite;
+}
+
+.post-reg-onboarding .anim-o2Row4 {
+  animation: o2Row4 5s infinite;
+}
+
+.post-reg-onboarding .anim-o2Chk1 {
+  animation: o2Chk1 5s infinite;
+}
+
+.post-reg-onboarding .anim-o2Chk2 {
+  animation: o2Chk2 5s infinite;
+}
+
+.post-reg-onboarding .anim-o2Chk3 {
+  animation: o2Chk3 5s infinite;
+}
+
+.post-reg-onboarding .anim-o2Chk4 {
+  animation: o2Chk4 5s infinite;
+}
+
+.post-reg-onboarding .anim-o2Caret {
+  animation: o2Caret 1s infinite;
+}
+
+.post-reg-onboarding .anim-o2Str1 {
+  animation: o2Str1 5s infinite;
+}
+
+.post-reg-onboarding .anim-o2Str2 {
+  animation: o2Str2 5s infinite;
+}
+
+.post-reg-onboarding .anim-o2Str3 {
+  animation: o2Str3 5s infinite;
+}
+
+.post-reg-onboarding .anim-o2Badge {
+  animation: o2Badge 5s infinite;
+}
+
+.post-reg-onboarding .anim-o2Float {
+  animation: o2Float 4s ease-in-out infinite;
+}
+
+.post-reg-onboarding .anim-o2Glow {
+  animation: o2Glow 4s ease-in-out infinite;
+}

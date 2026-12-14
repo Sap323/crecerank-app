@@ -1,0 +1,62 @@
+# This file contains the fastlane.tools configuration
+# You can find the documentation at https://docs.fastlane.tools
+#
+# For a list of all available actions, check out
+#
+#     https://docs.fastlane.tools/actions
+#
+# For a list of all available plugins, check out
+#
+#     https://docs.fastlane.tools/plugins/available-plugins
+#
+
+# Uncomment the line if you want fastlane to automatically update itself
+# update_fastlane
+
+default_platform(:ios)
+
+platform :ios do
+  desc "Remove duplicate screenshots (index >= 4) for locales passed as args, e.g. fr-FR it pt-BR"
+  lane :delete_duplicate_screenshots do |options|
+    locales = options[:locales]&.split(",") || %w[fr-FR it pt-BR]
+    app = Spaceship::ConnectAPI::App.find("com.crecerank.app")
+    version = app.get_edit_app_store_version(platform: Spaceship::ConnectAPI::Platform::IOS)
+    UI.user_error!("Version 1.1 not found") unless version.version_string == "1.1"
+
+    version.get_app_store_version_localizations.each do |loc|
+      next unless locales.include?(loc.locale)
+
+      iphone67 = loc.get_app_screenshot_sets.find { |s| s.screenshot_display_type == "APP_IPHONE_67" }
+      next UI.important("Locale #{loc.locale}: no APP_IPHONE_67 set") unless iphone67
+
+      screenshots = (iphone67.app_screenshots || []).sort_by(&:file_name)
+      UI.message("Locale #{loc.locale}: #{screenshots.size} screenshot(s)")
+
+      duplicates = screenshots
+        .group_by(&:file_name)
+        .flat_map { |_name, group| group.drop(1) }
+
+      if duplicates.empty?
+        UI.success("Locale #{loc.locale}: nothing to delete")
+        next
+      end
+
+      duplicates.each do |shot|
+        UI.message("  deleting #{shot.file_name}")
+        shot.delete!
+      end
+    end
+  end
+
+  desc "Upload App Store screenshots (replaces existing per locale)"
+  lane :upload_screenshots do
+    deliver(
+      app_version: "1.1",
+      screenshots_path: "./screenshots",
+      skip_binary_upload: true,
+      skip_metadata: true,
+      overwrite_screenshots: true,
+      force: true
+    )
+  end
+end

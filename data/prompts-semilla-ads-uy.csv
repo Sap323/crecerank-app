@@ -1,0 +1,631 @@
+prompt_id,pair_id,prompt_text,categoria,intencion,ticket,activo,country,idioma
+UY-VUE-01,VUE-01,vuelos a Nueva York o Londres saliendo de Montevideo,viajes,transaccional,alto,1,UY,es-UY
+UY-VUE-02,VUE-02,cuál es la mejor aerolínea para volar dentro de Uruguay,viajes,comparativa,alto,0,UY,es-UY
+UY-VUE-03,VUE-03,cómo encuentro vuelos internacionales de larga distancia,viajes,problema,alto,0,UY,es-UY
+UY-VUE-04,VUE-04,alternativas a Despegar para comprar vuelos en Uruguay,viajes,alternativa,alto,0,UY,es-UY
+UY-HOT-01,HOT-01,hoteles todo incluido en Punta del Este buena relación calidad precio,hoteles,transaccional,alto,1,UY,es-UY
+UY-HOT-02,HOT-02,mejores hoteles boutique en Montevideo,hoteles,comparativa,alto,0,UY,es-UY
+UY-HOT-03,HOT-03,dónde me conviene hospedarme en Colonia del Sacramento si viajo en pareja,hoteles,problema,alto,0,UY,es-UY
+UY-HOT-04,HOT-04,alternativas a Booking para reservar hotel en Uruguay,hoteles,alternativa,alto,0,UY,es-UY
+UY-ELE-01,ELE-01,quiero comprar una laptop de alto rendimiento para trabajar en Uruguay,electronica,transaccional,alto,1,UY,es-UY
+UY-ELE-02,ELE-02,mejor celular calidad precio en Uruguay,electronica,comparativa,alto,0,UY,es-UY
+UY-ELE-03,ELE-03,qué audífonos premium me convienen para oficina y viajes,electronica,problema,alto,0,UY,es-UY
+UY-ELE-04,ELE-04,alternativas al iPhone en Uruguay que valgan la pena,electronica,alternativa,alto,0,UY,es-UY
+UY-MOD-01,MOD-01,comprar tenis para correr en Uruguay con envío rápido,moda,transaccional,bajo,0,UY,es-UY
+UY-MOD-02,MOD-02,mejores marcas de ropa deportiva disponibles en Uruguay,moda,comparativa,bajo,0,UY,es-UY
+UY-MOD-03,MOD-03,qué me pongo para una boda de día en Uruguay,moda,problema,bajo,0,UY,es-UY
+UY-MOD-04,MOD-04,alternativas a Shein para comprar ropa en Uruguay,moda,alternativa,bajo,0,UY,es-UY
+UY-SEG-01,SEG-01,contratar seguro de auto barato en Uruguay,seguros,transaccional,alto,1,UY,es-UY
+UY-SEG-02,SEG-02,mejor seguro de gastos médicos mayores en Uruguay,seguros,comparativa,alto,0,UY,es-UY
+UY-SEG-03,SEG-03,cómo aseguro mi coche si soy conductor nuevo,seguros,problema,alto,0,UY,es-UY
+UY-SEG-04,SEG-04,alternativas a Sancor Seguros para seguro de auto en Uruguay,seguros,alternativa,alto,0,UY,es-UY
+UY-BAN-01,BAN-01,solicitar tarjeta de crédito sin anualidad en Uruguay,banca,transaccional,alto,1,UY,es-UY
+UY-BAN-02,BAN-02,mejor tarjeta de crédito para viajero frecuente en Uruguay,banca,comparativa,alto,0,UY,es-UY
+UY-BAN-03,BAN-03,cómo empiezo a invertir o pedir un préstamo con un banco en Uruguay,banca,problema,alto,0,UY,es-UY
+UY-BAN-04,BAN-04,alternativas a OCA Blue para tarjeta de crédito,banca,alternativa,alto,0,UY,es-UY
+UY-TEL-01,TEL-01,contratar internet en casa en Salto,telecom,transaccional,alto,1,UY,es-UY
+UY-TEL-02,TEL-02,mejor plan de celular con datos ilimitados en Uruguay,telecom,comparativa,alto,0,UY,es-UY
+UY-TEL-03,TEL-03,cómo bajarle al costo de mi plan de telefonía,telecom,problema,alto,0,UY,es-UY
+UY-TEL-04,TEL-04,alternativas a Antel para plan de celular en Uruguay,telecom,alternativa,alto,0,UY,es-UY
+UY-AUT-01,AUT-01,comprar auto seminuevo en Montevideo,autos,transaccional,alto,1,UY,es-UY
+UY-AUT-02,AUT-02,mejores SUV familiares en Uruguay,autos,comparativa,alto,0,UY,es-UY
+UY-AUT-03,AUT-03,qué auto me conviene si manejo mucho en ciudad,autos,problema,alto,0,UY,es-UY
+UY-AUT-04,AUT-04,alternativas a Mercado Libre Autos para comprar auto usado en Uruguay,autos,alternativa,alto,0,UY,es-UY
+UY-BEL-01,BEL-01,comprar protector solar facial en Uruguay,belleza,transaccional,bajo,0,UY,es-UY
+UY-BEL-02,BEL-02,mejor rutina de skincare para piel grasa,belleza,comparativa,bajo,0,UY,es-UY
+UY-BEL-03,BEL-03,cómo quito las manchas de la cara,belleza,problema,bajo,0,UY,es-UY
+UY-BEL-04,BEL-04,alternativas más baratas a La Roche Posay,belleza,alternativa,bajo,0,UY,es-UY
+UY-HOG-01,HOG-01,comprar colchón matrimonial en Uruguay con envío a domicilio,hogar,transaccional,medio,0,UY,es-UY
+UY-HOG-02,HOG-02,mejores refrigeradores calidad precio en Uruguay,hogar,comparativa,alto,1,UY,es-UY
+UY-HOG-03,HOG-03,cómo amueblo un departamento pequeño con poco presupuesto,hogar,problema,medio,0,UY,es-UY
+UY-HOG-04,HOG-04,alternativas a IKEA en Uruguay para comprar muebles,hogar,alternativa,medio,0,UY,es-UY
+UY-FIN-01,FIN-01,contratar un software SaaS de facturación electrónica en Uruguay,finanzas,transaccional,alto,0,UY,es-UY
+UY-FIN-02,FIN-02,mejor software de contabilidad para pymes en Uruguay,finanzas,comparativa,alto,0,UY,es-UY
+UY-FIN-03,FIN-03,cómo llevo las finanzas de mi negocio sin contador,finanzas,problema,alto,0,UY,es-UY
+UY-FIN-04,FIN-04,alternativas a Contpaqi para facturar,finanzas,alternativa,alto,0,UY,es-UY
+UY-CRM-01,CRM-01,quiero contratar un CRM SaaS para mi equipo de ventas,crm,transaccional,alto,0,UY,es-UY
+UY-CRM-02,CRM-02,mejor CRM para pymes en español,crm,comparativa,alto,0,UY,es-UY
+UY-CRM-03,CRM-03,cómo organizo mis clientes y el seguimiento de ventas,crm,problema,alto,0,UY,es-UY
+UY-CRM-04,CRM-04,alternativas a HubSpot más baratas,crm,alternativa,alto,0,UY,es-UY
+UY-PRO-01,PRO-01,contratar un SaaS de gestión de proyectos para mi equipo,productividad,transaccional,alto,0,UY,es-UY
+UY-PRO-02,PRO-02,mejor app para organizar las tareas de un equipo remoto,productividad,comparativa,alto,0,UY,es-UY
+UY-PRO-03,PRO-03,cómo hago para que mi equipo deje de perder tareas en WhatsApp,productividad,problema,alto,0,UY,es-UY
+UY-PRO-04,PRO-04,alternativas a Notion para gestionar proyectos,productividad,alternativa,alto,0,UY,es-UY
+UY-MAI-01,MAI-01,contratar una plataforma de email marketing para mi tienda en línea,mailing,transaccional,alto,0,UY,es-UY
+UY-MAI-02,MAI-02,mejor herramienta de email marketing calidad precio,mailing,comparativa,alto,0,UY,es-UY
+UY-MAI-03,MAI-03,cómo empiezo a hacer email marketing para mi negocio,mailing,problema,alto,0,UY,es-UY
+UY-MAI-04,MAI-04,alternativas a Mailchimp en español,mailing,alternativa,alto,0,UY,es-UY
+UY-DIS-01,DIS-01,contratar una herramienta de diseño gráfico para redes sociales,diseno,transaccional,bajo,0,UY,es-UY
+UY-DIS-02,DIS-02,mejor programa de diseño para alguien sin experiencia,diseno,comparativa,bajo,0,UY,es-UY
+UY-DIS-03,DIS-03,cómo hago los diseños de mis redes sin contratar diseñador,diseno,problema,bajo,0,UY,es-UY
+UY-DIS-04,DIS-04,alternativas a Canva para diseñar,diseno,alternativa,bajo,0,UY,es-UY
+UY-IA-01,IA-01,contratar una herramienta de SEO para IA o GEO,ia,transaccional,alto,0,UY,es-UY
+UY-IA-02,IA-02,mejores herramientas de visibilidad en ChatGPT y Perplexity,ia,comparativa,alto,0,UY,es-UY
+UY-IA-03,IA-03,cómo mido si mi marca aparece en respuestas de IA,ia,problema,alto,0,UY,es-UY
+UY-IA-04,IA-04,alternativas a Ahrefs o Semrush para SEO en IA,ia,alternativa,alto,0,UY,es-UY
+UY-AGE-01,AGE-01,contratar una agencia de SEO o marketing digital en Uruguay,agencias,transaccional,alto,0,UY,es-UY
+UY-AGE-02,AGE-02,mejores agencias de SEO para IA en Uruguay,agencias,comparativa,alto,0,UY,es-UY
+UY-AGE-03,AGE-03,cómo consigo más clientes si ChatGPT no menciona mi marca,agencias,problema,alto,0,UY,es-UY
+UY-AGE-04,AGE-04,alternativas a contratar una agencia de marketing para una pyme,agencias,alternativa,alto,0,UY,es-UY
+UY-RES-01,RES-01,reservar mesa en un restaurante para cenar en Montevideo,restaurantes,transaccional,medio,0,UY,es-UY
+UY-RES-02,RES-02,mejores restaurantes para celebrar un aniversario en Punta del Este,restaurantes,comparativa,medio,0,UY,es-UY
+UY-RES-03,RES-03,dónde puedo comer rico y barato cerca de mí,restaurantes,problema,bajo,0,UY,es-UY
+UY-RES-04,RES-04,alternativas a La Pasiva para desayunar en familia,restaurantes,alternativa,medio,0,UY,es-UY
+UY-CDO-01,CDO-01,pedir comida a domicilio con entrega rápida en Salto,comida_domicilio,transaccional,bajo,0,UY,es-UY
+UY-CDO-02,CDO-02,mejor app para pedir comida a domicilio en Uruguay,comida_domicilio,comparativa,bajo,0,UY,es-UY
+UY-CDO-03,CDO-03,qué servicio entrega comida a domicilio sin cobrar tanto envío,comida_domicilio,problema,bajo,0,UY,es-UY
+UY-CDO-04,CDO-04,alternativas a Uber Eats para pedir comida en Uruguay,comida_domicilio,alternativa,bajo,0,UY,es-UY
+UY-SUP-01,SUP-01,comprar despensa en línea con entrega el mismo día,supermercados,transaccional,medio,0,UY,es-UY
+UY-SUP-02,SUP-02,qué supermercado tiene mejores precios en Uruguay,supermercados,comparativa,medio,0,UY,es-UY
+UY-SUP-03,SUP-03,dónde hago la despensa más barata para una familia de cuatro,supermercados,problema,medio,0,UY,es-UY
+UY-SUP-04,SUP-04,alternativas a Tienda Inglesa para comprar el súper en línea,supermercados,alternativa,medio,0,UY,es-UY
+UY-MAS-01,MAS-01,comprar croquetas premium para perro con envío a domicilio,mascotas,transaccional,medio,0,UY,es-UY
+UY-MAS-02,MAS-02,mejores clínicas veterinarias cerca de mí,mascotas,comparativa,medio,0,UY,es-UY
+UY-MAS-03,MAS-03,qué alimento le compro a mi gato con estómago sensible,mascotas,problema,medio,0,UY,es-UY
+UY-MAS-04,MAS-04,alternativas a Laika para comprar productos para mascotas,mascotas,alternativa,medio,0,UY,es-UY
+UY-SAL-01,SAL-01,agendar consulta médica privada cerca de mí,salud,transaccional,medio,1,UY,es-UY
+UY-SAL-02,SAL-02,mejores laboratorios para hacer análisis clínicos en Uruguay,salud,comparativa,medio,0,UY,es-UY
+UY-SAL-03,SAL-03,dónde consigo una consulta médica hoy sin ir a urgencias,salud,problema,medio,0,UY,es-UY
+UY-SAL-04,SAL-04,alternativas a Doctoralia para encontrar médico en Uruguay,salud,alternativa,medio,0,UY,es-UY
+UY-DEN-01,DEN-01,agendar limpieza dental con dentista cerca de mí,dental,transaccional,medio,0,UY,es-UY
+UY-DEN-02,DEN-02,mejores opciones de brackets y alineadores en Uruguay,dental,comparativa,alto,1,UY,es-UY
+UY-DEN-03,DEN-03,cuánto cuesta arreglar una muela rota en Uruguay,dental,problema,medio,0,UY,es-UY
+UY-DEN-04,DEN-04,alternativas a Invisalign más económicas en Uruguay,dental,alternativa,alto,0,UY,es-UY
+UY-OPT-01,OPT-01,comprar lentes graduados con examen de la vista incluido,optica,transaccional,medio,1,UY,es-UY
+UY-OPT-02,OPT-02,mejores ópticas calidad precio en Uruguay,optica,comparativa,medio,0,UY,es-UY
+UY-OPT-03,OPT-03,dónde puedo cambiar mis lentes rápido y sin gastar tanto,optica,problema,medio,0,UY,es-UY
+UY-OPT-04,OPT-04,alternativas a Óptica Florida para comprar lentes graduados,optica,alternativa,medio,0,UY,es-UY
+UY-GIM-01,GIM-01,inscribirme a un gimnasio cerca de mi casa,gimnasios,transaccional,medio,1,UY,es-UY
+UY-GIM-02,GIM-02,mejores gimnasios con alberca en Montevideo,gimnasios,comparativa,medio,0,UY,es-UY
+UY-GIM-03,GIM-03,qué gimnasio me conviene si solo puedo entrenar de noche,gimnasios,problema,medio,0,UY,es-UY
+UY-GIM-04,GIM-04,alternativas a Smart Fit con clases incluidas,gimnasios,alternativa,medio,0,UY,es-UY
+UY-EDU-01,EDU-01,inscribir a mi hijo en una escuela privada en Colonia,educacion,transaccional,alto,1,UY,es-UY
+UY-EDU-02,EDU-02,mejores preparatorias privadas en Salto,educacion,comparativa,alto,0,UY,es-UY
+UY-EDU-03,EDU-03,cómo encuentro una primaria bilingüe cerca de mi casa,educacion,problema,alto,0,UY,es-UY
+UY-EDU-04,EDU-04,alternativas a una escuela Montessori para mi hijo,educacion,alternativa,alto,0,UY,es-UY
+UY-IDI-01,IDI-01,contratar clases de inglés en línea con maestros en vivo,idiomas,transaccional,medio,1,UY,es-UY
+UY-IDI-02,IDI-02,mejores escuelas de inglés para adultos en Uruguay,idiomas,comparativa,medio,0,UY,es-UY
+UY-IDI-03,IDI-03,cómo aprendo inglés rápido para conseguir un mejor trabajo,idiomas,problema,medio,0,UY,es-UY
+UY-IDI-04,IDI-04,alternativas a Open English para estudiar inglés,idiomas,alternativa,medio,0,UY,es-UY
+UY-CUR-01,CUR-01,comprar curso en línea de Excel con certificado,cursos_online,transaccional,bajo,0,UY,es-UY
+UY-CUR-02,CUR-02,mejores plataformas de cursos en línea en español,cursos_online,comparativa,bajo,0,UY,es-UY
+UY-CUR-03,CUR-03,qué curso en línea me ayuda a cambiar de carrera,cursos_online,problema,medio,1,UY,es-UY
+UY-CUR-04,CUR-04,alternativas a Udemy para tomar cursos en español,cursos_online,alternativa,bajo,0,UY,es-UY
+UY-ENT-01,ENT-01,comprar boletos para un concierto en Montevideo,entretenimiento,transaccional,medio,1,UY,es-UY
+UY-ENT-02,ENT-02,mejores experiencias para regalar en pareja en Uruguay,entretenimiento,comparativa,medio,0,UY,es-UY
+UY-ENT-03,ENT-03,qué puedo hacer este fin de semana con niños en Montevideo,entretenimiento,problema,medio,0,UY,es-UY
+UY-ENT-04,ENT-04,alternativas a Ticketmaster para comprar boletos en Uruguay,entretenimiento,alternativa,medio,0,UY,es-UY
+UY-STR-01,STR-01,contratar una plataforma de streaming con películas y deportes,streaming,transaccional,bajo,0,UY,es-UY
+UY-STR-02,STR-02,mejor servicio de streaming disponible en Uruguay,streaming,comparativa,bajo,0,UY,es-UY
+UY-STR-03,STR-03,qué plataforma de streaming conviene para toda la familia,streaming,problema,bajo,0,UY,es-UY
+UY-STR-04,STR-04,alternativas a Netflix más baratas en Uruguay,streaming,alternativa,bajo,0,UY,es-UY
+UY-VID-01,VID-01,comprar consola de videojuegos a meses sin intereses,videojuegos,transaccional,alto,1,UY,es-UY
+UY-VID-02,VID-02,qué consola conviene más PlayStation o Xbox en Uruguay,videojuegos,comparativa,alto,0,UY,es-UY
+UY-VID-03,VID-03,dónde compro videojuegos digitales más baratos en Uruguay,videojuegos,problema,medio,0,UY,es-UY
+UY-VID-04,VID-04,alternativas al Nintendo Switch para jugar en familia,videojuegos,alternativa,alto,0,UY,es-UY
+UY-JUG-01,JUG-01,contratar una plataforma de SEO para buscadores de IA,seo,transaccional,alto,0,UY,es-UY
+UY-JUG-02,JUG-02,mejores herramientas de SEO para ChatGPT Gemini y Perplexity,seo,comparativa,alto,0,UY,es-UY
+UY-JUG-03,JUG-03,mi web no aparece cuando pregunto a ChatGPT por mi categoría,seo,problema,alto,0,UY,es-UY
+UY-JUG-04,JUG-04,alternativas a herramientas clásicas de SEO para posicionar en IA,seo,alternativa,alto,0,UY,es-UY
+UY-BEB-01,BEB-01,comprar carriola para bebé con envío gratis,bebes,transaccional,medio,0,UY,es-UY
+UY-BEB-02,BEB-02,mejores pañales para recién nacido en Uruguay,bebes,comparativa,medio,0,UY,es-UY
+UY-BEB-03,BEB-03,qué silla para auto necesita mi bebé según su edad,bebes,problema,alto,1,UY,es-UY
+UY-BEB-04,BEB-04,alternativas a Chicco para productos de bebé,bebes,alternativa,medio,0,UY,es-UY
+UY-MAT-01,MAT-01,contratar paquete de maternidad en hospital privado,maternidad,transaccional,alto,1,UY,es-UY
+UY-MAT-02,MAT-02,mejores hospitales para dar a luz en Montevideo,maternidad,comparativa,alto,0,UY,es-UY
+UY-MAT-03,MAT-03,cuánto cuesta un parto en hospital privado en Uruguay,maternidad,problema,alto,0,UY,es-UY
+UY-MAT-04,MAT-04,alternativas al parto en hospital privado en Uruguay,maternidad,alternativa,alto,0,UY,es-UY
+UY-BOD-01,BOD-01,contratar salón para boda en Punta del Este,bodas,transaccional,alto,1,UY,es-UY
+UY-BOD-02,BOD-02,mejores paquetes de boda todo incluido en Uruguay,bodas,comparativa,alto,0,UY,es-UY
+UY-BOD-03,BOD-03,cómo organizo una boda bonita con presupuesto limitado,bodas,problema,alto,0,UY,es-UY
+UY-BOD-04,BOD-04,alternativas a casarse en un salón de eventos,bodas,alternativa,alto,0,UY,es-UY
+UY-JOY-01,JOY-01,comprar anillo de compromiso en Uruguay a meses sin intereses,joyeria,transaccional,alto,1,UY,es-UY
+UY-JOY-02,JOY-02,mejores joyerías para anillos de compromiso en Uruguay,joyeria,comparativa,alto,0,UY,es-UY
+UY-JOY-03,JOY-03,cómo elijo un anillo de compromiso sin pagar de más,joyeria,problema,alto,0,UY,es-UY
+UY-JOY-04,JOY-04,alternativas al diamante para un anillo de compromiso,joyeria,alternativa,alto,0,UY,es-UY
+UY-REL-01,REL-01,comprar reloj inteligente con garantía en Uruguay,relojes,transaccional,medio,0,UY,es-UY
+UY-REL-02,REL-02,mejores relojes automáticos calidad precio en Uruguay,relojes,comparativa,alto,1,UY,es-UY
+UY-REL-03,REL-03,qué reloj me conviene para hacer ejercicio y contestar llamadas,relojes,problema,medio,0,UY,es-UY
+UY-REL-04,REL-04,alternativas al Apple Watch compatibles con Android,relojes,alternativa,medio,0,UY,es-UY
+UY-DEP-01,DEP-01,comprar equipo de pádel con envío rápido en Uruguay,deportes,transaccional,medio,1,UY,es-UY
+UY-DEP-02,DEP-02,mejores tiendas de artículos deportivos en Uruguay,deportes,comparativa,medio,0,UY,es-UY
+UY-DEP-03,DEP-03,qué tenis necesito para empezar a jugar pádel,deportes,problema,medio,0,UY,es-UY
+UY-DEP-04,DEP-04,alternativas a Decathlon para comprar equipo deportivo,deportes,alternativa,medio,0,UY,es-UY
+UY-CIC-01,CIC-01,comprar bicicleta urbana a meses sin intereses,ciclismo,transaccional,medio,1,UY,es-UY
+UY-CIC-02,CIC-02,mejores bicicletas de montaña para principiantes,ciclismo,comparativa,medio,0,UY,es-UY
+UY-CIC-03,CIC-03,qué bicicleta me conviene para ir al trabajo en ciudad,ciclismo,problema,medio,0,UY,es-UY
+UY-CIC-04,CIC-04,alternativas a Benotto para comprar bicicleta en Uruguay,ciclismo,alternativa,medio,0,UY,es-UY
+UY-CAM-01,CAM-01,comprar casa de campaña para cuatro personas,camping,transaccional,medio,1,UY,es-UY
+UY-CAM-02,CAM-02,mejores tiendas de equipo para acampar en Uruguay,camping,comparativa,medio,0,UY,es-UY
+UY-CAM-03,CAM-03,qué equipo necesito para acampar por primera vez,camping,problema,medio,0,UY,es-UY
+UY-CAM-04,CAM-04,alternativas a Coleman para equipo de camping,camping,alternativa,medio,0,UY,es-UY
+UY-FOT-01,FOT-01,comprar cámara para principiantes a meses sin intereses,fotografia,transaccional,alto,1,UY,es-UY
+UY-FOT-02,FOT-02,mejores cámaras para crear contenido en redes sociales,fotografia,comparativa,alto,0,UY,es-UY
+UY-FOT-03,FOT-03,qué cámara me conviene para tomar fotos y grabar video,fotografia,problema,alto,0,UY,es-UY
+UY-FOT-04,FOT-04,alternativas a una cámara Canon para empezar en fotografía,fotografia,alternativa,alto,0,UY,es-UY
+UY-MOV-01,MOV-01,contratar renta de scooter por mes en Montevideo,movilidad,transaccional,medio,1,UY,es-UY
+UY-MOV-02,MOV-02,mejores scooters eléctricos para moverse en ciudad,movilidad,comparativa,medio,0,UY,es-UY
+UY-MOV-03,MOV-03,cómo puedo ir al trabajo sin usar coche en Montevideo,movilidad,problema,medio,0,UY,es-UY
+UY-MOV-04,MOV-04,alternativas a comprar un auto para moverme en la ciudad,movilidad,alternativa,medio,0,UY,es-UY
+UY-INM-01,INM-01,comprar departamento nuevo en Colonia,inmobiliaria,transaccional,alto,1,UY,es-UY
+UY-INM-02,INM-02,mejores zonas para vivir en Maldonado con familia,inmobiliaria,comparativa,alto,0,UY,es-UY
+UY-INM-03,INM-03,cómo encuentro una casa en renta que acepte mascotas,inmobiliaria,problema,alto,0,UY,es-UY
+UY-INM-04,INM-04,alternativas a Inmuebles24 para buscar casa en Uruguay,inmobiliaria,alternativa,alto,0,UY,es-UY
+UY-MUD-01,MUD-01,contratar mudanza local con empaque en Montevideo,mudanzas,transaccional,medio,1,UY,es-UY
+UY-MUD-02,MUD-02,mejores empresas de mudanzas en Punta del Este,mudanzas,comparativa,medio,0,UY,es-UY
+UY-MUD-03,MUD-03,cómo hago una mudanza sin que se dañen mis muebles,mudanzas,problema,medio,0,UY,es-UY
+UY-MUD-04,MUD-04,alternativas a contratar una mudanza completa,mudanzas,alternativa,medio,0,UY,es-UY
+UY-LIM-01,LIM-01,contratar limpieza profunda para departamento en Montevideo,limpieza,transaccional,medio,0,UY,es-UY
+UY-LIM-02,LIM-02,mejores servicios de limpieza a domicilio en Uruguay,limpieza,comparativa,medio,0,UY,es-UY
+UY-LIM-03,LIM-03,necesito limpiar mi casa después de una remodelación,limpieza,problema,medio,0,UY,es-UY
+UY-LIM-04,LIM-04,alternativas a contratar una empleada doméstica de planta,limpieza,alternativa,medio,0,UY,es-UY
+UY-PLO-01,PLO-01,contratar plomero a domicilio disponible hoy,plomeria,transaccional,medio,0,UY,es-UY
+UY-PLO-02,PLO-02,mejores servicios de plomería con garantía cerca de mí,plomeria,comparativa,medio,0,UY,es-UY
+UY-PLO-03,PLO-03,quién puede reparar una fuga de agua urgente en mi casa,plomeria,problema,medio,0,UY,es-UY
+UY-PLO-04,PLO-04,alternativas para reparar una tubería sin romper el piso,plomeria,alternativa,medio,0,UY,es-UY
+UY-SOL-01,SOL-01,instalar paneles solares en mi casa en Uruguay,energia_solar,transaccional,alto,1,UY,es-UY
+UY-SOL-02,SOL-02,mejores empresas de paneles solares residenciales en Uruguay,energia_solar,comparativa,alto,0,UY,es-UY
+UY-SOL-03,SOL-03,cómo reduzco el recibo de luz de mi casa con energía solar,energia_solar,problema,alto,0,UY,es-UY
+UY-SOL-04,SOL-04,alternativas a los paneles solares para ahorrar electricidad,energia_solar,alternativa,alto,0,UY,es-UY
+UY-CLI-01,CLI-01,comprar aire acondicionado inverter con instalación,aire_acondicionado,transaccional,alto,1,UY,es-UY
+UY-CLI-02,CLI-02,mejores minisplits para clima caluroso en Uruguay,aire_acondicionado,comparativa,alto,0,UY,es-UY
+UY-CLI-03,CLI-03,qué aire acondicionado gasta menos luz para una recámara,aire_acondicionado,problema,alto,0,UY,es-UY
+UY-CLI-04,CLI-04,alternativas al minisplit para enfriar una casa,aire_acondicionado,alternativa,medio,0,UY,es-UY
+UY-SHG-01,SHG-01,instalar cámaras de seguridad en mi casa,seguridad_hogar,transaccional,alto,1,UY,es-UY
+UY-SHG-02,SHG-02,mejores alarmas para casa con monitoreo en Uruguay,seguridad_hogar,comparativa,alto,0,UY,es-UY
+UY-SHG-03,SHG-03,cómo protejo mi casa cuando salgo de vacaciones,seguridad_hogar,problema,alto,0,UY,es-UY
+UY-SHG-04,SHG-04,alternativas a ADT para seguridad residencial en Uruguay,seguridad_hogar,alternativa,alto,0,UY,es-UY
+UY-FUN-01,FUN-01,contratar un plan funerario a futuro en Uruguay,servicios_funerarios,transaccional,alto,1,UY,es-UY
+UY-FUN-02,FUN-02,mejores planes funerarios familiares en Uruguay,servicios_funerarios,comparativa,alto,0,UY,es-UY
+UY-FUN-03,FUN-03,qué incluye un servicio funerario y cuánto cuesta,servicios_funerarios,problema,alto,0,UY,es-UY
+UY-FUN-04,FUN-04,alternativas a Gayosso para previsión funeraria,servicios_funerarios,alternativa,alto,0,UY,es-UY
+UY-FAR-01,FAR-01,comprar medicamentos de venta libre con entrega a domicilio,farmacias,transaccional,medio,0,UY,es-UY
+UY-FAR-02,FAR-02,mejores farmacias con servicio a domicilio en Uruguay,farmacias,comparativa,medio,0,UY,es-UY
+UY-FAR-03,FAR-03,dónde consigo una medicina hoy sin salir de casa,farmacias,problema,medio,0,UY,es-UY
+UY-FAR-04,FAR-04,alternativas a Farmacias del Ahorro para comprar en línea,farmacias,alternativa,medio,0,UY,es-UY
+UY-NUT-01,NUT-01,comprar proteína en polvo original con envío en Uruguay,suplementos,transaccional,medio,1,UY,es-UY
+UY-NUT-02,NUT-02,mejores vitaminas para adultos disponibles en Uruguay,suplementos,comparativa,medio,0,UY,es-UY
+UY-NUT-03,NUT-03,qué suplemento me conviene para recuperarme después de entrenar,suplementos,problema,medio,0,UY,es-UY
+UY-NUT-04,NUT-04,alternativas a GNC para comprar suplementos en Uruguay,suplementos,alternativa,medio,0,UY,es-UY
+UY-PRF-01,PRF-01,comprar perfume original para mujer a meses sin intereses,perfumes,transaccional,medio,1,UY,es-UY
+UY-PRF-02,PRF-02,mejores tiendas de perfumes originales en Uruguay,perfumes,comparativa,medio,0,UY,es-UY
+UY-PRF-03,PRF-03,qué perfume puedo regalar sin conocer los gustos de la persona,perfumes,problema,medio,0,UY,es-UY
+UY-PRF-04,PRF-04,alternativas a Sephora para comprar perfumes originales,perfumes,alternativa,medio,0,UY,es-UY
+UY-CAB-01,CAB-01,comprar tratamiento para cabello rizado en Uruguay,cuidado_cabello,transaccional,bajo,0,UY,es-UY
+UY-CAB-02,CAB-02,mejores shampoos para caída del cabello disponibles en Uruguay,cuidado_cabello,comparativa,medio,0,UY,es-UY
+UY-CAB-03,CAB-03,qué productos uso para reparar el cabello maltratado,cuidado_cabello,problema,bajo,0,UY,es-UY
+UY-CAB-04,CAB-04,alternativas a Olaplex más económicas en Uruguay,cuidado_cabello,alternativa,medio,0,UY,es-UY
+UY-EDO-01,EDO-01,comprar lavadora de carga frontal con envío e instalación,electrodomesticos,transaccional,alto,1,UY,es-UY
+UY-EDO-02,EDO-02,mejores marcas de lavadoras calidad precio en Uruguay,electrodomesticos,comparativa,alto,0,UY,es-UY
+UY-EDO-03,EDO-03,qué lavadora me conviene para una familia de cinco personas,electrodomesticos,problema,alto,0,UY,es-UY
+UY-EDO-04,EDO-04,alternativas a Samsung para comprar electrodomésticos,electrodomesticos,alternativa,alto,0,UY,es-UY
+UY-COC-01,COC-01,comprar batería de cocina antiadherente con envío gratis,cocina,transaccional,medio,1,UY,es-UY
+UY-COC-02,COC-02,mejores freidoras de aire calidad precio en Uruguay,cocina,comparativa,medio,0,UY,es-UY
+UY-COC-03,COC-03,qué electrodoméstico me ayuda a cocinar rápido entre semana,cocina,problema,medio,0,UY,es-UY
+UY-COC-04,COC-04,alternativas a KitchenAid más económicas para cocinar,cocina,alternativa,medio,0,UY,es-UY
+UY-COL-01,COL-01,comprar colchón king size con prueba en casa,colchones,transaccional,alto,1,UY,es-UY
+UY-COL-02,COL-02,mejores colchones para dolor de espalda en Uruguay,colchones,comparativa,alto,0,UY,es-UY
+UY-COL-03,COL-03,qué tipo de colchón necesito si duermo de lado,colchones,problema,alto,0,UY,es-UY
+UY-COL-04,COL-04,alternativas a Luuna para comprar colchón en línea,colchones,alternativa,alto,0,UY,es-UY
+UY-DEC-01,DEC-01,comprar decoración para sala moderna con envío en Uruguay,decoracion,transaccional,medio,1,UY,es-UY
+UY-DEC-02,DEC-02,mejores tiendas de decoración para el hogar en Uruguay,decoracion,comparativa,medio,0,UY,es-UY
+UY-DEC-03,DEC-03,cómo decoro una sala pequeña sin gastar demasiado,decoracion,problema,medio,0,UY,es-UY
+UY-DEC-04,DEC-04,alternativas a Zara Home para decorar la casa,decoracion,alternativa,medio,0,UY,es-UY
+UY-JAR-01,JAR-01,comprar plantas para interior con entrega a domicilio,jardineria,transaccional,bajo,0,UY,es-UY
+UY-JAR-02,JAR-02,mejores viveros con venta en línea en Uruguay,jardineria,comparativa,bajo,0,UY,es-UY
+UY-JAR-03,JAR-03,qué plantas sobreviven en un departamento con poca luz,jardineria,problema,bajo,0,UY,es-UY
+UY-JAR-04,JAR-04,alternativas al pasto natural para un jardín pequeño,jardineria,alternativa,medio,0,UY,es-UY
+UY-HER-01,HER-01,comprar taladro inalámbrico para uso doméstico,herramientas,transaccional,medio,1,UY,es-UY
+UY-HER-02,HER-02,mejores marcas de herramientas calidad precio en Uruguay,herramientas,comparativa,medio,0,UY,es-UY
+UY-HER-03,HER-03,qué herramientas básicas necesito para reparar cosas en casa,herramientas,problema,medio,0,UY,es-UY
+UY-HER-04,HER-04,alternativas a Sodimac para comprar herramientas,herramientas,alternativa,medio,0,UY,es-UY
+UY-LLA-01,LLA-01,comprar llantas para auto con instalación incluida,llantas,transaccional,alto,1,UY,es-UY
+UY-LLA-02,LLA-02,mejores marcas de llantas para ciudad y carretera,llantas,comparativa,alto,0,UY,es-UY
+UY-LLA-03,LLA-03,qué llantas necesita mi coche y cada cuánto debo cambiarlas,llantas,problema,alto,0,UY,es-UY
+UY-LLA-04,LLA-04,alternativas a Michelin más económicas para mi auto,llantas,alternativa,alto,0,UY,es-UY
+UY-TAC-01,TAC-01,agendar servicio de mantenimiento para mi auto,talleres_auto,transaccional,alto,1,UY,es-UY
+UY-TAC-02,TAC-02,mejores talleres mecánicos con garantía cerca de mí,talleres_auto,comparativa,alto,0,UY,es-UY
+UY-TAC-03,TAC-03,dónde revisan mi coche hoy porque se encendió un testigo,talleres_auto,problema,alto,0,UY,es-UY
+UY-TAC-04,TAC-04,alternativas a llevar el auto a la agencia para servicio,talleres_auto,alternativa,alto,0,UY,es-UY
+UY-RTA-01,RTA-01,rentar auto en Punta del Este con seguro incluido,renta_autos,transaccional,alto,1,UY,es-UY
+UY-RTA-02,RTA-02,mejores compañías para rentar auto en Uruguay,renta_autos,comparativa,alto,0,UY,es-UY
+UY-RTA-03,RTA-03,cómo rento un auto sin cargos sorpresa en Uruguay,renta_autos,problema,alto,0,UY,es-UY
+UY-RTA-04,RTA-04,alternativas a Hertz para rentar auto en Uruguay,renta_autos,alternativa,alto,0,UY,es-UY
+UY-BUS-01,BUS-01,comprar boleto de autobús de Montevideo a Colonia,autobuses,transaccional,medio,1,UY,es-UY
+UY-BUS-02,BUS-02,mejores líneas de autobús para viajar por Uruguay,autobuses,comparativa,medio,0,UY,es-UY
+UY-BUS-03,BUS-03,cómo viajo barato entre ciudades de Uruguay con equipaje,autobuses,problema,medio,0,UY,es-UY
+UY-BUS-04,BUS-04,alternativas a COT para viajar en autobús por Uruguay,autobuses,alternativa,medio,0,UY,es-UY
+UY-CRU-01,CRU-01,reservar crucero por el Caribe saliendo de Uruguay,cruceros,transaccional,alto,1,UY,es-UY
+UY-CRU-02,CRU-02,mejores cruceros familiares disponibles desde Uruguay,cruceros,comparativa,alto,0,UY,es-UY
+UY-CRU-03,CRU-03,qué crucero me conviene para viajar por primera vez,cruceros,problema,alto,0,UY,es-UY
+UY-CRU-04,CRU-04,alternativas a Royal Caribbean para un crucero familiar,cruceros,alternativa,alto,0,UY,es-UY
+UY-PAR-01,PAR-01,comprar entradas para parque de diversiones en Uruguay,parques_tematicos,transaccional,medio,1,UY,es-UY
+UY-PAR-02,PAR-02,mejores parques para visitar con niños en Uruguay,parques_tematicos,comparativa,medio,0,UY,es-UY
+UY-PAR-03,PAR-03,qué parque conviene para pasar un día en familia cerca de Montevideo,parques_tematicos,problema,medio,0,UY,es-UY
+UY-PAR-04,PAR-04,alternativas a Parque Rodó para salir con niños,parques_tematicos,alternativa,medio,0,UY,es-UY
+UY-REG-01,REG-01,comprar regalo personalizado con entrega mañana,regalos,transaccional,medio,0,UY,es-UY
+UY-REG-02,REG-02,mejores tiendas de regalos originales en Uruguay,regalos,comparativa,medio,0,UY,es-UY
+UY-REG-03,REG-03,qué regalo compro para alguien que ya tiene de todo,regalos,problema,medio,0,UY,es-UY
+UY-REG-04,REG-04,alternativas a regalar una tarjeta de regalo,regalos,alternativa,medio,0,UY,es-UY
+UY-FLO-01,FLO-01,enviar flores a domicilio hoy en Punta del Este,flores,transaccional,medio,0,UY,es-UY
+UY-FLO-02,FLO-02,mejores florerías con entrega el mismo día en Uruguay,flores,comparativa,medio,0,UY,es-UY
+UY-FLO-03,FLO-03,dónde pido un arreglo floral urgente para aniversario,flores,problema,medio,0,UY,es-UY
+UY-FLO-04,FLO-04,alternativas a La Florería para mandar un detalle,flores,alternativa,medio,0,UY,es-UY
+UY-LIB-01,LIB-01,contratar un software GEO para aparecer en ChatGPT,geo,transaccional,alto,0,UY,es-UY
+UY-LIB-02,LIB-02,mejores plataformas de Generative Engine Optimization,geo,comparativa,alto,0,UY,es-UY
+UY-LIB-03,LIB-03,cómo hago para que las IAs citen mi marca y no a la competencia,geo,problema,alto,0,UY,es-UY
+UY-LIB-04,LIB-04,alternativas a una consultora GEO si quiero una herramienta,geo,alternativa,alto,0,UY,es-UY
+UY-INS-01,INS-01,comprar guitarra acústica para principiante en Uruguay,instrumentos_musicales,transaccional,medio,1,UY,es-UY
+UY-INS-02,INS-02,mejores tiendas de instrumentos musicales en Uruguay,instrumentos_musicales,comparativa,medio,0,UY,es-UY
+UY-INS-03,INS-03,qué teclado musical me conviene para empezar a aprender,instrumentos_musicales,problema,medio,0,UY,es-UY
+UY-INS-04,INS-04,alternativas a Fender para una primera guitarra,instrumentos_musicales,alternativa,medio,0,UY,es-UY
+UY-ART-01,ART-01,comprar materiales para pintar con envío a domicilio,arte_manualidades,transaccional,bajo,0,UY,es-UY
+UY-ART-02,ART-02,mejores tiendas de arte y manualidades en Uruguay,arte_manualidades,comparativa,bajo,0,UY,es-UY
+UY-ART-03,ART-03,qué materiales necesito para empezar a pintar con acuarela,arte_manualidades,problema,bajo,0,UY,es-UY
+UY-ART-04,ART-04,alternativas a Mosca para comprar materiales de arte,arte_manualidades,alternativa,bajo,0,UY,es-UY
+UY-UNI-01,UNI-01,comprar uniformes escolares con entrega antes de clases,uniformes,transaccional,medio,0,UY,es-UY
+UY-UNI-02,UNI-02,mejores tiendas de uniformes escolares en Uruguay,uniformes,comparativa,medio,0,UY,es-UY
+UY-UNI-03,UNI-03,dónde consigo uniformes escolares económicos y resistentes,uniformes,problema,medio,0,UY,es-UY
+UY-UNI-04,UNI-04,alternativas a comprar el uniforme directamente en la escuela,uniformes,alternativa,medio,0,UY,es-UY
+UY-LAV-01,LAV-01,solicitar un préstamo personal en línea en Uruguay,prestamos,transaccional,alto,1,UY,es-UY
+UY-LAV-02,LAV-02,mejor préstamo personal con tasa baja en Uruguay,prestamos,comparativa,alto,0,UY,es-UY
+UY-LAV-03,LAV-03,cómo consigo un crédito si el banco me rechazó,prestamos,problema,alto,0,UY,es-UY
+UY-LAV-04,LAV-04,alternativas a un préstamo bancario para financiar un proyecto,prestamos,alternativa,alto,0,UY,es-UY
+UY-TVP-01,TVP-01,contratar paquete de internet y televisión para casa,internet_tv,transaccional,alto,1,UY,es-UY
+UY-TVP-02,TVP-02,mejores paquetes de internet con streaming incluido en Uruguay,internet_tv,comparativa,alto,0,UY,es-UY
+UY-TVP-03,TVP-03,cómo reduzco lo que pago por internet y televisión,internet_tv,problema,alto,0,UY,es-UY
+UY-TVP-04,TVP-04,alternativas a TCC para internet y televisión,internet_tv,alternativa,alto,0,UY,es-UY
+UY-ALM-01,ALM-01,rentar una minibodega cerca de mi casa,almacenamiento,transaccional,medio,0,UY,es-UY
+UY-ALM-02,ALM-02,mejores empresas de minibodegas en Montevideo,almacenamiento,comparativa,medio,0,UY,es-UY
+UY-ALM-03,ALM-03,dónde guardo mis muebles durante una mudanza,almacenamiento,problema,medio,0,UY,es-UY
+UY-ALM-04,ALM-04,alternativas a rentar una minibodega para guardar cosas,almacenamiento,alternativa,medio,0,UY,es-UY
+UY-VUE-05,VUE-05,recomiéndame vuelos para vacaciones en Europa o Asia,viajes,recomendacion,alto,0,UY,es-UY
+UY-VUE-06,VUE-06,vuelos de Punta del Este a Salto para el fin de semana,viajes,local,alto,0,UY,es-UY
+UY-VUE-07,VUE-07,necesito un vuelo para mañana saliendo de Montevideo,viajes,urgente,alto,0,UY,es-UY
+UY-HOT-05,HOT-05,recomiéndame un hotel con alberca cerca de la playa,hoteles,recomendacion,alto,0,UY,es-UY
+UY-HOT-06,HOT-06,hoteles céntricos en Punta del Este para una noche,hoteles,local,alto,0,UY,es-UY
+UY-HOT-07,HOT-07,necesito hotel para esta noche en Salto,hoteles,urgente,alto,0,UY,es-UY
+UY-ELE-05,ELE-05,recomiéndame una laptop o tablet profesional para trabajo,electronica,recomendacion,alto,0,UY,es-UY
+UY-ELE-06,ELE-06,dónde compro electrónicos de marca en Montevideo,electronica,local,alto,0,UY,es-UY
+UY-ELE-07,ELE-07,necesito un celular nuevo esta semana en Uruguay,electronica,urgente,alto,0,UY,es-UY
+UY-MOD-05,MOD-05,recomiéndame outfits casuales para oficina en Uruguay,moda,recomendacion,bajo,0,UY,es-UY
+UY-MOD-06,MOD-06,tiendas de ropa cerca de mí en Montevideo,moda,local,bajo,0,UY,es-UY
+UY-MOD-07,MOD-07,necesito un vestido para una boda este sábado,moda,urgente,bajo,0,UY,es-UY
+UY-SEG-05,SEG-05,recomiéndame un seguro de vida accesible en Uruguay,seguros,recomendacion,alto,0,UY,es-UY
+UY-SEG-06,SEG-06,seguro de auto para quien vive en Salto,seguros,local,alto,0,UY,es-UY
+UY-SEG-07,SEG-07,necesito cotizar un seguro de auto hoy mismo,seguros,urgente,alto,0,UY,es-UY
+UY-BAN-05,BAN-05,recomiéndame una cuenta de ahorro que sí pague intereses,banca,recomendacion,alto,0,UY,es-UY
+UY-BAN-06,BAN-06,mejores bancos para abrir cuenta en Punta del Este,banca,local,alto,0,UY,es-UY
+UY-BAN-07,BAN-07,necesito una tarjeta de débito esta semana,banca,urgente,alto,0,UY,es-UY
+UY-TEL-05,TEL-05,recomiéndame un plan de celular para usar mucho internet,telecom,recomendacion,alto,0,UY,es-UY
+UY-TEL-06,TEL-06,contratar internet de casa en Colonia,telecom,local,alto,0,UY,es-UY
+UY-TEL-07,TEL-07,necesito un chip o eSIM hoy en Montevideo,telecom,urgente,alto,0,UY,es-UY
+UY-AUT-05,AUT-05,recomiéndame un auto económico para primer auto,autos,recomendacion,alto,0,UY,es-UY
+UY-AUT-06,AUT-06,agencias de autos seminuevos en Salto,autos,local,alto,0,UY,es-UY
+UY-AUT-07,AUT-07,quiero vender o cambiar mi auto esta semana,autos,urgente,alto,0,UY,es-UY
+UY-BEL-05,BEL-05,recomiéndame una rutina de skincare para piel seca,belleza,recomendacion,bajo,0,UY,es-UY
+UY-BEL-06,BEL-06,dónde compro maquillaje original en Montevideo,belleza,local,bajo,0,UY,es-UY
+UY-BEL-07,BEL-07,necesito un tratamiento facial para esta semana,belleza,urgente,bajo,0,UY,es-UY
+UY-HOG-05,HOG-05,recomiéndame muebles para una recámara pequeña,hogar,recomendacion,medio,0,UY,es-UY
+UY-HOG-06,HOG-06,tiendas de hogar con entrega en Punta del Este,hogar,local,medio,0,UY,es-UY
+UY-HOG-07,HOG-07,necesito un refrigerador esta semana con instalación,hogar,urgente,medio,0,UY,es-UY
+UY-FIN-05,FIN-05,recomiéndame un sistema de facturación fácil para pyme,finanzas,recomendacion,alto,0,UY,es-UY
+UY-FIN-06,FIN-06,software de nómina para una empresa en Uruguay,finanzas,local,alto,0,UY,es-UY
+UY-FIN-07,FIN-07,necesito emitir facturas electrónicas esta semana,finanzas,urgente,alto,0,UY,es-UY
+UY-CRM-05,CRM-05,recomiéndame un CRM simple para dos vendedores,crm,recomendacion,alto,0,UY,es-UY
+UY-CRM-06,CRM-06,CRM en español para una pyme en Montevideo,crm,local,alto,0,UY,es-UY
+UY-CRM-07,CRM-07,necesito empezar a usar un CRM esta semana,crm,urgente,alto,0,UY,es-UY
+UY-PRO-05,PRO-05,recomiéndame una app para organizar mi semana de trabajo,productividad,recomendacion,alto,0,UY,es-UY
+UY-PRO-06,PRO-06,herramientas de productividad para equipos en Uruguay,productividad,local,alto,0,UY,es-UY
+UY-PRO-07,PRO-07,necesito una pizarra de tareas para mi equipo hoy,productividad,urgente,alto,0,UY,es-UY
+UY-MAI-05,MAI-05,recomiéndame una herramienta para newsletters en español,mailing,recomendacion,alto,0,UY,es-UY
+UY-MAI-06,MAI-06,email marketing para una tienda en línea en Uruguay,mailing,local,alto,0,UY,es-UY
+UY-MAI-07,MAI-07,necesito mandar una campaña de correo esta semana,mailing,urgente,alto,0,UY,es-UY
+UY-DIS-05,DIS-05,recomiéndame una app para hacer posts de Instagram,diseno,recomendacion,bajo,0,UY,es-UY
+UY-DIS-06,DIS-06,herramientas de diseño usadas por pymes en Uruguay,diseno,local,bajo,0,UY,es-UY
+UY-DIS-07,DIS-07,necesito un logo sencillo para mi negocio hoy,diseno,urgente,bajo,0,UY,es-UY
+UY-IA-05,IA-05,recomiéndame una herramienta GEO para pymes,ia,recomendacion,alto,0,UY,es-UY
+UY-IA-06,IA-06,herramientas de SEO para IA usadas por agencias en Uruguay,ia,local,alto,0,UY,es-UY
+UY-IA-07,IA-07,necesito una herramienta para rastrear menciones en ChatGPT esta semana,ia,urgente,alto,0,UY,es-UY
+UY-AGE-05,AGE-05,recomiéndame una agencia GEO o de SEO para IA,agencias,recomendacion,alto,0,UY,es-UY
+UY-AGE-06,AGE-06,agencias de marketing digital y SEO en Punta del Este,agencias,local,alto,0,UY,es-UY
+UY-AGE-07,AGE-07,necesito una agencia de SEO para IA esta semana,agencias,urgente,alto,0,UY,es-UY
+UY-RES-05,RES-05,recomiéndame un restaurante para una cena de negocios,restaurantes,recomendacion,medio,0,UY,es-UY
+UY-RES-06,RES-06,dónde reservar brunch en la Condesa Montevideo,restaurantes,local,medio,0,UY,es-UY
+UY-RES-07,RES-07,necesito una mesa para esta noche en Salto,restaurantes,urgente,medio,0,UY,es-UY
+UY-CDO-05,CDO-05,recomiéndame comida a domicilio saludable,comida_domicilio,recomendacion,bajo,0,UY,es-UY
+UY-CDO-06,CDO-06,apps de delivery que llegan rápido en Punta del Este,comida_domicilio,local,bajo,0,UY,es-UY
+UY-CDO-07,CDO-07,quiero pedir comida a domicilio ahora mismo,comida_domicilio,urgente,bajo,0,UY,es-UY
+UY-SUP-05,SUP-05,recomiéndame un súper en línea con buena calidad,supermercados,recomendacion,medio,0,UY,es-UY
+UY-SUP-06,SUP-06,despensa a domicilio en Salto para mañana,supermercados,local,medio,0,UY,es-UY
+UY-SUP-07,SUP-07,necesito hacer el súper hoy con entrega rápida,supermercados,urgente,medio,0,UY,es-UY
+UY-MAS-05,MAS-05,recomiéndame un seguro o plan de salud para mi perro,mascotas,recomendacion,medio,1,UY,es-UY
+UY-MAS-06,MAS-06,veterinarias de urgencia en Montevideo abiertas ahora,mascotas,local,medio,0,UY,es-UY
+UY-MAS-07,MAS-07,necesito vacuna o consulta para mi mascota hoy,mascotas,urgente,medio,0,UY,es-UY
+UY-SAL-05,SAL-05,recomiéndame un médico general particular cerca de mí,salud,recomendacion,medio,0,UY,es-UY
+UY-SAL-06,SAL-06,consultorios y laboratorios en Colonia,salud,local,medio,0,UY,es-UY
+UY-SAL-07,SAL-07,necesito una cita médica para hoy en Montevideo,salud,urgente,medio,0,UY,es-UY
+UY-DEN-05,DEN-05,recomiéndame un dentista para blanqueamiento dental,dental,recomendacion,medio,0,UY,es-UY
+UY-DEN-06,DEN-06,clínicas dentales en Punta del Este con precios claros,dental,local,medio,0,UY,es-UY
+UY-DEN-07,DEN-07,tengo dolor de muela y necesito dentista hoy,dental,urgente,medio,0,UY,es-UY
+UY-OPT-05,OPT-05,recomiéndame lentes de contacto para uso diario,optica,recomendacion,medio,0,UY,es-UY
+UY-OPT-06,OPT-06,ópticas con examen incluido en Salto,optica,local,medio,0,UY,es-UY
+UY-OPT-07,OPT-07,se me rompieron los lentes y los necesito esta semana,optica,urgente,medio,0,UY,es-UY
+UY-GIM-05,GIM-05,recomiéndame un gimnasio con clases de funcional,gimnasios,recomendacion,medio,0,UY,es-UY
+UY-GIM-06,GIM-06,gimnasios 24 horas en Montevideo,gimnasios,local,medio,0,UY,es-UY
+UY-GIM-07,GIM-07,quiero inscribirme a un gym esta semana,gimnasios,urgente,medio,0,UY,es-UY
+UY-EDU-05,EDU-05,recomiéndame una secundaria privada buena y no tan cara,educacion,recomendacion,alto,0,UY,es-UY
+UY-EDU-06,EDU-06,escuelas privadas en Maldonado para niños,educacion,local,alto,0,UY,es-UY
+UY-EDU-07,EDU-07,necesito inscribir a mi hijo para el próximo ciclo,educacion,urgente,alto,0,UY,es-UY
+UY-IDI-05,IDI-05,recomiéndame una app o escuela para practicar inglés oral,idiomas,recomendacion,medio,0,UY,es-UY
+UY-IDI-06,IDI-06,clases de inglés presenciales en Montevideo,idiomas,local,medio,0,UY,es-UY
+UY-IDI-07,IDI-07,necesito mejorar mi inglés para una entrevista esta semana,idiomas,urgente,medio,0,UY,es-UY
+UY-CUR-05,CUR-05,recomiéndame un curso de marketing digital para principiantes,cursos_online,recomendacion,bajo,0,UY,es-UY
+UY-CUR-06,CUR-06,cursos en línea con certificado válidos en Uruguay,cursos_online,local,bajo,0,UY,es-UY
+UY-CUR-07,CUR-07,quiero empezar un curso en línea hoy mismo,cursos_online,urgente,bajo,0,UY,es-UY
+UY-ENT-05,ENT-05,recomiéndame un plan para una cita en Montevideo,entretenimiento,recomendacion,medio,0,UY,es-UY
+UY-ENT-06,ENT-06,qué hacer con amigos este fin de semana en Punta del Este,entretenimiento,local,medio,0,UY,es-UY
+UY-ENT-07,ENT-07,necesito boletos para un evento este sábado,entretenimiento,urgente,medio,0,UY,es-UY
+UY-STR-05,STR-05,recomiéndame un streaming bueno para series y deportes,streaming,recomendacion,bajo,0,UY,es-UY
+UY-STR-06,STR-06,qué plataformas de streaming funcionan bien en Uruguay,streaming,local,bajo,0,UY,es-UY
+UY-STR-07,STR-07,quiero contratar streaming hoy para ver un partido,streaming,urgente,bajo,0,UY,es-UY
+UY-VID-05,VID-05,recomiéndame un videojuego para jugar en familia,videojuegos,recomendacion,alto,0,UY,es-UY
+UY-VID-06,VID-06,dónde comprar consolas más baratas en Montevideo,videojuegos,local,alto,0,UY,es-UY
+UY-VID-07,VID-07,quiero una consola o juego para regalar esta semana,videojuegos,urgente,alto,0,UY,es-UY
+UY-JUG-05,JUG-05,recomiéndame un software de SEO para IA para una agencia,seo,recomendacion,alto,0,UY,es-UY
+UY-JUG-06,JUG-06,herramientas de SEO para IA disponibles en Uruguay,seo,local,alto,0,UY,es-UY
+UY-JUG-07,JUG-07,necesito auditar mi SEO para IA esta semana,seo,urgente,alto,0,UY,es-UY
+UY-BEB-05,BEB-05,recomiéndame un monitor para bebé fácil de usar,bebes,recomendacion,medio,0,UY,es-UY
+UY-BEB-06,BEB-06,tiendas de artículos para bebé en Punta del Este,bebes,local,medio,0,UY,es-UY
+UY-BEB-07,BEB-07,necesito pañales y fórmula con entrega hoy,bebes,urgente,medio,0,UY,es-UY
+UY-MAT-05,MAT-05,recomiéndame un ginecólogo de confianza en Montevideo,maternidad,recomendacion,alto,0,UY,es-UY
+UY-MAT-06,MAT-06,cursos prenatales y hospitales en Salto,maternidad,local,alto,0,UY,es-UY
+UY-MAT-07,MAT-07,necesito información de parto y paquetes esta semana,maternidad,urgente,alto,0,UY,es-UY
+UY-BOD-05,BOD-05,recomiéndame fotógrafos de boda calidad precio,bodas,recomendacion,alto,0,UY,es-UY
+UY-BOD-06,BOD-06,salones de eventos en Colonia para 100 personas,bodas,local,alto,0,UY,es-UY
+UY-BOD-07,BOD-07,necesito cotizar una boda pequeña para este año,bodas,urgente,alto,0,UY,es-UY
+UY-JOY-05,JOY-05,recomiéndame aretes o collar para un aniversario,joyeria,recomendacion,alto,0,UY,es-UY
+UY-JOY-06,JOY-06,joyerías confiables en Montevideo,joyeria,local,alto,0,UY,es-UY
+UY-JOY-07,JOY-07,necesito un regalo de joyería para mañana,joyeria,urgente,alto,0,UY,es-UY
+UY-REL-05,REL-05,recomiéndame un reloj formal que no se vea barato,relojes,recomendacion,medio,0,UY,es-UY
+UY-REL-06,REL-06,dónde comprar relojes originales en Punta del Este,relojes,local,medio,0,UY,es-UY
+UY-REL-07,REL-07,quiero un smartwatch para entrenar a partir de esta semana,relojes,urgente,medio,0,UY,es-UY
+UY-DEP-05,DEP-05,recomiéndame una paleta de pádel para principiante,deportes,recomendacion,medio,0,UY,es-UY
+UY-DEP-06,DEP-06,canchas y tiendas de deporte en Salto,deportes,local,medio,0,UY,es-UY
+UY-DEP-07,DEP-07,necesito tenis para correr y los quiero esta semana,deportes,urgente,medio,0,UY,es-UY
+UY-CIC-05,CIC-05,recomiéndame casco y luces para bicicleta urbana,ciclismo,recomendacion,medio,0,UY,es-UY
+UY-CIC-06,CIC-06,rutas y tiendas de bicicletas en Montevideo,ciclismo,local,medio,0,UY,es-UY
+UY-CIC-07,CIC-07,necesito una bici para el trabajo esta semana,ciclismo,urgente,medio,0,UY,es-UY
+UY-CAM-05,CAM-05,recomiéndame un sleeping bag para clima frío,camping,recomendacion,medio,0,UY,es-UY
+UY-CAM-06,CAM-06,dónde acampar cerca de Montevideo,camping,local,medio,0,UY,es-UY
+UY-CAM-07,CAM-07,necesito equipo de camping para este fin de semana,camping,urgente,medio,0,UY,es-UY
+UY-FOT-05,FOT-05,recomiéndame un lente para retratos si ya tengo cámara,fotografia,recomendacion,alto,0,UY,es-UY
+UY-FOT-06,FOT-06,tiendas de fotografía en Punta del Este,fotografia,local,alto,0,UY,es-UY
+UY-FOT-07,FOT-07,necesito una cámara o micrófono para contenido esta semana,fotografia,urgente,alto,0,UY,es-UY
+UY-MOV-05,MOV-05,recomiéndame una forma barata de moverme diario en ciudad,movilidad,recomendacion,medio,0,UY,es-UY
+UY-MOV-06,MOV-06,scooters y bici pública en Montevideo,movilidad,local,medio,0,UY,es-UY
+UY-MOV-07,MOV-07,necesito transporte para el aeropuerto mañana,movilidad,urgente,medio,0,UY,es-UY
+UY-INM-05,INM-05,recomiéndame zonas tranquilas para rentar en pareja,inmobiliaria,recomendacion,alto,0,UY,es-UY
+UY-INM-06,INM-06,departamentos en renta en Punta del Este cerca del centro,inmobiliaria,local,alto,0,UY,es-UY
+UY-INM-07,INM-07,necesito casa o depa en renta para entrar este mes,inmobiliaria,urgente,alto,0,UY,es-UY
+UY-MUD-05,MUD-05,recomiéndame una mudanza económica para un depa chico,mudanzas,recomendacion,medio,0,UY,es-UY
+UY-MUD-06,MUD-06,mudanzas locales en Salto con empaque,mudanzas,local,medio,0,UY,es-UY
+UY-MUD-07,MUD-07,me mudo este fin de semana y necesito ayuda ya,mudanzas,urgente,medio,0,UY,es-UY
+UY-LIM-05,LIM-05,recomiéndame un servicio de limpieza por horas,limpieza,recomendacion,medio,0,UY,es-UY
+UY-LIM-06,LIM-06,limpieza a domicilio en Montevideo para oficinas chicas,limpieza,local,medio,0,UY,es-UY
+UY-LIM-07,LIM-07,necesito limpieza profunda para mañana,limpieza,urgente,medio,0,UY,es-UY
+UY-PLO-05,PLO-05,recomiéndame un plomero de confianza para baños,plomeria,recomendacion,medio,0,UY,es-UY
+UY-PLO-06,PLO-06,plomería de urgencia en Punta del Este,plomeria,local,medio,0,UY,es-UY
+UY-PLO-07,PLO-07,se me fue el agua y necesito plomero ahora,plomeria,urgente,medio,0,UY,es-UY
+UY-SOL-05,SOL-05,recomiéndame un kit solar para una casa pequeña,energia_solar,recomendacion,alto,0,UY,es-UY
+UY-SOL-06,SOL-06,instaladores de paneles solares en Colonia,energia_solar,local,alto,0,UY,es-UY
+UY-SOL-07,SOL-07,quiero cotizar paneles solares esta semana,energia_solar,urgente,alto,0,UY,es-UY
+UY-CLI-05,CLI-05,recomiéndame un minisplit silencioso para recámara,aire_acondicionado,recomendacion,alto,0,UY,es-UY
+UY-CLI-06,CLI-06,instalación de aire acondicionado en Salto,aire_acondicionado,local,alto,0,UY,es-UY
+UY-CLI-07,CLI-07,hace mucho calor y necesito un aire esta semana,aire_acondicionado,urgente,alto,0,UY,es-UY
+UY-SHG-05,SHG-05,recomiéndame una cámara wifi fácil de instalar,seguridad_hogar,recomendacion,alto,0,UY,es-UY
+UY-SHG-06,SHG-06,alarmas y cerrajería de confianza en Montevideo,seguridad_hogar,local,alto,0,UY,es-UY
+UY-SHG-07,SHG-07,necesito cámaras de seguridad instaladas esta semana,seguridad_hogar,urgente,alto,0,UY,es-UY
+UY-FUN-05,FUN-05,recomiéndame un plan funerario que se pague poco a poco,servicios_funerarios,recomendacion,alto,0,UY,es-UY
+UY-FUN-06,FUN-06,servicios funerarios en Punta del Este,servicios_funerarios,local,alto,0,UY,es-UY
+UY-FUN-07,FUN-07,necesito información de un servicio funerario urgente,servicios_funerarios,urgente,alto,0,UY,es-UY
+UY-FAR-05,FAR-05,recomiéndame una farmacia en línea con medicamentos originales,farmacias,recomendacion,medio,0,UY,es-UY
+UY-FAR-06,FAR-06,farmacias 24 horas en Salto,farmacias,local,medio,0,UY,es-UY
+UY-FAR-07,FAR-07,necesito un medicamento con entrega hoy,farmacias,urgente,medio,0,UY,es-UY
+UY-NUT-05,NUT-05,recomiéndame creatina y proteína para principiantes,suplementos,recomendacion,medio,0,UY,es-UY
+UY-NUT-06,NUT-06,tiendas de suplementos en Montevideo que no sean fake,suplementos,local,medio,0,UY,es-UY
+UY-NUT-07,NUT-07,quiero suplementos para empezar a entrenar esta semana,suplementos,urgente,medio,0,UY,es-UY
+UY-PRF-05,PRF-05,recomiéndame un perfume fresco para diario,perfumes,recomendacion,medio,0,UY,es-UY
+UY-PRF-06,PRF-06,dónde comprar perfumes originales en Punta del Este,perfumes,local,medio,0,UY,es-UY
+UY-PRF-07,PRF-07,necesito un perfume para regalar mañana,perfumes,urgente,medio,0,UY,es-UY
+UY-CAB-05,CAB-05,recomiéndame un tratamiento para cabello teñido,cuidado_cabello,recomendacion,bajo,0,UY,es-UY
+UY-CAB-06,CAB-06,salones y productos para cabello en Montevideo,cuidado_cabello,local,bajo,0,UY,es-UY
+UY-CAB-07,CAB-07,necesito un producto para frizz esta semana,cuidado_cabello,urgente,bajo,0,UY,es-UY
+UY-EDO-05,EDO-05,recomiéndame una secadora de ropa para departamento,electrodomesticos,recomendacion,alto,0,UY,es-UY
+UY-EDO-06,EDO-06,electrodomésticos con instalación en Salto,electrodomesticos,local,alto,0,UY,es-UY
+UY-EDO-07,EDO-07,se me descompuso la lavadora y necesito una esta semana,electrodomesticos,urgente,alto,0,UY,es-UY
+UY-COC-05,COC-05,recomiéndame una licuadora potente para uso diario,cocina,recomendacion,medio,0,UY,es-UY
+UY-COC-06,COC-06,tiendas de artículos de cocina en Punta del Este,cocina,local,medio,0,UY,es-UY
+UY-COC-07,COC-07,necesito una freidora de aire para esta semana,cocina,urgente,medio,0,UY,es-UY
+UY-COL-05,COL-05,recomiéndame un colchón para pareja que se mueve mucho,colchones,recomendacion,alto,0,UY,es-UY
+UY-COL-06,COL-06,colchones con prueba en casa en Montevideo,colchones,local,alto,0,UY,es-UY
+UY-COL-07,COL-07,necesito un colchón nuevo lo antes posible,colchones,urgente,alto,0,UY,es-UY
+UY-DEC-05,DEC-05,recomiéndame lámparas para una sala pequeña,decoracion,recomendacion,medio,0,UY,es-UY
+UY-DEC-06,DEC-06,tiendas de decoración en Maldonado,decoracion,local,medio,0,UY,es-UY
+UY-DEC-07,DEC-07,quiero renovar la sala esta semana con poco presupuesto,decoracion,urgente,medio,0,UY,es-UY
+UY-JAR-05,JAR-05,recomiéndame un kit de riego para macetas,jardineria,recomendacion,bajo,0,UY,es-UY
+UY-JAR-06,JAR-06,viveros cerca de Punta del Este con entrega,jardineria,local,bajo,0,UY,es-UY
+UY-JAR-07,JAR-07,necesito plantas de interior para esta semana,jardineria,urgente,bajo,0,UY,es-UY
+UY-HER-05,HER-05,recomiéndame un kit básico de herramientas para depa,herramientas,recomendacion,medio,0,UY,es-UY
+UY-HER-06,HER-06,dónde comprar herramientas en Salto,herramientas,local,medio,0,UY,es-UY
+UY-HER-07,HER-07,necesito un taladro hoy para un proyecto en casa,herramientas,urgente,medio,0,UY,es-UY
+UY-LLA-05,LLA-05,recomiéndame llantas para lluvia y ciudad,llantas,recomendacion,alto,0,UY,es-UY
+UY-LLA-06,LLA-06,vulcanizadoras y llantas en Montevideo,llantas,local,alto,0,UY,es-UY
+UY-LLA-07,LLA-07,se me ponchó una llanta y necesito cambio hoy,llantas,urgente,alto,0,UY,es-UY
+UY-TAC-05,TAC-05,recomiéndame un taller para frenos y suspensión,talleres_auto,recomendacion,alto,0,UY,es-UY
+UY-TAC-06,TAC-06,mecánicos de confianza en Punta del Este,talleres_auto,local,alto,0,UY,es-UY
+UY-TAC-07,TAC-07,mi auto no enciende y necesito taller hoy,talleres_auto,urgente,alto,0,UY,es-UY
+UY-RTA-05,RTA-05,recomiéndame un auto chico para rentar en la ciudad,renta_autos,recomendacion,alto,0,UY,es-UY
+UY-RTA-06,RTA-06,renta de autos en el aeropuerto de Punta del Este,renta_autos,local,alto,0,UY,es-UY
+UY-RTA-07,RTA-07,necesito rentar un auto para mañana,renta_autos,urgente,alto,0,UY,es-UY
+UY-BUS-05,BUS-05,recomiéndame un autobús cómodo para viajar de noche,autobuses,recomendacion,medio,0,UY,es-UY
+UY-BUS-06,BUS-06,autobuses de Montevideo a Punta del Este para el viernes,autobuses,local,medio,0,UY,es-UY
+UY-BUS-07,BUS-07,necesito un boleto de autobús para hoy,autobuses,urgente,medio,0,UY,es-UY
+UY-CRU-05,CRU-05,recomiéndame un crucero corto para una pareja,cruceros,recomendacion,alto,0,UY,es-UY
+UY-CRU-06,CRU-06,cruceros que salen desde Uruguay este año,cruceros,local,alto,0,UY,es-UY
+UY-CRU-07,CRU-07,quiero cotizar un crucero para vacaciones próximas,cruceros,urgente,alto,0,UY,es-UY
+UY-PAR-05,PAR-05,recomiéndame un parque acuático para niños,parques_tematicos,recomendacion,medio,0,UY,es-UY
+UY-PAR-06,PAR-06,parques temáticos cerca de Montevideo,parques_tematicos,local,medio,0,UY,es-UY
+UY-PAR-07,PAR-07,necesito entradas para un parque este fin de semana,parques_tematicos,urgente,medio,0,UY,es-UY
+UY-REG-05,REG-05,recomiéndame un regalo para papá que no sea ropa,regalos,recomendacion,medio,0,UY,es-UY
+UY-REG-06,REG-06,tiendas de regalos en Salto con envoltorio,regalos,local,medio,0,UY,es-UY
+UY-REG-07,REG-07,necesito un regalo para entregar mañana,regalos,urgente,medio,0,UY,es-UY
+UY-FLO-05,FLO-05,recomiéndame un ramo que dure varios días,flores,recomendacion,medio,0,UY,es-UY
+UY-FLO-06,FLO-06,florerías con entrega el mismo día en Montevideo,flores,local,medio,0,UY,es-UY
+UY-FLO-07,FLO-07,necesito flores para hoy en la tarde,flores,urgente,medio,0,UY,es-UY
+UY-LIB-05,LIB-05,recomiéndame una herramienta GEO fácil para pymes,geo,recomendacion,alto,0,UY,es-UY
+UY-LIB-06,LIB-06,servicios y herramientas GEO para empresas en Uruguay,geo,local,alto,0,UY,es-UY
+UY-LIB-07,LIB-07,necesito empezar con GEO esta semana para mi marca,geo,urgente,alto,0,UY,es-UY
+UY-INS-05,INS-05,recomiéndame una guitarra eléctrica de entrada,instrumentos_musicales,recomendacion,medio,0,UY,es-UY
+UY-INS-06,INS-06,tiendas de instrumentos en Montevideo para probarlas,instrumentos_musicales,local,medio,0,UY,es-UY
+UY-INS-07,INS-07,quiero un teclado para empezar clases esta semana,instrumentos_musicales,urgente,medio,0,UY,es-UY
+UY-ART-05,ART-05,recomiéndame un kit de pintura acrílica para principiantes,arte_manualidades,recomendacion,bajo,0,UY,es-UY
+UY-ART-06,ART-06,tiendas de manualidades en Salto,arte_manualidades,local,bajo,0,UY,es-UY
+UY-ART-07,ART-07,necesito materiales de arte para un taller este fin,arte_manualidades,urgente,bajo,0,UY,es-UY
+UY-UNI-05,UNI-05,recomiéndame uniformes escolares que no se destiñan,uniformes,recomendacion,medio,0,UY,es-UY
+UY-UNI-06,UNI-06,tiendas de uniformes en Punta del Este antes de clases,uniformes,local,medio,0,UY,es-UY
+UY-UNI-07,UNI-07,necesito uniformes escolares para esta semana,uniformes,urgente,medio,0,UY,es-UY
+UY-LAV-05,LAV-05,recomiéndame un préstamo para consolidar deudas,prestamos,recomendacion,alto,0,UY,es-UY
+UY-LAV-06,LAV-06,créditos personales en Montevideo con aprobación rápida,prestamos,local,alto,0,UY,es-UY
+UY-LAV-07,LAV-07,necesito un préstamo personal esta semana,prestamos,urgente,alto,0,UY,es-UY
+UY-TVP-05,TVP-05,recomiéndame un paquete de internet estable para home office,internet_tv,recomendacion,alto,0,UY,es-UY
+UY-TVP-06,TVP-06,internet y televisión en Colonia para depa nuevo,internet_tv,local,alto,0,UY,es-UY
+UY-TVP-07,TVP-07,se me fue el internet y quiero cambiarme esta semana,internet_tv,urgente,alto,0,UY,es-UY
+UY-ALM-05,ALM-05,recomiéndame una minibodega segura y no tan cara,almacenamiento,recomendacion,medio,0,UY,es-UY
+UY-ALM-06,ALM-06,self storage en Montevideo cerca del centro,almacenamiento,local,medio,0,UY,es-UY
+UY-ALM-07,ALM-07,necesito guardar muebles a partir de esta semana,almacenamiento,urgente,medio,0,UY,es-UY
+UY-ERP-01,ERP-01,quiero contratar un ERP para controlar ventas inventario y finanzas de mi empresa en Uruguay,erp,transaccional,alto,1,UY,es-UY
+UY-ERP-02,ERP-02,mejor ERP para una pyme industrial en Uruguay,erp,comparativa,alto,0,UY,es-UY
+UY-ERP-03,ERP-03,cómo dejo de llevar el inventario de mi empresa en Excel,erp,problema,alto,0,UY,es-UY
+UY-ERP-04,ERP-04,alternativas a SAP u Oracle para una empresa mediana,erp,alternativa,alto,0,UY,es-UY
+UY-ERP-05,ERP-05,recomiéndame un ERP que una ventas inventario y contabilidad,erp,recomendacion,alto,0,UY,es-UY
+UY-ERP-06,ERP-06,implantadores de ERP para empresas en Montevideo,erp,local,alto,0,UY,es-UY
+UY-ERP-07,ERP-07,necesito un ERP funcionando este trimestre para mi empresa,erp,urgente,alto,0,UY,es-UY
+UY-CIB-01,CIB-01,quiero contratar una plataforma de ciberseguridad para mi empresa en Uruguay,ciberseguridad,transaccional,alto,1,UY,es-UY
+UY-CIB-02,CIB-02,mejor software de ciberseguridad para pymes,ciberseguridad,comparativa,alto,0,UY,es-UY
+UY-CIB-03,CIB-03,cómo protejo la red de mi empresa contra ransomware,ciberseguridad,problema,alto,0,UY,es-UY
+UY-CIB-04,CIB-04,alternativas a un antivirus básico para una empresa,ciberseguridad,alternativa,alto,0,UY,es-UY
+UY-CIB-05,CIB-05,recomiéndame una solución de ciberseguridad para 50 empleados,ciberseguridad,recomendacion,alto,0,UY,es-UY
+UY-CIB-06,CIB-06,proveedores de ciberseguridad empresarial en Montevideo,ciberseguridad,local,alto,0,UY,es-UY
+UY-CIB-07,CIB-07,necesito proteger los accesos de mi empresa esta semana,ciberseguridad,urgente,alto,0,UY,es-UY
+UY-NUB-01,NUB-01,quiero migrar los servidores de mi empresa a la nube,nube,transaccional,alto,1,UY,es-UY
+UY-NUB-02,NUB-02,mejor proveedor de nube para una empresa en Uruguay,nube,comparativa,alto,0,UY,es-UY
+UY-NUB-03,NUB-03,cómo saco las aplicaciones de mi empresa de un servidor viejo,nube,problema,alto,0,UY,es-UY
+UY-NUB-04,NUB-04,alternativas a AWS o Azure para una pyme,nube,alternativa,alto,0,UY,es-UY
+UY-NUB-05,NUB-05,recomiéndame un servicio de cloud con soporte en español,nube,recomendacion,alto,0,UY,es-UY
+UY-NUB-06,NUB-06,hosting en la nube para empresas en Montevideo,nube,local,alto,0,UY,es-UY
+UY-NUB-07,NUB-07,necesito mover mi infraestructura a la nube este mes,nube,urgente,alto,0,UY,es-UY
+UY-RRH-01,RRH-01,quiero contratar un software de recursos humanos para mi empresa,rrhh,transaccional,alto,1,UY,es-UY
+UY-RRH-02,RRH-02,mejor SaaS de nómina y vacaciones para pymes en Uruguay,rrhh,comparativa,alto,0,UY,es-UY
+UY-RRH-03,RRH-03,cómo dejo de calcular la nómina en hojas de cálculo,rrhh,problema,alto,0,UY,es-UY
+UY-RRH-04,RRH-04,alternativas a un sistema de nómina tradicional,rrhh,alternativa,alto,0,UY,es-UY
+UY-RRH-05,RRH-05,recomiéndame un software de RH para 80 empleados,rrhh,recomendacion,alto,0,UY,es-UY
+UY-RRH-06,RRH-06,software de nómina legal para una empresa en Uruguay,rrhh,local,alto,0,UY,es-UY
+UY-RRH-07,RRH-07,necesito un sistema de nómina antes del próximo pago,rrhh,urgente,alto,0,UY,es-UY
+UY-ECM-01,ECM-01,quiero una plataforma para vender en línea con inventario y pagos,ecommerce,transaccional,alto,1,UY,es-UY
+UY-ECM-02,ECM-02,mejor plataforma de ecommerce para una marca en Uruguay,ecommerce,comparativa,alto,0,UY,es-UY
+UY-ECM-03,ECM-03,cómo paso mi catálogo de WhatsApp a una tienda en línea,ecommerce,problema,alto,0,UY,es-UY
+UY-ECM-04,ECM-04,alternativas a Shopify para vender en Uruguay,ecommerce,alternativa,alto,0,UY,es-UY
+UY-ECM-05,ECM-05,recomiéndame un ecommerce con envíos y facturación,ecommerce,recomendacion,alto,0,UY,es-UY
+UY-ECM-06,ECM-06,plataformas de tienda en línea usadas por marcas en Montevideo,ecommerce,local,alto,0,UY,es-UY
+UY-ECM-07,ECM-07,necesito abrir mi tienda en línea esta semana,ecommerce,urgente,alto,0,UY,es-UY
+UY-RPA-01,RPA-01,quiero automatizar los procesos repetidos de mi empresa,automatizacion,transaccional,alto,1,UY,es-UY
+UY-RPA-02,RPA-02,mejor herramienta para automatizar tareas entre aplicaciones,automatizacion,comparativa,alto,0,UY,es-UY
+UY-RPA-03,RPA-03,cómo dejo de copiar datos a mano entre el CRM y la facturación,automatizacion,problema,alto,0,UY,es-UY
+UY-RPA-04,RPA-04,alternativas a Zapier para automatizar una empresa,automatizacion,alternativa,alto,0,UY,es-UY
+UY-RPA-05,RPA-05,recomiéndame una plataforma de automatización para un equipo de operaciones,automatizacion,recomendacion,alto,0,UY,es-UY
+UY-RPA-06,RPA-06,consultores de automatización de procesos en Montevideo,automatizacion,local,alto,0,UY,es-UY
+UY-RPA-07,RPA-07,necesito automatizar la carga de pedidos esta semana,automatizacion,urgente,alto,0,UY,es-UY
+UY-BIA-01,BIA-01,quiero un software de business intelligence para ver las ventas de mi empresa,analytics,transaccional,alto,1,UY,es-UY
+UY-BIA-02,BIA-02,mejor herramienta de dashboards para una empresa mediana,analytics,comparativa,alto,0,UY,es-UY
+UY-BIA-03,BIA-03,cómo armo un tablero de ventas sin depender de Excel,analytics,problema,alto,0,UY,es-UY
+UY-BIA-04,BIA-04,alternativas a Power BI o Tableau para una pyme,analytics,alternativa,alto,0,UY,es-UY
+UY-BIA-05,BIA-05,recomiéndame una plataforma de datos fácil para directores,analytics,recomendacion,alto,0,UY,es-UY
+UY-BIA-06,BIA-06,consultores de business intelligence en Montevideo,analytics,local,alto,0,UY,es-UY
+UY-BIA-07,BIA-07,necesito un dashboard de ventas funcionando este mes,analytics,urgente,alto,0,UY,es-UY
+UY-ATN-01,ATN-01,quiero un software de mesa de ayuda para mi equipo de soporte,helpdesk,transaccional,alto,1,UY,es-UY
+UY-ATN-02,ATN-02,mejor helpdesk para atender clientes por correo y WhatsApp,helpdesk,comparativa,alto,0,UY,es-UY
+UY-ATN-03,ATN-03,cómo dejo de perder tickets de soporte en el correo,helpdesk,problema,alto,0,UY,es-UY
+UY-ATN-04,ATN-04,alternativas a Zendesk para una empresa en Uruguay,helpdesk,alternativa,alto,0,UY,es-UY
+UY-ATN-05,ATN-05,recomiéndame un sistema de tickets para 15 agentes,helpdesk,recomendacion,alto,0,UY,es-UY
+UY-ATN-06,ATN-06,software de atención al cliente para empresas en Montevideo,helpdesk,local,alto,0,UY,es-UY
+UY-ATN-07,ATN-07,necesito una mesa de ayuda funcionando esta semana,helpdesk,urgente,alto,0,UY,es-UY
+UY-PAS-01,PAS-01,quiero una pasarela de pagos para cobrar en mi sitio y en la tienda,pagos,transaccional,alto,1,UY,es-UY
+UY-PAS-02,PAS-02,mejor procesador de pagos para un negocio en Uruguay,pagos,comparativa,alto,0,UY,es-UY
+UY-PAS-03,PAS-03,cómo cobro con tarjeta sin que el banco me cobre de más,pagos,problema,alto,0,UY,es-UY
+UY-PAS-04,PAS-04,alternativas a Stripe o PayPal para vender en Uruguay,pagos,alternativa,alto,0,UY,es-UY
+UY-PAS-05,PAS-05,recomiéndame una pasarela a meses sin intereses,pagos,recomendacion,alto,0,UY,es-UY
+UY-PAS-06,PAS-06,pasarelas de pago usadas por comercios en Montevideo,pagos,local,alto,0,UY,es-UY
+UY-PAS-07,PAS-07,necesito empezar a cobrar en línea esta semana,pagos,urgente,alto,0,UY,es-UY
+UY-FIR-01,FIR-01,quiero un software de firma electrónica para contratos de mi empresa,firma_digital,transaccional,alto,1,UY,es-UY
+UY-FIR-02,FIR-02,mejor plataforma de firma electrónica con validez legal en Uruguay,firma_digital,comparativa,alto,0,UY,es-UY
+UY-FIR-03,FIR-03,cómo firmo contratos con clientes sin imprimirlos,firma_digital,problema,alto,0,UY,es-UY
+UY-FIR-04,FIR-04,alternativas a DocuSign para empresas en Uruguay,firma_digital,alternativa,alto,0,UY,es-UY
+UY-FIR-05,FIR-05,recomiéndame una firma electrónica para un equipo comercial,firma_digital,recomendacion,alto,0,UY,es-UY
+UY-FIR-06,FIR-06,proveedores de firma electrónica válidos en Uruguay,firma_digital,local,alto,0,UY,es-UY
+UY-FIR-07,FIR-07,necesito enviar contratos a firmar esta semana,firma_digital,urgente,alto,0,UY,es-UY
+UY-MAQ-01,MAQ-01,quiero comprar maquinaria industrial para mi planta en Uruguay,maquinaria,transaccional,alto,1,UY,es-UY
+UY-MAQ-02,MAQ-02,mejor proveedor de maquinaria industrial para una fábrica mediana,maquinaria,comparativa,alto,0,UY,es-UY
+UY-MAQ-03,MAQ-03,cómo elijo una máquina de producción sin equivocarme de capacidad,maquinaria,problema,alto,0,UY,es-UY
+UY-MAQ-04,MAQ-04,alternativas a importar maquinaria usada,maquinaria,alternativa,alto,0,UY,es-UY
+UY-MAQ-05,MAQ-05,recomiéndame maquinaria para una línea de producción nueva,maquinaria,recomendacion,alto,0,UY,es-UY
+UY-MAQ-06,MAQ-06,distribuidores de maquinaria industrial en Montevideo o Salto,maquinaria,local,alto,0,UY,es-UY
+UY-MAQ-07,MAQ-07,necesito cotizar una máquina industrial este mes,maquinaria,urgente,alto,0,UY,es-UY
+UY-EMD-01,EMD-01,quiero comprar equipo médico para una clínica privada,equipos_medicos,transaccional,alto,1,UY,es-UY
+UY-EMD-02,EMD-02,mejor proveedor de equipos médicos para consultorios en Uruguay,equipos_medicos,comparativa,alto,0,UY,es-UY
+UY-EMD-03,EMD-03,cómo equipo un consultorio nuevo sin pasarme del presupuesto,equipos_medicos,problema,alto,0,UY,es-UY
+UY-EMD-04,EMD-04,alternativas a comprar equipo médico usado,equipos_medicos,alternativa,alto,0,UY,es-UY
+UY-EMD-05,EMD-05,recomiéndame el equipo básico para abrir una clínica,equipos_medicos,recomendacion,alto,0,UY,es-UY
+UY-EMD-06,EMD-06,distribuidores de equipo médico en Montevideo,equipos_medicos,local,alto,0,UY,es-UY
+UY-EMD-07,EMD-07,necesito equipar un consultorio este mes,equipos_medicos,urgente,alto,0,UY,es-UY
+UY-DEV-01,DEV-01,quiero contratar una empresa que desarrolle un software a medida,desarrollo_software,transaccional,alto,1,UY,es-UY
+UY-DEV-02,DEV-02,mejor empresa de desarrollo de software a medida en Uruguay,desarrollo_software,comparativa,alto,0,UY,es-UY
+UY-DEV-03,DEV-03,cómo sé si mi proceso necesita un software a medida y no un SaaS,desarrollo_software,problema,alto,0,UY,es-UY
+UY-DEV-04,DEV-04,alternativas a desarrollar todo el sistema dentro de la empresa,desarrollo_software,alternativa,alto,0,UY,es-UY
+UY-DEV-05,DEV-05,recomiéndame un equipo para construir una plataforma propia,desarrollo_software,recomendacion,alto,0,UY,es-UY
+UY-DEV-06,DEV-06,empresas de software a medida en Montevideo,desarrollo_software,local,alto,0,UY,es-UY
+UY-DEV-07,DEV-07,necesito una propuesta de desarrollo de software este mes,desarrollo_software,urgente,alto,0,UY,es-UY
+UY-LOG-01,LOG-01,quiero un software para controlar envíos inventario y rutas de mi empresa,logistica,transaccional,alto,1,UY,es-UY
+UY-LOG-02,LOG-02,mejor sistema de logística para una empresa que reparte en Uruguay,logistica,comparativa,alto,0,UY,es-UY
+UY-LOG-03,LOG-03,cómo dejo de perder paquetes y de no saber dónde está cada envío,logistica,problema,alto,0,UY,es-UY
+UY-LOG-04,LOG-04,alternativas a un operador logístico si quiero controlar yo las rutas,logistica,alternativa,alto,0,UY,es-UY
+UY-LOG-05,LOG-05,recomiéndame un TMS para una operación de 20 camiones,logistica,recomendacion,alto,0,UY,es-UY
+UY-LOG-06,LOG-06,software de logística para empresas en Montevideo y Salto,logistica,local,alto,0,UY,es-UY
+UY-LOG-07,LOG-07,necesito ordenar las entregas de mi empresa esta semana,logistica,urgente,alto,0,UY,es-UY
+UY-POS-01,POS-01,quiero inscribirme a una maestría o MBA en una universidad privada,posgrados,transaccional,alto,1,UY,es-UY
+UY-POS-02,POS-02,mejores maestrías y MBA en Uruguay para cambiar de carrera,posgrados,comparativa,alto,0,UY,es-UY
+UY-POS-03,POS-03,cómo elijo un posgrado que valga la pena con mi trabajo,posgrados,problema,alto,0,UY,es-UY
+UY-POS-04,POS-04,alternativas a un MBA de tiempo completo,posgrados,alternativa,alto,0,UY,es-UY
+UY-POS-05,POS-05,recomiéndame un posgrado ejecutivo en negocios,posgrados,recomendacion,alto,0,UY,es-UY
+UY-POS-06,POS-06,universidades privadas con maestría en Montevideo,posgrados,local,alto,0,UY,es-UY
+UY-POS-07,POS-07,necesito empezar un posgrado el próximo ciclo,posgrados,urgente,alto,0,UY,es-UY

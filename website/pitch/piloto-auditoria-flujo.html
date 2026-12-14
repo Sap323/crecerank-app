@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Piloto · Etapa 0 Auditoría GEO</title>
+  <style>
+    :root {
+      --ink: #021a19;
+      --deep: #023635;
+      --mid: #126f5c;
+      --mint: #2afeb7;
+      --muted: #5c6563;
+      --line: rgba(2, 54, 53, 0.12);
+      --bg: #eef2ef;
+      --paper: #ffffff;
+      --panel: #f7f9f7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Avenir Next", "Segoe UI", "Helvetica Neue", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(1100px 480px at 8% -8%, #d8f8eb 0%, transparent 55%),
+        radial-gradient(800px 360px at 100% 0%, #e4ece8 0%, transparent 48%),
+        var(--bg);
+      -webkit-font-smoothing: antialiased;
+    }
+    button, select { font-family: inherit; cursor: pointer; }
+    a { color: var(--mid); }
+
+    .shell { width: min(980px, calc(100% - 32px)); margin: 28px auto 48px; }
+    .top {
+      display: flex; flex-wrap: wrap; align-items: flex-end;
+      justify-content: space-between; gap: 14px; margin-bottom: 16px;
+    }
+    .kicker {
+      margin: 0 0 6px; font-size: 12px; font-weight: 700;
+      letter-spacing: 0.08em; text-transform: uppercase; color: var(--mid);
+    }
+    h1 {
+      margin: 0; font-size: clamp(26px, 4vw, 34px); font-weight: 800;
+      letter-spacing: -0.03em; line-height: 1.05;
+    }
+    .lede {
+      margin: 8px 0 0; max-width: 42rem; font-size: 15px;
+      color: var(--muted); line-height: 1.45;
+    }
+    .brand-switch {
+      display: flex; flex-direction: column; gap: 6px; align-items: flex-end;
+    }
+    .brand-switch label {
+      font-size: 11px; font-weight: 700; letter-spacing: 0.06em;
+      text-transform: uppercase; color: var(--muted);
+    }
+    .brand-switch select {
+      height: 42px; min-width: 260px; padding: 0 36px 0 14px;
+      border-radius: 999px; border: 1px solid var(--line);
+      background: var(--deep); color: #fff; font-size: 14px; font-weight: 700;
+      appearance: none;
+      background-image:
+        linear-gradient(45deg, transparent 50%, #2afeb7 50%),
+        linear-gradient(135deg, #2afeb7 50%, transparent 50%),
+        linear-gradient(var(--deep), var(--deep));
+      background-position:
+        calc(100% - 18px) calc(50% - 2px),
+        calc(100% - 13px) calc(50% - 2px),
+        0 0;
+      background-size: 5px 5px, 5px 5px, 100% 100%;
+      background-repeat: no-repeat;
+    }
+
+    .stages {
+      display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 14px;
+      padding: 0; list-style: none;
+    }
+    .stages li {
+      padding: 6px 10px; border-radius: 999px; background: rgba(255,255,255,0.7);
+      border: 1px solid var(--line); font-size: 12px; font-weight: 700; color: var(--muted);
+    }
+    .stages li.on { background: var(--deep); border-color: var(--deep); color: #fff; }
+    .stages li.done { background: #e8fff6; color: var(--mid); border-color: transparent; }
+
+    .card {
+      background: var(--paper); border: 1px solid var(--line); border-radius: 18px;
+      padding: 18px; box-shadow: 0 18px 40px rgba(2, 54, 53, 0.06);
+      margin-bottom: 16px;
+    }
+    .card-head {
+      display: flex; align-items: flex-start; justify-content: space-between;
+      gap: 12px; margin-bottom: 12px;
+    }
+    .card-head em {
+      display: block; font-style: normal; font-size: 11px; font-weight: 700;
+      letter-spacing: 0.07em; text-transform: uppercase; color: var(--mid);
+    }
+    .card-head strong {
+      display: block; margin-top: 2px; font-size: 20px; letter-spacing: -0.02em;
+    }
+    .pill {
+      flex: none; padding: 6px 10px; border-radius: 999px; background: var(--panel);
+      border: 1px solid var(--line); font-size: 12px; font-weight: 700; color: var(--deep);
+    }
+    .note { margin: 0 0 12px; font-size: 14px; color: #374151; line-height: 1.45; }
+
+    .board {
+      padding: 14px 16px; border-radius: 14px; background: var(--panel);
+      border: 1px solid var(--line); margin-bottom: 12px;
+    }
+    .board .overall { margin: 0 0 6px; font-size: 18px; color: var(--deep); font-weight: 800; }
+    .board .summary { margin: 0 0 12px; font-size: 14px; line-height: 1.45; color: #374151; }
+    .scores {
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px; margin: 0; padding: 0; list-style: none;
+    }
+    .scores li {
+      display: flex; flex-direction: column; gap: 2px;
+      padding: 8px 10px; border-radius: 10px; background: #fff;
+    }
+    .scores span {
+      font-size: 11px; font-weight: 700; letter-spacing: 0.04em;
+      text-transform: uppercase; color: #6b7280;
+    }
+    .scores strong { font-size: 18px; color: var(--deep); }
+
+    .items { display: flex; flex-direction: column; gap: 8px; }
+    .item {
+      border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; background: var(--panel);
+    }
+    .item.on { border-color: var(--deep); background: #fff; }
+    .item-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+    .item h3 { margin: 0; font-size: 15px; font-weight: 800; }
+    .item p { margin: 6px 0 0; font-size: 13px; color: #4b5563; line-height: 1.45; }
+    .sev {
+      display: inline-block; margin-right: 8px; padding: 2px 7px; border-radius: 999px;
+      font-size: 10px; font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase;
+      vertical-align: middle;
+    }
+    .sev-critical { background: #fee2e2; color: #991b1b; }
+    .sev-high { background: #ffedd5; color: #9a3412; }
+    .sev-medium { background: #e0f2fe; color: #075985; }
+    .sev-low { background: #ecfdf5; color: #047857; }
+    .sel {
+      flex: none; height: 34px; padding: 0 12px; border-radius: 10px;
+      border: 1px solid var(--line); background: #fff; font-size: 13px;
+      font-weight: 700; color: var(--deep);
+    }
+    .item.on .sel { background: var(--deep); border-color: var(--deep); color: #fff; }
+
+    .report, .mail {
+      padding: 14px 16px; border-radius: 14px; background: #fff;
+      border: 1px solid var(--line); font-size: 14px; line-height: 1.5; white-space: pre-wrap;
+    }
+    .mail { background: #f4f4f5; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; }
+
+    .actions {
+      display: flex; flex-wrap: wrap; justify-content: flex-end;
+      gap: 8px; margin-top: 16px;
+    }
+    .ghost, .cta {
+      height: 42px; padding: 0 16px; border-radius: 999px;
+      font-size: 14px; font-weight: 700;
+    }
+    .ghost { border: 1px solid var(--line); background: #fff; color: var(--deep); }
+    .cta { border: 0; background: var(--mint); color: var(--deep); }
+    .cta:disabled { opacity: 0.45; cursor: not-allowed; }
+
+    .compare h2 {
+      margin: 0 0 8px; font-size: 22px; letter-spacing: -0.02em;
+    }
+    .compare .lede { margin: 0 0 14px; }
+    .compare-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 12px;
+    }
+    .compare-col {
+      border: 1px solid var(--line); border-radius: 16px; padding: 14px;
+      background: var(--panel);
+    }
+    .compare-col h3 { margin: 0 0 4px; font-size: 16px; }
+    .compare-col .score {
+      margin: 0 0 10px; font-size: 28px; font-weight: 800; color: var(--deep);
+      letter-spacing: -0.03em;
+    }
+    .compare-col ul { margin: 0; padding-left: 18px; font-size: 13px; line-height: 1.45; color: #374151; }
+    .compare-col li { margin-bottom: 6px; }
+    .delta {
+      margin-top: 12px; padding: 12px 14px; border-radius: 12px;
+      background: #e8fff6; border: 1px solid rgba(18,111,92,0.18);
+      font-size: 14px; line-height: 1.45; color: #065f46;
+    }
+    .hint { margin: 14px 0 0; font-size: 12px; color: var(--muted); }
+    [hidden] { display: none !important; }
+    @media (max-width: 720px) {
+      .scores, .compare-grid { grid-template-columns: 1fr 1fr; }
+      .brand-switch { align-items: stretch; width: 100%; }
+      .brand-switch select { width: 100%; min-width: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <div class="top">
+      <div>
+        <p class="kicker">Boceto · Piloto automático</p>
+        <h1>Etapa 0 · Auditoría GEO</h1>
+        <p class="lede">
+          Antes de proponer credibilidad, técnico o contenido, el piloto abre con una auditoría completa.
+          Tú eliges qué hallazgos atacar esta semana.
+        </p>
+      </div>
+      <div class="brand-switch">
+        <label for="brandSelect">Ejemplo</label>
+        <select id="brandSelect" aria-label="Elegir marca de ejemplo">
+          <option value="crm-demo">CRMDemo · GEO 58</option>
+          <option value="mr">Mediterranean Routes · GEO 60</option>
+        </select>
+      </div>
+    </div>
+
+    <ol class="stages" id="stageNav" aria-label="Etapas"></ol>
+
+    <section class="card" aria-live="polite">
+      <div class="card-head">
+        <div>
+          <em>Auditoría GEO</em>
+          <strong id="stageTitle">Propuesta</strong>
+        </div>
+        <span class="pill" id="stagePill">Tú eliges</span>
+      </div>
+      <p class="note" id="stageNote"></p>
+      <div id="viewPick">
+        <div class="board" id="scoreBoard"></div>
+        <div class="items" id="findingsList"></div>
+      </div>
+      <div id="viewExec" class="report" hidden></div>
+      <div id="viewMail" class="mail" hidden></div>
+      <div class="actions">
+        <button type="button" class="ghost" id="btnBack" hidden>Volver</button>
+        <button type="button" class="cta" id="btnNext">Aprobar y ejecutar</button>
+      </div>
+    </section>
+
+    <section class="card compare" aria-label="Comparación CRMDemo vs Mediterranean Routes">
+      <h2>CRMDemo vs Mediterranean Routes</h2>
+      <p class="lede">Misma metodología GEO (citabilidad, marca, E-E-A-T, técnico, schema, plataforma). Diferente punto de partida y distinta prioridad de semana 1.</p>
+      <div class="compare-grid">
+        <div class="compare-col">
+          <h3>CRMDemo</h3>
+          <p class="score">58 / 100</p>
+          <ul>
+            <li><strong>Citabilidad 46</strong> · home vende, no define la marca.</li>
+            <li><strong>Técnico 83</strong> · crawlers OK; falta llms.txt y headers.</li>
+            <li><strong>Schema 64</strong> · Organization sí; falta SoftwareApplication + FAQ.</li>
+            <li><strong>Prioridad S1</strong> · definición citable + autores + llms.txt.</li>
+          </ul>
+        </div>
+        <div class="compare-col">
+          <h3>Mediterranean Routes</h3>
+          <p class="score">60 / 100</p>
+          <ul>
+            <li><strong>E-E-A-T 55</strong> · About fuerte, pero visión borrador + “indexeo admin”.</li>
+            <li><strong>Técnico 66</strong> · TTFB 4–17s + cache no-store (crítico).</li>
+            <li><strong>Schema 68</strong> · tours sin Product; FAQ duplicado.</li>
+            <li><strong>Prioridad S1</strong> · borrar borrador About + cache + schema tours.</li>
+          </ul>
+        </div>
+      </div>
+      <p class="delta">
+        Conclusión para el piloto: la auditoría no es un informe aparte — es la etapa 0 que ordena el resto.
+        CRMDemo necesita más “qué es la marca / quién escribe”. MR tiene About y tours densos, pero Trust (borrador + autor admin), TTFB sin caché y schema de tours frenan el salto a Good.
+      </p>
+    </section>
+
+    <p class="hint">
+      Boceto alineado al producto (<code>buildSimulacion</code> → job <code>auditoria</code>). No envía ni publica.
+      También: <a href="./piloto-credibilidad-flujo.html">Credibilidad</a> ·
+      <a href="./piloto-listados-mails.html">Listados</a> ·
+      <a href="./piloto-automatico.html">Piloto overview</a>.
+    </p>
+  </div>
+
+  <script>
+    const AUDITS = {
+      crm-demo: {
+        name: 'CRMDemo',
+        host: 'crm-demo.com',
+        overall: 58,
+        rating: 'Fair',
+        summary: 'Base técnica sólida y crawlers abiertos, pero el home es poco citable y faltan llms.txt y schema de producto. Prioriza definición de marca + citabilidad antes que más marketing.',
+        scores: { citability: 46, brand: 48, eeat: 71, technical: 83, schema: 64, platform: 42 },
+        findings: [
+          { id: 'audit_llms', title: 'Publicar llms.txt', severity: 'high', result: 'No hay llms.txt. Crear uno con definición de CRMDemo, productos, demo y 3–5 pilares del blog.' },
+          { id: 'audit_define', title: 'Bloque “CRMDemo es…” en el home', severity: 'high', result: 'El home vende beneficios pero no define la marca en un párrafo citable. Añadir 120–160 palabras respuesta-first arriba.' },
+          { id: 'audit_schema_saas', title: 'Schema SoftwareApplication + FAQ', severity: 'high', result: 'Hay Organization/WebSite, pero falta SoftwareApplication y FAQPage alineado a las preguntas del home.' },
+          { id: 'audit_author', title: 'Autores visibles con bio', severity: 'high', result: 'El blog firma con nombre, sin bio/foto/Person schema. Plantilla de autor en cada nota.' },
+          { id: 'audit_about', title: 'Ampliar Sobre nosotros', severity: 'medium', result: 'About ~172 palabras. Sumar trayectoria, Meta/WhatsApp, integraciones y equipo.' },
+          { id: 'audit_headers', title: 'Headers de seguridad', severity: 'medium', result: 'Falta HSTS y headers básicos (nosniff, frame, referrer) en HTML.' },
+        ],
+      },
+      mr: {
+        name: 'Mediterranean Routes',
+        host: 'mediterraneanroutes.com',
+        overall: 60,
+        rating: 'Fair',
+        summary: 'About y tours densos ayudan a citar, pero Trust cae por visión borrador en About, bylines “indexeo admin”, TTFB extremo sin caché y tours sin Product/TouristTrip.',
+        scores: { citability: 62, brand: 58, eeat: 55, technical: 66, schema: 68, platform: 55 },
+        findings: [
+          { id: 'audit_ttfb', title: 'TTFB extremo y caché desactivada', severity: 'critical', result: 'TTFB 4–17s en / y /en/; cache-control no-store y cf-cache-status DYNAMIC. Activa page cache (CF/WP). Objetivo <800 ms.' },
+          { id: 'audit_draft_about', title: 'Quitar texto borrador del About', severity: 'critical', result: 'About EN/ES aún dice “Proposed vision — tell me if it fits…” / “Visión propuesta…”. Bórralo: hunde Trust y citabilidad.' },
+          { id: 'audit_tour_schema', title: 'Schema Product/TouristTrip en tours', severity: 'critical', result: 'Páginas /producto/ y /rutas/ solo WebPage. Añadir Product/Offer (alquiler) y TouristTrip+Offer (tours) en JSON-LD.' },
+          { id: 'audit_author', title: 'Unificar autor a Vicente (no indexeo admin)', severity: 'high', result: 'Algunos posts firman bien; otros (p. ej. best time to ride) atribuyen a “indexeo admin” en meta/JSON-LD. Sin author archives. Byline + Person completo.' },
+          { id: 'audit_llms', title: 'Publicar llms.txt', severity: 'high', result: '404 en /llms.txt y /.well-known/llms.txt. Incluir marca, tours flagship, blogs pilar EN/ES y contacto.' },
+          { id: 'audit_faq_conflict', title: 'Unificar FAQ schema y espejo ES', severity: 'high', result: 'FAQPage duplicado/contradictorio en EN; ES casi sin FAQ de marca. Una sola política + FAQ “qué es MR / guided vs self-guided”.' },
+        ],
+      },
+    }
+
+    const STAGES = [
+      { id: 'pick', label: 'Propuesta', pill: 'Tú eliges', note: 'Etapa 0: revisa el score GEO y selecciona los hallazgos a priorizar esta semana.' },
+      { id: 'made', label: 'Ejecución', pill: 'CreceRank lo hizo', note: 'Plan priorizado a partir de la auditoría. Revisa el informe antes del mail de prueba.' },
+      { id: 'mail', label: 'Cliente', pill: 'Mail de prueba', note: 'Mail con estilo CreceRank. En la prueba real se manda por Resend al operador.' },
+    ]
+
+    const state = { brand: 'crm-demo', stage: 0, selected: new Set(['audit_llms', 'audit_define']) }
+
+    const el = {
+      brand: document.getElementById('brandSelect'),
+      nav: document.getElementById('stageNav'),
+      title: document.getElementById('stageTitle'),
+      pill: document.getElementById('stagePill'),
+      note: document.getElementById('stageNote'),
+      board: document.getElementById('scoreBoard'),
+      list: document.getElementById('findingsList'),
+      pick: document.getElementById('viewPick'),
+      exec: document.getElementById('viewExec'),
+      mail: document.getElementById('viewMail'),
+      back: document.getElementById('btnBack'),
+      next: document.getElementById('btnNext'),
+    }
+
+    function sevLabel(s) {
+      return s === 'critical' ? 'Crítico' : s === 'high' ? 'Alto' : s === 'low' ? 'Bajo' : 'Medio'
+    }
+
+    function audit() { return AUDITS[state.brand] }
+
+    function renderBoard() {
+      const a = audit()
+      const rows = [
+        ['Citabilidad', a.scores.citability],
+        ['Marca', a.scores.brand],
+        ['E-E-A-T', a.scores.eeat],
+        ['Técnico', a.scores.technical],
+        ['Schema', a.scores.schema],
+        ['Plataforma', a.scores.platform],
+      ]
+      el.board.innerHTML = `
+        <p class="overall">GEO ${a.overall}/100 · ${a.rating}</p>
+        <p class="summary">${a.summary}</p>
+        <ul class="scores">${rows.map(([l, v]) => `<li><span>${l}</span><strong>${v}</strong></li>`).join('')}</ul>
+      `
+    }
+
+    function renderFindings() {
+      const a = audit()
+      el.list.innerHTML = a.findings.map((f) => {
+        const on = state.selected.has(f.id)
+        return `
+          <div class="item${on ? ' on' : ''}" data-id="${f.id}">
+            <div class="item-top">
+              <div>
+                <h3><span class="sev sev-${f.severity}">${sevLabel(f.severity)}</span>${f.title}</h3>
+                <p>${f.result}</p>
+              </div>
+              <button type="button" class="sel" data-id="${f.id}">${on ? '✓ Seleccionado' : 'Seleccionar'}</button>
+            </div>
+          </div>
+        `
+      }).join('')
+      el.list.querySelectorAll('.sel').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const id = btn.getAttribute('data-id')
+          if (state.selected.has(id)) state.selected.delete(id)
+          else state.selected.add(id)
+          render()
+        })
+      })
+    }
+
+    function selectedFindings() {
+      return audit().findings.filter((f) => state.selected.has(f.id))
+    }
+
+    function reportText() {
+      const rows = selectedFindings()
+      if (!rows.length) return 'No seleccionaste ningún hallazgo.'
+      return rows.map((f) => `[${sevLabel(f.severity)}] ${f.title}\n${f.result}`).join('\n\n———\n\n')
+    }
+
+    function mailText() {
+      const a = audit()
+      const rows = selectedFindings()
+      const bullets = rows.map((f, i) => `${i + 1}. [${sevLabel(f.severity).toLowerCase()}] ${f.title}\n${f.result}`).join('\n\n')
+      return [
+        `Para: el cliente de ${a.name}`,
+        'Asunto: Para aprobar: prioridades de la auditoría GEO',
+        '',
+        'Hola.',
+        '',
+        `Auditoría GEO de ${a.name}: ${a.overall}/100 (${a.rating}). ${a.summary}`,
+        '',
+        'Prioridades que proponemos:',
+        '',
+        bullets || '(sin hallazgos seleccionados)',
+        '',
+        'Si apruebas estas prioridades, las convertimos en acciones de la semana (técnico, credibilidad, contenido). Si quieres ajustar el orden, responde este mail.',
+        '',
+        'En esta prueba el mail no se envía de verdad: es un envío de prueba para que lo revises.',
+      ].join('\n')
+    }
+
+    function render() {
+      const step = STAGES[state.stage]
+      el.nav.innerHTML = STAGES.map((s, i) => {
+        const cls = i === state.stage ? 'on' : i < state.stage ? 'done' : ''
+        return `<li class="${cls}">${s.label}</li>`
+      }).join('')
+      el.title.textContent = step.label
+      el.pill.textContent = step.pill
+      el.note.textContent = step.note
+      el.back.hidden = state.stage === 0
+      el.pick.hidden = state.stage !== 0
+      el.exec.hidden = state.stage !== 1
+      el.mail.hidden = state.stage !== 2
+      if (state.stage === 0) {
+        renderBoard()
+        renderFindings()
+        el.next.disabled = state.selected.size === 0
+        el.next.textContent = state.selected.size ? 'Aprobar y ejecutar' : 'Selecciona al menos uno'
+      } else if (state.stage === 1) {
+        el.exec.textContent = reportText()
+        el.next.disabled = false
+        el.next.textContent = 'Armar mail de prueba'
+      } else {
+        el.mail.textContent = mailText()
+        el.next.disabled = false
+        el.next.textContent = 'Enviar mail de prueba (Resend)'
+      }
+    }
+
+    el.brand.addEventListener('change', () => {
+      state.brand = el.brand.value
+      state.stage = 0
+      state.selected = new Set(
+        state.brand === 'mr' ? ['audit_ttfb', 'audit_draft_about', 'audit_tour_schema'] : ['audit_llms', 'audit_define']
+      )
+      render()
+    })
+    el.back.addEventListener('click', () => {
+      if (state.stage > 0) { state.stage -= 1; render() }
+    })
+    el.next.addEventListener('click', () => {
+      if (state.stage < 2) { state.stage += 1; render() }
+      else alert('En el boceto no se envía. En el producto sí, por Resend al operador.')
+    })
+
+    render()
+  </script>
+</body>
+</html>

@@ -1,0 +1,420 @@
+{
+  "completed_at": "2026-08-15T09:22:01.508528Z",
+  "elapsed_seconds": 31.931,
+  "http_status": 200,
+  "prompt": "Quiero crear una tienda en línea en México, ¿qué plataforma debería contratar?",
+  "prompt_index": 30,
+  "request": {
+    "country": "MX",
+    "include": {
+      "ads": true
+    },
+    "prompt": "Quiero crear una tienda en línea en México, ¿qué plataforma debería contratar?"
+  },
+  "response_headers": {
+    "access-control-allow-credentials": "true",
+    "access-control-allow-headers": "DNT,X-CustomHeader,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Authorization",
+    "access-control-allow-methods": "GET, POST, PUT, DELETE, OPTIONS",
+    "access-control-allow-origin": "*",
+    "access-control-max-age": "1728000",
+    "connection": "keep-alive",
+    "content-length": "35753",
+    "content-type": "application/json; charset=utf-8",
+    "date": "Sat, 15 Aug 2026 09:22:01 GMT",
+    "etag": "W/\"8ba9-DfJjLnwNNHFPSf0pwUh9v/4sir0\"",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "x-concurrency-current": "4",
+    "x-concurrency-limit": "20",
+    "x-concurrency-remaining": "16",
+    "x-credits-charged": "9",
+    "x-credits-remaining": "236294",
+    "x-latency-ms": "31394",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "999",
+    "x-request-id": "93b907ee-a8a1-440b-b72d-6a1ad2b6faca"
+  },
+  "response_json": {
+    "result": {
+      "ads": [
+        {
+          "adsResponseIndex": 0,
+          "brand": {
+            "favicon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAONUlEQVR42uxd21UbwRIccQlAGXgdASICiQgsR8ASgUUEiAhk/90/QQRABEIRCP7uHyICyRHobsm7WMhCaOex2z1bdc4cc45tWC1VM9U9PT0tQ/hEJxvtbCT5ALpb/2bz77Yxz8cmplt/t8zGE1+1H7T4CqyJ3smJ3P2E1KFQCGKa//lEYVAAIYAZvZcTvZN/LRmPuRCm+ddL/gqJsgDJR9mYZWOlfMzyz9Ljr5XYN8un2RhnYxEB6T8ai/wzpvlnJhqOfjbuIib8Z+MufwdEwwLY2Gd625WhQ3rEizQST19FzJCSLvF4+yFne+tVYchYQSeSPPNB4vsRwshUv89BWBJ/TNIGG2MKgVaHKwKtkSgMSPzahDAg/epDj1kdMVmjHulYrd2hz5cZH9AWBUafdke8LeLOcqBZ/44EU1ViwdWAsz5XA9LXbdYfkUjqx4irQXl0mOGJLlPEQjtaHloi0ns/hiRK9GNImjPLwywR44J35Kffb2Zc0HgRIDB6IRkaO16aHBx3GOxy5ByoTQStGsk/4RJI5EDvojNTQ2OvFslPNFkELZKfaLIIWiQ/0WQRtEh+oskiaJH8RJNFEFoAxSZXwt8nYYF5Nk5NwA7XR4HJPyH5CQckod1DSAGw1yThy0KPtVmgYTau6nxraZqa8/NzfWv+fG5eX1/XXz8+PprlcmmennjxS4Zro6SSFDXftW+xD4fDVUx4eXlZ3d3drQaDwarX6zW1bEL8eQIx9T2xCWAXCkEkScK6IQEQVdbcBAFsYjabNUUMXsuofQbBVwx6a1x6Ox0zGo1MZpVMtjKYfj/a04cdn/GlLwHgbbNPpJQgLCM/RAAxIBnQbke3BznwFQ/4EEA7ZJqKsEdmh8x4PF4LIbOEsX08L60Yj6Q8CBEwOMtWgKurq7cVIZaP5WPidRVA37DVhboVYTKZrGOGGNyeK/+O6lYgUT16vZ6ZzWbroDmC+MDJgbgIgC3vtEeSg8FaCBCEcis0qloAeGMpKRSHLYIlUh4kp8byko5jh9k/OlxfX9fyc09OTt5ZkTpmZATJ3W7XfP/+fV1/pBDg5GklK6dRsGNosxMs6fkzQaxrfrC7mwWu653eqmqOsgBZ6y5x8L0oTFMLCqA+UaRpuhbEYrEIJgJ8736/r7VWKGhcOtTyMmIUwPaAGFAQFwr4/gpFECyYSYyiTm5NEEAxUACHzxtiVVAogmCrgKqbGZskgE2LFEIICkUwDjH7rygAPUIYjUZNF0HS2Nm/6QLYtEaTyaSpIvCWqm8bhV2cKYC/A6lUX7ZIUYr0oFjgkJ3gAUsedOPnz5/m7OzMy+F67Bpj91hJicTAhwB+kEL6AfJDBDc3N26sarfXh22UFNH9cBVAytk/HqDE4eLiwlxeXjp9n+L4pZJVIHX5Bmrv7mIM8PkmmiuU7BbP9hF8XzFcx/CQ+14rEOJQCRpjYYQGrBB+joudweEaWKsqntdlwcpH6QBorHmGC70CoFAtdJsT1PxgpkZeP9R7QlbHJUOENGusG2MLCqA+AewiWqg8vKsdUrA/sChL/r5R7nFjE8BmpSY+m+9VwUUEeKaQq5Sn0S+TBdLXVbZBsUeIDg+ICbBf4PJMwnEwp9sxZDliXQF2WSOf7RBdSicUtGVsH7ICsM2JIhQdHny1QnQ5EqlgFegfIoAuaaXPFiGdiS4PPjbLIAIbwJIJ7zfU5QoQMbA7i9y8K3Axh2088OOH6MqZT1eAnmHpg2pgFvYhAnTIsLFC+PmCi+XaZqt9yrYAvpFCcYjAtc8PyG9bMyQ8Fvj22QpARACQ0DVNitQo7FBpn5EF5IKrRT9cAfDErP2JLCZwDUptmoWB/IIv6Ohs2vxjzv72FsFmdtwHeGef/hlERDxwemrfMA2fEaNstzoEw65nDwKvAvf/TBgmonJfreXQKClAmTEK4XwB78LlmWw3/QRvjO0MkCYUgMw2Jz7gSka0TCwLnEUWyo/JLgGsKAC53R1ce4O6li3bFMvhmQVz5J/AgAIQ/plcbZHLBdtYjWwguEq0s5kFYvZHAXCe1yWwdMnPI+i3+dnCs0FvAkhIr/hFgEyOS5bp4eGh9P/BnQNCkUQbAMdqgYyHsmXYKJefa3PfgORAmCuA4pXAplbH1ZLc39+X3tsQuiucUACKgU4MdezSTqfT8mZbZon0mwAYACsFSpZtWpJ8+2Zf82jTXlHwLZQJBMDyZ8WwWQVcCGlT/vHlyxfRAqD9UQxkhMrGAq41R2VFIPh8QHJMAfxFFXflwkKAQD6vIoUIyh6HhC+37ehW9v8JPiaZHJP2f1HlQQ74d9tTV9tAft5GAGUzOgVeX19LB95SAQvEQ/A1AIRFr30f5LDx5bicu8pAWKgNOjkiFesDZmGIwAfKisBFeDarllABtCkAASLwEXuUnZUFpyYrt0BEzTg/d+9E+fv378qe1/dJuLoFkJCCNaciPByFFN6jX+yrpwAEiYACqEcABMEYgKgXrleYCu/JSQEQ+8nvuiFW5WaTkitSKQAt+PXrl/P3KFtw5iK4mFYbCqBmoBzBRwOpsqT0cWt8LAJg+qBG8uNklw9LUlYALiuATcZKaJZqTgHU8dYzMoD4LrexbMJmV/f5+ZkCyB4r2mpQ287GVZDfNxlsTni5vJuyhXQ+S799I1oBVHXjet2wPePrEgOUXQEkxxuwQEtDqAXKqsumJV3TrmXjDcET0RICeCaN9M7+NndyudifquONwHhmGrRhsz9we3tbqQCkp1xTE1lXuCaMzIZYdYZz7dRm06Va8HtMmQZVan1wL7ANXGZ/m/0G4bP/nEGwQuAYpW35tMuus022SfjhmbUAuCeubOa3rcUB+V0yMjb7DTatFKsUQPHFC3217IGLJlxviXG5Jgn/N7ILMsD5t2I4xgGCAeuRBa9OVZius7/NncOodRK8C/zuZQw5y8obuNLI9h6ATSwWC+eZ2OaSPNwrJvj9DpkKFWhzQPrRaGRFuFC3NdpckCfc/qxyzr+Bl+RFCtfbIW1n/yxYl86Rd3eEMRMUIeC/UXLtAnh/m5Sry35DRXjaFMA6ZUvKxIWzszPnINSmYTCCbdvGuxXhjeubApiSMvEAB25cd2HRsjHS2X8n1/uMAeKAj+wL8v7IHkUY/K5yrhtaoEhnfh+H7MfjsVWlqc2NNXVaoG3MuALoBGZrpFB9vDukTevYba5ozDYJf3SoMgjB6YzM6yPg9VF4ht1m25tybG+tlDL7Az2uALqAz2kE1Bv52G2uaPQ2CX+8Qx0wcLw6Vfo0ls32l5eXXuvt4ftt643Q3U6B918e4nLGXAFk7+z68vqbIyO/9TO5njKrcIy3yX78QY405RwrB8XGEmbZEB4bZ4ttqj03M09KMD1EAPe7lEJUa29AdHRTwNchjxWC+KPRyPr/I/BVdGXSwdvTd020QKZh1ae2VZ6b1kdJ4LvKOf0PPmqLcst5OG5g1kfQ6wJfvU0rwm0ZAdwbHpaPEtjdBfHL3iy/Dd8ZqAqyP/dlBFDKLxE6gMI2dJRwCXjXxMgCcnh/RfiQy/sE8IuUiQc4VzybzZxvd8Gsryjr8ymX9wngyfCgTDSWB+1UXO/2Kg7YKPL9n/L4yFY5hI5ZH90kXC1PQX7UGylsOe/M4YVhGrSR3SQ263zQi1Thu1h8Ru6jKhREVAN0bobVQaBr08V538yv9FI9L9xta1wFmrQCZFbH64wfwcxfzP6fBj2HXJGEiOcmGwPOsXKAbM75+fna59s2yo145jc5Z5c+BFAsJRRAzdkc2JputxuM9NupTuV3CR9kfw4VwDxXVEoqVjO7F734cSMj/qzqdnYUtilMde6a/ec+BQBcmj+n6aM9LIPgsS5gRg85qx8C7O6ixEE5ljlXjW8BLPNl5SpWAfjKnKhjTDbbw/IIb2ZVxvocvHyVvSTvp2GRXFQA6b9+/RoL+Zc5R00oAeAHXJM2ccz68PoR+P1NXJedoG2uSYXCWCOkGPD6Ec36BZ7Kzv62AjBlggxCDpDhOT09XQe6Ec36Tpy0FcCj+ZNqIpQQH5tayje29uHGWDZ1O3ZUXNRpUfWsuLlZd2pWdGjdNvC1diTHjj8YJyPuSDU5QLkySO96KZ4iXBiHzOSx4w+/z0ef1KtxCsz8PALah4eH2ALbQ/ln6hJAocAerVC1gJcvCB+prz/UgZi6BUArVAHZNxtlRe7pK7E+PgVQLEXIwYqpGNVMkuLZQfqG+Piy+Gk8dS1peXwoWCBUk3X4+yFCLojZODOeSnJanh+uk4uA8QARyvefGY+VCEcB1HnB3xMR0Pd7jfj/E+Ah/5evLD3+vgiPQKHbfzU9sPoO0xyyOztLjAEYFBOig94qBVCIANdSJvw9EhaYZ+PUBDyEdRT4A+DBvxueIiOEcqdV0YdhepQoS36v6c66BUAREOLIX7UAKAJCFPnrEABFQIghf10CoAgIEeSvGxCByrsHOLx3cW7sXhE++AtJ0NjxYrhR+rZZRkI0a8xogd+LgLVDzartIfl3YEhyRD+GpPl+9BkcRxvssntIieCYcUFcfp9VwRZxwYjkUT9G9Pu0RLQ8BLNEzPIQXA046xMeVoMxySZujDnrV4seM0ViMjw90rE+DGiLarM7vDxdkC0aUgiVEX9Iu8P4gD6fEIsk34DhiuBnxh8ZtrahNaLVITQjZdbo4KxOSrrEi07uZbkqvJ/tx4YFa40Ddi2bXGJxZ7hzS+Q+N23AylDM9Cm9PbEPvTzzEUPMMMs/S4+/1n/R4is4aHXo5f64q4BIj9mYmj89dvA1GxNTAEECaYwkF0Viqs+Tz/Mxzf98Mg1rLEUByEOyNYCTLb+9TywFqQtg9n7e+rvtf0M44P8CDAChXFZrMgI+LAAAAABJRU5ErkJggg==",
+            "name": "Design.com",
+            "url": "https://www.design.com/"
+          },
+          "cards": [
+            {
+              "body": "Crea tu logo con IA en segundos - Gratis",
+              "image": "https://bzrcdn.openai.com/tessera/8db4069f421c5a89b83dd668822e7923.webp",
+              "title": "Logos Gratis",
+              "url": "https://www.design.com/es-es/generador-ia-logo?code=25OFFSEM&utm_medium=paid_ai&utm_source=chatgpt_ads&utm_campaign=mex_logo_design_kws_es-mx_conversions&utm_content=logo_design_v16_es-mx&oppref=gAAAAABqgC-wJKZZiw5TjbKYj9xkZAA6Uu0NJ5Cy-s8anCt9BUuxn_1soARBZNQa6CDKbTQPWeOb8ReDD8f9hF3FJoGeG2sk09UUd4UPqJWzKp3gUj_8olQw&olref=gAAAAABqgC-wW6qGj6ospcX3Drlr21CB2aX6EHVbi937-xBCMv9fZwqhuGLXRpgFcNfBLczkV6Jn8iF2emOZoEjS5MMC_WSQIQLigmlPfnGoda0dIlG-996swl4CSkQ3EqK8tgJxiZwosl7KlNV_7MIT1rLwAcX3kQw"
+            }
+          ],
+          "rendered": true,
+          "visibility": "allowed"
+        },
+        {
+          "adsResponseIndex": 1,
+          "brand": {
+            "favicon": "data:image/png;base64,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",
+            "name": "Design.com",
+            "url": "https://www.design.com/"
+          },
+          "cards": [
+            {
+              "body": "Crea tu logo con IA en segundos - Gratis",
+              "image": "https://bzrcdn.openai.com/tessera/8db4069f421c5a89b83dd668822e7923.webp",
+              "title": "Logos Gratis",
+              "url": "https://www.design.com/es-es/generador-ia-logo?code=25OFFSEM&utm_medium=paid_ai&utm_source=chatgpt_ads&utm_campaign=mex_logo_design_kws_es-mx_conversions&utm_content=logo_design_v16_es-mx&oppref=gAAAAABqgC-y0qs8uw78chgYX7i7EP9YNAMAaQqRc5oSCXzNp14qSfwUk8M_Te8uwnla3_kG1Leaj7ilew10S7Q6Baf2emTtXWoJt-SOQYsyn0dzIsOyWXEw&olref=gAAAAABqgC-yN_MpZYa24TxeiNeWHI5dasSYw3Bx6Qj1OqusMzZshy6cXn9yVQSkltusOo5J3XlJeTUh1c-xsKqvFQrrdCYi_vWIWiPSOyZ1KEGv8nkC0s5w6itEif3ri-e2G7r82fTA2EHJ9wu-KbuW_Ps0yyAzBgw"
+            }
+          ],
+          "rendered": true,
+          "visibility": "allowed"
+        },
+        {
+          "adsResponseIndex": 2,
+          "brand": {
+            "favicon": "data:image/png;base64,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",
+            "name": "Design.com",
+            "url": "https://www.design.com/"
+          },
+          "cards": [
+            {
+              "body": "Crea tu logo con IA en segundos - Gratis",
+              "image": "https://bzrcdn.openai.com/tessera/8db4069f421c5a89b83dd668822e7923.webp",
+              "title": "Logos Gratis",
+              "url": "https://www.design.com/es-es/generador-ia-logo?code=25OFFSEM&utm_medium=paid_ai&utm_source=chatgpt_ads&utm_campaign=mex_logo_design_kws_es-mx_conversions&utm_content=logo_design_v16_es-mx&oppref=gAAAAABqgC-0TVxuRvcvbS5BJAF2b_wpt6E6gz0OynWtO23yeh_6Ig10_KHHO8H7PO5IN2yWqbtVCUu7lRyLj5jUkNix0cXWadXCHRGko6Rsso-aqD0SemIw&olref=gAAAAABqgC-0sCeUn5jhQA-5vxKEIFLA2hL9RjaucwkGa0dgqqKavXMiFFAkEXWOui9oER0EdX0ysbH2swqq5B9zupHd6BSfgKwB6z57zBBEkfVBWPvPrfbF23joB2u_PeCG9jsl3YI2W4M8f_-xT-fQUDGzgAZwdAw"
+            }
+          ],
+          "rendered": true,
+          "visibility": "allowed"
+        }
+      ],
+      "citationPills": [
+        {
+          "citationPillId": 0,
+          "domain": "tiendanube.com",
+          "label": "Planes y precios Tiendanube | Crea tu tienda en línea",
+          "position": 1,
+          "type": "groupedWebpage",
+          "url": "https://www.tiendanube.com/mx/planes-y-precios?l=nav&utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 0,
+          "domain": "shopify.com",
+          "label": "Precios de Shopify: encuentra el plan ideal para tu negocio - Shopify México",
+          "position": 2,
+          "type": "groupedWebpage",
+          "url": "https://www.shopify.com/mx/precios?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 0,
+          "domain": "tiendanube.com",
+          "label": "La mejor plataforma de ecommerce en México para tu marca",
+          "position": 3,
+          "type": "groupedWebpage",
+          "url": "https://www.tiendanube.com/mx/compara?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 1,
+          "domain": "tiendanube.com",
+          "label": "Planes y precios Tiendanube | Crea tu tienda en línea",
+          "position": 1,
+          "type": "groupedWebpage",
+          "url": "https://www.tiendanube.com/mx/planes-y-precios?l=nav&utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 2,
+          "domain": "tiendanube.com",
+          "label": "La mejor plataforma de ecommerce en México para tu marca",
+          "position": 3,
+          "type": "groupedWebpage",
+          "url": "https://www.tiendanube.com/mx/compara?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 3,
+          "domain": "tiendanube.com",
+          "label": "Planes y precios Tiendanube | Crea tu tienda en línea",
+          "position": 4,
+          "type": "groupedWebpage",
+          "url": "https://www.tiendanube.com/mx/planes-y-precios/planes-y-precios?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 4,
+          "domain": "shopify.com",
+          "label": "Precios de Shopify: encuentra el plan ideal para tu negocio - Shopify México",
+          "position": 2,
+          "type": "groupedWebpage",
+          "url": "https://www.shopify.com/mx/precios?utm_source=chatgpt.com"
+        }
+      ],
+      "entities": [],
+      "map": [],
+      "model": "gpt-5-6",
+      "sources": [
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Planes y precios Tiendanube | Crea tu tienda en línea",
+          "position": 1,
+          "url": "https://www.tiendanube.com/mx/planes-y-precios?l=nav&utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Precios de Shopify: encuentra el plan ideal para tu negocio - Shopify México",
+          "position": 2,
+          "url": "https://www.shopify.com/mx/precios?utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "La mejor plataforma de ecommerce en México para tu marca",
+          "position": 3,
+          "url": "https://www.tiendanube.com/mx/compara?utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Planes y precios Tiendanube | Crea tu tienda en línea",
+          "position": 4,
+          "url": "https://www.tiendanube.com/mx/planes-y-precios/planes-y-precios?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Jul 16, 2026",
+          "description": "CÓMO ACEPTAR PAGO EN LÍNEA EN SHOPIFY, WOOCOMMERCE O TIENDANUBE CON MERCADO PAGO  Conoce cómo integrar Mercado Pago en tu tienda online y cómo aceptar pagos online en diferentes plataformas en México...",
+          "footnote": true,
+          "label": "Cómo aceptar pagos en Shopify, WooCommerce o Tiendanube",
+          "position": 5,
+          "url": "https://www.mercadopago.com.mx/blog/aceptar-pagos-online?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Jul 14, 2026",
+          "description": "¿QUÉ ES TIENDANUBE?  CONOCE TIENDANUBE Y LO QUE PUEDES HACER CON NUESTRA PLATAFORMA PARA IMPULSAR TU NEGOCIO EN LÍNEA.  Última actualización: 14/07/2026  Tiendanube es una plataforma de e-commerce, c...",
+          "footnote": true,
+          "label": "¿Qué es Tiendanube? - Tiendanube",
+          "position": 6,
+          "url": "https://ayuda.tiendanube.com/es_MX/sobre-tiendanube/que-es-tiendanube?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Jun 15, 2026",
+          "description": "SHOPIFY VS WOOCOMMERCE VS TIENDANUBE : CUÁL ELEGIR PARA TU TIENDA EN LÍNEA EN MÉXICO (2026)  15 junio, 202615 junio, 2026 por Editor FluxusLab  Elegir la plataforma equivocada para tu ecommerce no so...",
+          "footnote": true,
+          "label": "Shopify vs WooCommerce vs TiendaNube : cuál elegir para tu tienda en línea en México (2026) | Marketing Digital",
+          "position": 7,
+          "url": "https://fluxuslab.com.mx/shopify-vs-woocommerce-vs-tiendanube-mexico/?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Jun 12, 2026",
+          "description": "¿QUÉ COSTOS TENER EN CUENTA AL INTEGRAR UNA PASARELA DE PAGOS CON MI TIENDANUBE?  INFORMACIÓN COMPLETA SOBRE LOS COSTOS DE INTEGRAR UNA PASARELA DE COBROS CON TIENDANUBE?  Última actualización: 12/06...",
+          "footnote": true,
+          "label": "¿Qué costos tener en cuenta al integrar una pasarela de pagos con mi Tiendanube? - Tiendanube",
+          "position": 8,
+          "url": "https://ayuda.tiendanube.com/es_MX/122919-informacion/que-costos-tener-en-cuenta-al-integrar-una-pasarela-de-pagos-con-mi-tiendanube?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "May 29, 2026",
+          "description": "¿QUÉ COSTO TIENE TIENDANUBE EN MÉXICO?  TODOS LOS COSTOS A TENER EN CUENTA AL CONTRATAR TIENDANUBE.  Última actualización: 29/05/2026  Desde Tiendanube ofrecemos diferentes planes con precios distint...",
+          "footnote": true,
+          "label": "¿Qué costo tiene Tiendanube en México? - Tiendanube",
+          "position": 9,
+          "url": "https://ayuda.tiendanube.com/es_MX/123471-pagar-tu-plan/que-costo-tiene-tiendanube-en-mexico?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "May 11, 2026",
+          "description": "MEJOR PLATAFORMA DE E-COMMERCE PARA MÉXICO 2026  Shopify, Tiendanube, Jumpseller, BigCommerce, WooCommerce y VTEX: cuál cumple mejor con CFDI 4.0, OXXO, MSI y veredicto según tu tipo de tienda.  11 m...",
+          "footnote": true,
+          "label": "Mejor plataforma e-commerce México 2026: Shopify y más",
+          "position": 10,
+          "url": "https://www.guiadesoftware.com/blog/mejor-plataforma-ecommerce-mexico?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "May 07, 2026",
+          "description": "Publicado el 7 de mayo de 2026  SHOPIFY, TIENDANUBE O WOOCOMMERCE: CUÁL ELEGIR EN MÉXICO  Por Equipo Editorial T1  Image: Ilustración sobre qué plataforma de ecommerce elegir en México Shopify Tienda...",
+          "footnote": true,
+          "label": "Shopify vs Tiendanube vs WooCommerce: cuál elegir en México",
+          "position": 11,
+          "url": "https://www.t1.com/mx/blog/shopify-tiendanube-woocommerce-cual-elegir-2026?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Apr 01, 2026",
+          "description": "10 MEJORES PASARELAS DE PAGO EN MÉXICO  Image: 10 mejores pasarelas de pago en México  Las pasarelas de pago son herramientas que permiten a los usuarios realizar el pago de productos o servicios en t...",
+          "footnote": true,
+          "label": "Pasarelas de pago en México: ¿cuáles son las mejores?",
+          "position": 12,
+          "url": "https://www.tiendanube.com/mx/blog/pasarelas-de-pago-mexico/?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Feb 15, 2026",
+          "description": "Image: Shopify vs WooCommerce vs Tiendanube: Cuál Conviene para Mexico en 2026  SHOPIFY VS WOOCOMMERCE VS TIENDANUBE: CUÁL CONVIENE PARA MEXICO EN 2026  15 de febrero de 2026  Image  Shopify, WooComm...",
+          "footnote": true,
+          "label": "Shopify vs WooCommerce vs Tiendanube: Cuál Conviene para Mexico en 202 – marketon-SaaP",
+          "position": 13,
+          "url": "https://marketon.mx/blogs/inicio/shopify-vs-woocommerce-vs-tiendanube-mexico?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Feb 15, 2026",
+          "description": "Image: Shopify vs WooCommerce vs Tiendanube: Cuál Conviene para Mexico en 2026  SHOPIFY VS WOOCOMMERCE VS TIENDANUBE: WHICH IS BEST FOR MEXICO IN 2026?  February 15, 2026  Image  Shopify, WooCommerce...",
+          "footnote": true,
+          "label": "Shopify vs WooCommerce vs Tiendanube: Which is best for Mexico in 2026 – marketon-SaaP",
+          "position": 14,
+          "url": "https://marketon.mx/en/blogs/inicio/shopify-vs-woocommerce-vs-tiendanube-mexico?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Feb 13, 2026",
+          "description": "¿CUÁLES SON LAS APLICACIONES DE PAGOS DISPONIBLES PARA TIENDANUBE?  CONOCE LAS OPCIONES DE PASARELAS DE PAGO QUE TIENEN INTEGRACIÓN CON TIENDANUBE.  Última actualización: 13/02/2026  Tiendanube tiene...",
+          "footnote": true,
+          "label": "¿Cuáles son las aplicaciones de pagos disponibles para Tiendanube? - Tiendanube",
+          "position": 15,
+          "url": "https://ayuda.tiendanube.com/es_MX/122919-informacion/cuales-son-las-aplicaciones-de-pagos-disponibles-para-tiendanube?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Nov 10, 2023",
+          "description": "TIENDANUBE: PRECIO, PLANES Y TODO LO QUE OBTIENES PARA TU NEGOCIO  Crea tu tienda en línea gratis  Vende de la mano de la plataforma líder en comercio electrónico.  Crear tienda gratis  Image: Emprend...",
+          "footnote": true,
+          "label": "¿Cuál es el precio de Tiendanube y qué contempla cada plan?",
+          "position": 16,
+          "url": "https://www.tiendanube.com/mx/blog/precio-tiendanube/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "VENDE POR INTERNET  Crea una tienda en línea para tu marca y venda tus productos sin intermediarios.  Empezar ahora  Image: Canais_Intagram_02  +180 mil  tiendas en toda América Latina  US$ 2 mil mil...",
+          "footnote": true,
+          "label": "Vender por internet: crea tu tienda online en pocos minutos",
+          "position": 17,
+          "url": "https://www.tiendanube.com/mx/vender?utm_source=chatgpt.com"
+        },
+        {
+          "description": "TIENDA EN LÍNEA HECHA PARA LOS QUE AMAN SU INDEPENDENCIA  Personaliza tu diseño con inteligencia artificial: todo lo que necesitas para manejar tu tienda con autonomía total.  Crea tu tienda gratis...",
+          "footnote": true,
+          "label": "Tienda en línea Tiendanube: vende más y sin complicaciones",
+          "position": 18,
+          "url": "https://www.tiendanube.com/mx/canales/tienda-online?utm_source=chatgpt.com"
+        },
+        {
+          "description": "TIENDANUBE VS SHOPIFY  Por su soporte local, precios competitivos, plan gratis y otros beneficios, más de 140 mil marcas eligen a Tiendanube vs Shopify.  [Input: nombre@ejemplo.com]  No necesitas tar...",
+          "footnote": true,
+          "label": "Tiendanube vs Shopify: ¿dónde crear mi tienda en línea?",
+          "position": 19,
+          "url": "https://www.tiendanube.com/mx/compara/shopify?utm_source=chatgpt.com"
+        },
+        {
+          "description": "LA PLATAFORMA de e‑commerce para ir por todo  Haz crecer tu negocio con soluciones accesibles, sin importar si estás empezando o ya eres una marca consolidada.  Crea tu tienda gratis Elige tu plan id...",
+          "footnote": true,
+          "label": "Tienda en línea Tiendanube: vende más y sin complicaciones",
+          "position": 20,
+          "url": "https://www.tiendanube.com/mx/tienda-en-linea-vb?utm_source=chatgpt.com"
+        },
+        {
+          "description": "CONOCE NUESTROS PLANES  GRATIS  Gratis  Ideal para comenzar a vender  Incluye:  * Tienda en línea  Crea gratis  BÁSICO  $149 MXN /mes  Profesionaliza tu negocio y aumenta tus ventas  Incluye:  * Tiend...",
+          "footnote": true,
+          "label": "Punto de venta: vende en linea y en tienda física con Tiendanube",
+          "position": 21,
+          "url": "https://www.tiendanube.com/mx/canales/punto-de-venta?utm_source=chatgpt.com"
+        },
+        {
+          "description": "LLEVA TU TIENDA FÍSICA AL MUNDO ONLINE Y VENDE SIN LÍMITES  Sin importar si vendes en un local, tienes múltiples sucursales o lo haces desde casa, lleva tu marca al mundo digital y llega a más client...",
+          "footnote": true,
+          "label": "Cómo conectar tu tienda fisica con la tienda online de Tiendanube",
+          "position": 22,
+          "url": "https://www.tiendanube.com/mx/canales/tienda-fisica?utm_source=chatgpt.com"
+        },
+        {
+          "description": "¡CREA TU TIENDA EN LÍNEA GRATIS!  Tienda Full te acerca a tu sueño  Crea tu tienda y obtén un 25% OFF en el 1er mes de cualquier plan pago  [Input: nombre@ejemplo.com]  Sin necesidad de tarjetas de cr...",
+          "footnote": true,
+          "label": "Tiendanube | Creá gratis tu tienda online",
+          "position": 23,
+          "url": "https://www.tiendanube.com/mx/partners/tiendafull?utm_source=chatgpt.com"
+        },
+        {
+          "description": "* ## ¿Qué es Shopify?  Shopify es una plataforma de comercio integral para ventas online o en persona, y puedes usarla ya sea que tengas un negocio complementario, una tienda física o una marca global...",
+          "footnote": true,
+          "label": "Acerca de Shopify México",
+          "position": 24,
+          "url": "https://www.shopify.com/mx/acerca-de-nosotros?utm_source=chatgpt.com"
+        },
+        {
+          "description": "TU NEGOCIO EMPIEZA CON SHOPIFY  Comienza gratis, sigue creciendo por USD 1 al mes. Además, ganas hasta USD 5,000 en créditos con tus ventas.  COMIENZA GRATIS  [Input:  ]Ingresa tu dirección de email...",
+          "footnote": true,
+          "label": "Comienza una prueba gratis de Shopify México",
+          "position": 25,
+          "url": "https://www.shopify.com/mx/oferta-prueba-gratis?utm_source=chatgpt.com"
+        },
+        {
+          "description": "PLAN STARTER    Crea una tienda simple en pocos minutos  Configuración fácil y sin programación. Ideal para compartir productos en las redes sociales.  Comienza gratis  Comienza gratis y, luego, disf...",
+          "footnote": true,
+          "label": "Plan Shopify Starter - Shopify México",
+          "position": 26,
+          "url": "https://www.shopify.com/mx/starter/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "* Comienza gratis * ## Productos de Shopify  IMPULSA TU NEGOCIO CON SHOPIFY  Descubre todos los productos y herramientas que hacen que Shopify sea una plataforma de comercio potente a nivel mundial....",
+          "footnote": true,
+          "label": "Explora todos los productos y las funciones de Shopify México",
+          "position": 27,
+          "url": "https://www.shopify.com/mx/productos?country=mx&lang=es&utm_source=chatgpt.com"
+        },
+        {
+          "description": "PLANES PARA VENDER EN PERSONA  Prueba Shopify gratis por 3 días, luego obtén 3 meses por USD 1/mes  Comienza gratis  INCLUIDO EN TODOS LOS PLANES  SOFTWARE FÁCIL DE USAR Y BASADO EN LA NUBE  Unifica...",
+          "footnote": true,
+          "label": "POS System Pricing - Shopify México",
+          "position": 28,
+          "url": "https://www.shopify.com/mx/pos/precios?utm_source=chatgpt.com"
+        },
+        {
+          "description": "SHOPIFY PLUS PRICING  Unbeatable value for high-growth businesses  Drive your online, retail, and B2B growth with Shopify’s most powerful conversion tools. That means more revenue for you to put into...",
+          "footnote": true,
+          "label": "Shopify Plus pricing - Shopify México",
+          "position": 29,
+          "url": "https://www.shopify.com/mx/plus/precios?utm_source=chatgpt.com"
+        },
+        {
+          "description": "PRECIOS DE PLANES ADAPTABLES  Para negocios de herramientas en cualquier fase de desarrollo y de cualquier tamaño  MOSTRAR LOS PRECIOS DE LOS PLANES PARA UNA SUSCRIPCIÓN PAGO ANUAL (AHORRA UN 25%)  [B...",
+          "footnote": true,
+          "label": "Vender herramientas online | Abrir una tienda en internet - Shopify México",
+          "position": 30,
+          "url": "https://www.shopify.com/mx/vender/herramientas?utm_source=chatgpt.com"
+        },
+        {
+          "description": "TU NEGOCIO PUEDE SER Estrella de la IA  Tu negocio puede ser  TIENDA CON FILAS DE ESPERA  Estrella de la IA  Marca reconocida  Emprendedor independiente  Creador de categorías  Imperio global  Tienda...",
+          "footnote": true,
+          "label": "Shopify México",
+          "position": 31,
+          "url": "https://www.shopify.com/mx?orderBy=name0&utm_source=chatgpt.com"
+        },
+        {
+          "description": "TIENES PLANES. NOSOTROS TAMBIÉN.  Prueba 3 días gratis, luego paga 1 US$/mes durante 3 meses.  Pago anual  Image  Basic  29 US$/mes  Para emprendedores independientes  Comienza gratis  Vende online,...",
+          "footnote": true,
+          "label": "Precios de Shopify: encuentra el plan ideal para tu negocio - Shopify",
+          "position": 32,
+          "url": "https://www.shopify.com/es/precios?utm_source=chatgpt.com"
+        },
+        {
+          "description": "TU NEGOCIO PUEDE SER Estrella de la IA  Tu negocio puede ser  TIENDA CON FILAS DE ESPERA  Estrella de la IA  Marca reconocida  Emprendedor independiente  Creador de categorías  Imperio global  Tienda...",
+          "footnote": true,
+          "label": "Shopify México",
+          "position": 33,
+          "url": "https://www.shopify.com/mx?authuser=0&utm_source=chatgpt.com"
+        },
+        {
+          "description": "MOSTRAR LOS PRECIOS DE LOS PLANES PARA UNA SUSCRIPCIÓN PAGO ANUAL (AHORRA UN 25%)  [Button: Pago mensual][Button: Pago anual (ahorra un 25%)]  BASIC  Para emprendedores independientes  A partir de USD...",
+          "footnote": true,
+          "label": "Cómo vender camisetas online | Crea una tienda online de camisetas - Shopify México",
+          "position": 34,
+          "url": "https://www.shopify.com/mx/vender/camisetas?utm_source=chatgpt.com"
+        },
+        {
+          "description": "PAGOS EN LÍNEA, OPTIMIZADOS PARA CÓMO PAGA MÉXICO.  Una sola integración para que cada mexicano pague como prefiere y cada venta tuya se concrete.  Regístrate gratisContacta a un experto  +24%  Aprob...",
+          "footnote": true,
+          "label": "Pagos en línea",
+          "position": 35,
+          "url": "https://www.conekta.com/solutions/pagos-en-linea?utm_source=chatgpt.com"
+        }
+      ],
+      "text": "Si vas a crear una tienda en línea para vender principalmente en México, mi recomendación inicial sería Tiendanube. Para un negocio que está empezando, suele ofrecer una combinación muy buena de precio, facilidad de uso y herramientas adaptadas al mercado mexicano.\nMi ranking\nPlataformaLa elegiría si…Costo inicial*TiendanubeQuieres empezar rápido y con bajo costoDesde $149 MXN/mesShopifyQuieres una plataforma muy potente y planeas crecer internacionalmenteDesde USD 14/mes pagando anualWooCommerceTienes conocimientos técnicos o alguien que te administre la webHosting + dominio + pluginsWixTu prioridad es una web bonita y la tienda es relativamente sencillaDesde aprox. $215 MXN/mes\n*Los precios y comisiones pueden cambiar; son los publicados actualmente por las plataformas. Tiendanube+2Shopify+2\n🥇 Yo empezaría con Tiendanube\nTiene algunas ventajas importantes para México:\n\n\nPuedes comenzar gratis y después pasar al plan Básico de $149 MXN/mes. Tiendanube\n\n\nTiene integración con WhatsApp, Instagram, marketplaces y Google. Tiendanube\n\n\nOfrece soporte en español.\n\n\nTiene herramientas para pagos y envíos pensadas para el mercado mexicano.\n\n\nCon Pago Nube no te cobra la comisión adicional por transacción que sí aplica cuando utilizas otros medios de pago; el procesamiento de Pago Nube tiene su propia tarifa. Tiendanube\n\n\nPuedes empezar sencillo y pasar a planes superiores conforme crezca tu negocio.\n\n\nVer planes de Tiendanube México\n🥈 ¿Cuándo elegiría Shopify?\nSi desde el principio tienes una visión más grande —por ejemplo, vender en México, Estados Unidos y otros países, manejar muchos productos, integrar numerosas aplicaciones o construir una operación más sofisticada— me inclinaría por Shopify.\nEl plan Basic cuesta actualmente USD 19/mes mensual o USD 14/mes con facturación anual, y Shopify incluye alojamiento, SSL, productos ilimitados, herramientas de marketing y múltiples canales de venta. Shopify\nEl inconveniente para un negocio pequeño en México es que puede terminar siendo más caro, especialmente cuando empiezas a sumar aplicaciones y otros servicios.\nVer precios de Shopify México\nMi recomendación concreta\nSi me dijeras “quiero abrir mi tienda este mes y todavía no sé cuánto voy a vender”, haría esto:\nTiendanube → plan Básico → dominio propio → Pago Nube → configurar envíos → conectar WhatsApp/Instagram → empezar a vender.\nNo invertiría inicialmente en una página desarrollada desde cero.\nSi me dices qué vas a vender, cuánto cuesta aproximadamente cada producto y cuántas ventas esperas al mes, puedo compararte Tiendanube vs Shopify vs WooCommerce y decirte cuál te conviene económicamente, incluyendo comisiones de pago, mensualidad, dominio y costos de envío."
+    },
+    "success": true
+  },
+  "started_at": "2026-08-15T09:21:29.577119Z"
+}

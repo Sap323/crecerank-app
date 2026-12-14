@@ -1,0 +1,540 @@
+{
+  "completed_at": "2026-08-15T09:21:34.221910Z",
+  "elapsed_seconds": 27.281,
+  "http_status": 200,
+  "prompt": "¿Qué universidad en línea de México recomiendas para estudiar una maestría?",
+  "prompt_index": 27,
+  "request": {
+    "country": "MX",
+    "include": {
+      "ads": true
+    },
+    "prompt": "¿Qué universidad en línea de México recomiendas para estudiar una maestría?"
+  },
+  "response_headers": {
+    "access-control-allow-credentials": "true",
+    "access-control-allow-headers": "DNT,X-CustomHeader,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Authorization",
+    "access-control-allow-methods": "GET, POST, PUT, DELETE, OPTIONS",
+    "access-control-allow-origin": "*",
+    "access-control-max-age": "1728000",
+    "connection": "keep-alive",
+    "content-length": "28547",
+    "content-type": "application/json; charset=utf-8",
+    "date": "Sat, 15 Aug 2026 09:21:34 GMT",
+    "etag": "W/\"6f83-eJWq7bHiB1HmX37JOOrFV2oW+Eo\"",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "x-concurrency-current": "4",
+    "x-concurrency-limit": "20",
+    "x-concurrency-remaining": "16",
+    "x-credits-charged": "9",
+    "x-credits-remaining": "236321",
+    "x-latency-ms": "26782",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "999",
+    "x-request-id": "389d03aa-036d-4b3e-8e3e-0dedb11a92cb"
+  },
+  "response_json": {
+    "result": {
+      "ads": [],
+      "citationPills": [
+        {
+          "citationPillId": 0,
+          "domain": "cuaed.unam.mx",
+          "label": "Oferta Educativa · SUAyED UNAM",
+          "position": 1,
+          "type": "groupedWebpage",
+          "url": "https://cuaed.unam.mx/suayed/pages/oferta-educativa.html?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 0,
+          "description": "POSGRADO  ¿LA UNAM CUENTA CON POSGRADO EN LÍNEA?  En la modalidad abierta, la Facultad de Medicina Veterinaria y Zootecnia (FMVZ), a través de su Coordinación del Sistema de Universidad Abierta y Espe...",
+          "domain": "faq-escolar.cuaed.unam.mx",
+          "label": "FAQ SUAYED -",
+          "position": 34,
+          "type": "searchResult",
+          "url": "https://faq-escolar.cuaed.unam.mx/index.php?action=overview&lang=es&sid=57933620&utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 1,
+          "domain": "online.anahuac.mx",
+          "label": "Maestrías en Línea | Anáhuac Online",
+          "position": 3,
+          "type": "groupedWebpage",
+          "url": "https://online.anahuac.mx/maestrias-en-linea/?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 2,
+          "domain": "online.anahuac.mx",
+          "label": "Educación en línea de alto nivel | Anáhuac Online",
+          "position": 4,
+          "type": "groupedWebpage",
+          "url": "https://online.anahuac.mx/?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 3,
+          "domain": "uvm.mx",
+          "label": "Nuevas Maestrías y Posgrados UVM",
+          "position": 5,
+          "type": "groupedWebpage",
+          "url": "https://uvm.mx/oferta-academica/maestrias-posgrados-online?utm_source=chatgpt.com"
+        }
+      ],
+      "entities": [
+        {
+          "name": "Universidad Nacional Autónoma de México",
+          "type": "organization"
+        },
+        {
+          "name": "Universidad Anáhuac México",
+          "type": "organization"
+        },
+        {
+          "name": "Universidad del Valle de México",
+          "type": "organization"
+        }
+      ],
+      "map": [],
+      "model": "gpt-5-6",
+      "sources": [
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Oferta Educativa · SUAyED UNAM",
+          "position": 1,
+          "url": "https://cuaed.unam.mx/suayed/pages/oferta-educativa.html?utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "FAQ SUAYED -",
+          "position": 2,
+          "url": "https://faq-escolar.cuaed.unam.mx/index.php?action=overview&lang=es&sid=57933620&utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Maestrías en Línea | Anáhuac Online",
+          "position": 3,
+          "url": "https://online.anahuac.mx/maestrias-en-linea/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Educación en línea de alto nivel | Anáhuac Online",
+          "position": 4,
+          "url": "https://online.anahuac.mx/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Nuevas Maestrías y Posgrados UVM",
+          "position": 5,
+          "url": "https://uvm.mx/oferta-academica/maestrias-posgrados-online?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Jul 27, 2026",
+          "description": "* Orientación vocacional  Si tengo dudas sobre qué carrera elegir, ¿a dónde puedo acudir?  La Dirección General de Orientación y Atención Educativa (DGOAE) es la dependencia encargada de orientar a la...",
+          "footnote": true,
+          "label": "Preguntas frecuentes | Portal UNAM",
+          "position": 6,
+          "url": "https://www.unam.mx/preguntas-frecuentes?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Jun 10, 2026",
+          "description": "INFORMACIÓN OFICIAL DE ANÁHUAC ONLINE  Image  Octavio Adrián Dorantes Vázquez  * 10 de junio de 2026 20:27 * Actualización  PROPÓSITO DEL ARTÍCULO  ESTE ARTÍCULO REÚNE LOS PRINCIPALES CANALES OFICIAL...",
+          "footnote": true,
+          "label": "Información oficial de Anáhuac Online – Anáhuac Online",
+          "position": 7,
+          "url": "https://soporte.onlineanahuac.mx/hc/es-419/articles/41127580163735-Informaci%C3%B3n-oficial-de-An%C3%A1huac-Online?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Apr 23, 2026",
+          "description": "Integrando ciencia, tecnología e innovación  COORDINACIÓN DE DOCENCIA  ESTUDIOS DE POSGRADO  * Reglamentos * Servicio social * Prácticas o residencias profesionales * Estancias Académicas * Estudios...",
+          "footnote": true,
+          "label": "ICAT | Posgrados",
+          "position": 8,
+          "url": "https://www.icat.unam.mx/posgrados/?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Mar 12, 2026",
+          "description": "MAESTRÍA EN LÍNEA EN MÉXICO: COSTOS, VENTAJAS Y OPCIONES  Escrito por mila comms | 12-mar-2026 6:00:00    Una maestría en línea en México es un posgrado con validez oficial SEP (RVOE) que puedes estud...",
+          "footnote": true,
+          "label": "Maestría en línea en México: costos, ventajas y opciones",
+          "position": 9,
+          "url": "https://blog.uvm.mx/maestria-en-linea-mexico-costos-opciones?hs_amp=true&utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Mar 05, 2026",
+          "description": "MAESTRÍA EN LÍNEA O PRESENCIAL, ¿CUÁL ELEGIR? | BLOG UVM  Escrito por Alma Mejía | 05-mar-2026 15:00:00    Elegir entre una maestría en línea o presencial depende de tu tiempo, tu estilo de aprendizaj...",
+          "footnote": true,
+          "label": "Maestría en línea o presencial, ¿cuál elegir? | Blog UVM",
+          "position": 10,
+          "url": "https://blog.uvm.mx/maestria-en-linea-o-presencial-cual-elegir?hs_amp=true&utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Mar 04, 2026",
+          "description": "ESTUDIAR UNA MAESTRÍA EN 2026: OPCIONES Y REQUISITOS  Escrito por Alma Mejía | 04-mar-2026 15:00:00  Estudiar una maestría en 2026 es una decisión estratégica si buscas mejorar tu perfil, especializar...",
+          "footnote": true,
+          "label": "Estudiar una maestría en 2026: opciones y requisitos",
+          "position": 11,
+          "url": "https://blog.uvm.mx/estudiar-una-maestria?hs_amp=true&utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Nov 28, 2025",
+          "description": "FSO RANKING 2023 CALIFICA A UNIVERSIDAD TECMILENIO COMO UNA LAS MEJORES UNIVERSIDADES POR SU POSGRADO EN LÍNEA  Por: Tecmilenio noviembre 28 2025  Image: time 3 min  Image: topic maestrias en linea...",
+          "footnote": true,
+          "label": "FSO Ranking 2023 califica a Universidad Tecmilenio como una las mejores universidades por su posgrado en línea",
+          "position": 12,
+          "url": "https://blog.tecmilenio.mx/articulos/fso-ranking-califica-tecmilenio-mejor-posgrado-en-linea?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Nov 20, 2025",
+          "description": "RAZONES QUE HICIERON A TECMILENIO LA MEJOR UNIVERSIDAD ONLINE EN MÉXICO  Por: Universidad Tecmilenio noviembre 20 2025  Image: time 4 min  Image: topic carreras profesionales  Image: topic carreras p...",
+          "footnote": true,
+          "label": "Razones que hicieron a Tecmilenio la mejor universidad online en México",
+          "position": 13,
+          "url": "https://blog.tecmilenio.mx/articulos/tecmilenio-la-mejor-universidad-online-en-mexico?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Nov 20, 2025",
+          "description": "INGENIERÍAS EN LÍNEA QUE OFRECE TECMILENIO  Por: Universidad Tecmilenio noviembre 20 2025  Image: time 4 min  La educación en línea cada día cobra mayor popularidad y presencia en México y el mundo,...",
+          "footnote": true,
+          "label": "Ingenierías en línea que ofrece Tecmilenio",
+          "position": 14,
+          "url": "https://blog.tecmilenio.mx/articulos/que-licenciaturas-ingenierias-en-linea-puedo-estudiar-tecmilenio?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Nov 20, 2025",
+          "description": "TOP 5 CARRERAS PARA ESTUDIAR EN LÍNEA EN MÉXICO  Por: Universidad Tecmilenio noviembre 20 2025  Image: time 6 min  Image: topic carreras profesionales  Image: topic Bienestar Integral  Durante la pan...",
+          "footnote": true,
+          "label": "5 carreras de alta demanda que se pueden estudiar en línea",
+          "position": 15,
+          "url": "https://blog.tecmilenio.mx/articulos/5-carreras-que-se-pueden-estudiar-en-linea?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Nov 19, 2025",
+          "description": "¿ESTUDIAR UNA MAESTRÍA EN LÍNEA O PRESENCIAL, CUÁL ELEGIR?  Por: Universidad Tecmilenio noviembre 19 2025  Image: time 2 min  Image: topic maestrias presenciales  Image: topic maestrias en linea  Ima...",
+          "footnote": true,
+          "label": "¿Estudiar una maestría en línea o presencial, cuál elegir?",
+          "position": 16,
+          "url": "https://blog.tecmilenio.mx/articulos/elegir-maestria-en-linea-o-presencial-cual-estudiar?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Nov 19, 2025",
+          "description": "¿QUÉ MAESTRÍA ESTUDIAR EN LÍNEA PARA SER UN MEJOR LÍDER?  Por: Universidad Tecmilenio noviembre 19 2025  Image: time 5 min  Image: topic maestrias en linea   Hace cinco años ––en 2016––, cuando traba...",
+          "footnote": true,
+          "label": "¿Qué maestría estudiar en línea para ser un mejor líder?",
+          "position": 17,
+          "url": "https://blog.tecmilenio.mx/articulos/que-maestrias-en-linea-estudiar-para-ser-buen-lider?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Nov 18, 2025",
+          "description": "TECMILENIO: MAESTRÍAS EN LÍNEA ENTRE LAS MEJORES EN ESPAÑOL  Por: Universidad Tecmilenio noviembre 18 2025  Image: time 3 min  Image: topic Educación Continua  Este año Tecmilenio escaló dos lugares...",
+          "footnote": true,
+          "label": "Tecmilenio: Maestrías en línea entre las mejores en español",
+          "position": 18,
+          "url": "https://blog.tecmilenio.mx/articulos/mejores-universidades-posgrados-online-espanol?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Nov 18, 2024",
+          "description": "MEJORES PLATAFORMAS PARA ESTUDIAR UNA MAESTRÍA EN LÍNEA EN MÉXICO  Escrito por mila comms | 18-nov-2024 15:30:00  Estudiar una maestría solía implicar cambiar de ciudad, invertir en transporte o vivir...",
+          "footnote": true,
+          "label": "Mejores plataformas para estudiar una Maestría en línea en México",
+          "position": 19,
+          "url": "https://blog.uvm.mx/maestria-en-linea-en-mexico-mejores-plataformas-para-estudiar?hs_amp=true&utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Oct 24, 2024",
+          "description": "¿LA UNAM CUENTA CON POSGRADO EN LÍNEA?  En la modalidad abierta, la Facultad de Medicina Veterinaria y Zootecnia (FMVZ), a través de su Coordinación del Sistema de Universidad Abierta y Especializaci...",
+          "footnote": true,
+          "label": "FAQ SUAYED - Posgrado",
+          "position": 20,
+          "url": "https://faq-escolar.cuaed.unam.mx/index.php?solution_id=1058&utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Apr 27, 2022",
+          "description": "¿CUÁLES SON LOS FORMATOS DE ESTUDIO QUE PREFIEREN ESTUDIAR EN CDMX?  Por: Universidad Tecmilenio abril 27 2022  Image: time 2 min  Image: topic connect  Desde los primeros meses de 2020, la pandemia...",
+          "footnote": true,
+          "label": "¿Cuáles son los formatos de estudio que prefieren estudiar en CDMX?",
+          "position": 21,
+          "url": "https://blog.tecmilenio.mx/articulos/modalidades-de-estudio-online-hibridas-cdmx?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Nov 04, 2021",
+          "description": "* # Próximo 6 de noviembre cierra periodo de registro para maestrías en línea de UDGVirtual  Se trata de programas educativos únicos en la Red Universitaria, dirigido a distintos perfiles profesional...",
+          "footnote": true,
+          "label": "Próximo 6 de noviembre cierra periodo de registro para maestrías en línea de UDGVirtual | UDGPlus",
+          "position": 22,
+          "url": "https://www.udgvirtual.udg.mx/noticia/proximo-6-noviembre-cierra-periodo-registro-maestrias-en-linea-udgvirtual?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Nov 03, 2021",
+          "description": "* # Maestría en línea de UDGVirtual contribuye a la mejora de la gestión pública  Los alumnos de la maestría en Gobierno Electrónico desarrollan proyectos para hacer sus organizaciones más eficientes...",
+          "footnote": true,
+          "label": "Maestría en línea de UDGVirtual contribuye a la mejora de la gestión pública | UDGPlus",
+          "position": 23,
+          "url": "https://www.udgvirtual.udg.mx/noticia/maestria-linea-udgvirtual-contribuye-mejora-gestion-publica?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "May 12, 2021",
+          "description": "* # Calidad y flexibilidad, características de los posgrados en línea de la UdeG  Cuatro maestrías en línea de UDGVirtual, se encuentran en el Programa Nacional de Posgrados de Calidad de Conacyt  Ca...",
+          "footnote": true,
+          "label": "Calidad y flexibilidad, características de los posgrados en línea de la UdeG | UDGPlus",
+          "position": 24,
+          "url": "https://www.udgvirtual.udg.mx/noticia/calidad-y-flexibilidad-caracteristicas-posgrados-en-linea-udeg?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Nov 09, 2020",
+          "description": "5 SEÑALES DE QUE ES MOMENTO DE AMPLIAR TU CAMPO LABORAL  Por: Universidad Tecmilenio noviembre 09 2020  Image: time 5 min  Image: topic maestrias presenciales  Image: topic maestrias en linea  Image:...",
+          "footnote": true,
+          "label": "5 señales de que es momento de ampliar tu campo laboral",
+          "position": 25,
+          "url": "https://blog.tecmilenio.mx/articulos/5-se%C3%B1ales-momento-ampliar-campo-laboral?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Nov 03, 2020",
+          "description": "* Jueves 4 de Junio de 2026 |  * # Inscripciones para maestrías en línea de UDGVirtual cierran este 4 de noviembre  El inicio de cursos para el calendario 2021-A, está previsto para el próximo 18 de...",
+          "footnote": true,
+          "label": "Inscripciones para maestrías en línea de UDGVirtual cierran este 4 de noviembre | UDGPlus",
+          "position": 26,
+          "url": "https://www.udgvirtual.udg.mx/noticia/inscripciones-maestrias-en-linea-udgvirtual-cierran-4-noviembre?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Oct 05, 2020",
+          "description": "* # Inicia periodo de inscripción para maestrías en línea de UDGVirtual  Las clases para el calendario 2021-A comienzan el próximo 18 de enero  Cinco maestrías en línea conforman la oferta educativa...",
+          "footnote": true,
+          "label": "Inicia periodo de inscripción para maestrías en línea de UDGVirtual | UDGPlus",
+          "position": 27,
+          "url": "https://www.udgvirtual.udg.mx/noticia/inicia-periodo-inscripcion-maestrias-en-linea-udgvirtual?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Oct 30, 2018",
+          "description": "* # Aprueba CGU la creación de nuevas licenciaturas y maestrías en línea  Mercadotecnia digital, Desarrollo de sistemas Web y Gestión de la cultura son algunas de las áreas de estudio  La creación en...",
+          "footnote": true,
+          "label": "Aprueba CGU la creación de nuevas licenciaturas y maestrías en línea | UDGPlus",
+          "position": 28,
+          "url": "https://www.udgvirtual.udg.mx/noticia/aprueba-cgu-creacion-nuevas-licenciaturas-maestrias-en-linea?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Oct 08, 2018",
+          "description": "* # Estudiar un posgrado en línea, ideal para quien trabaja  Abren inscripciones maestrías en línea de UDGVirtual  Estudiar un posgrado en línea es ideal para quien trabaja y desea continuar con su f...",
+          "footnote": true,
+          "label": "Estudiar un posgrado en línea, ideal para quien trabaja | UDGPlus",
+          "position": 29,
+          "url": "https://www.udgvirtual.udg.mx/noticia/estudiar-posgrado-linea-ideal-para-quien-trabaja?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Sep 30, 2018",
+          "description": "Vol. 10, núm. 2 / octubre 2018 - marzo 2019 / e-ISSN 2007-1094    Habilitación tecnológica de profesores universitarios y docentes de educación básica  Basic and Higher Education Teachers´ Technologi...",
+          "footnote": true,
+          "label": "Habilitación tecnológica de profesores universitarios y docentes de educación básica | Ramírez Martinell | Apertura",
+          "position": 30,
+          "url": "https://www.udgvirtual.udg.mx/apertura/index.php/apertura/article/view/1368/972?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Apr 11, 2018",
+          "description": "* # Cierre de convocatoria en posgrados de UDGVirtual  Por tratarse de programas totalmente en línea, permiten que los estudiantes permanezcan en su entorno laboral  Este próximo miércoles 11 de abri...",
+          "footnote": true,
+          "label": "Cierre de convocatoria en posgrados de UDGVirtual | UDGPlus",
+          "position": 31,
+          "url": "https://www.udgvirtual.udg.mx/noticia/cierre-convocatoria-posgrados-udgvirtual?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Mar 05, 2018",
+          "description": "* # Abierto el periodo de registro para posgrados de UDGVirtual  Son programas educativos que se desarrollan en la modalidad virtual, únicos en la Red Universitaria de la UdeG  Siete maestrías confor...",
+          "footnote": true,
+          "label": "Abierto el periodo de registro para posgrados de UDGVirtual | UDGPlus",
+          "position": 32,
+          "url": "https://www.udgvirtual.udg.mx/noticia/abierto-periodo-registro-posgrados-udgvirtual?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Feb 16, 2017",
+          "description": "* # Destacan ventajas de estudiar en línea  Más de 90 por ciento de los alumnos de UDGVirtual estudian y trabajan  Definir su propio horario de estudio, dedicar menos recursos económicos al transport...",
+          "footnote": true,
+          "label": "Destacan ventajas de estudiar en línea | UDGPlus",
+          "position": 33,
+          "url": "https://www.udgvirtual.udg.mx/noticia/destacan-ventajas-de-estudiar-en-linea?utm_source=chatgpt.com"
+        },
+        {
+          "description": "POSGRADO  ¿LA UNAM CUENTA CON POSGRADO EN LÍNEA?  En la modalidad abierta, la Facultad de Medicina Veterinaria y Zootecnia (FMVZ), a través de su Coordinación del Sistema de Universidad Abierta y Espe...",
+          "footnote": true,
+          "label": "FAQ SUAYED -",
+          "position": 34,
+          "url": "https://faq-escolar.cuaed.unam.mx/index.php?action=overview&lang=es&sid=57933620&utm_source=chatgpt.com"
+        },
+        {
+          "description": "Image  Image  Image  ¡Hola, bienvenido a Educación Continua del Posgrado de la UNAM!  Te ofrecemos actividades formativas que cuentan con respaldo académico, enfoque práctico y flexibilidad, diseñada...",
+          "footnote": true,
+          "label": "Portal web - Posgrado UNAM",
+          "position": 35,
+          "url": "https://educacion-continua.posgrado.unam.mx/portal?utm_source=chatgpt.com"
+        },
+        {
+          "description": "CONVOCATORIAS DE INGRESO AL POSGRADO  Convocatorias de ingreso al posgrado. Opciones para estudiar, maestrías, doctorados, especialidades en diferentes carreras.  PDF  HTML  Ir al material    3.2  17...",
+          "footnote": true,
+          "label": "Convocatorias de ingreso al posgrado | Toda la UNAM en Línea",
+          "position": 36,
+          "url": "https://www.unamenlinea.unam.mx/recurso/convocatorias-de-ingreso-al-posgrado?utm_source=chatgpt.com"
+        },
+        {
+          "description": "PREGUNTAS FRECUENTES  ¿Puedo ingresar al posgrado este año? (2026) Image Si. La convocatoria de ingreso a nuestros programas se encuentra abierta. Ingresa al micrositio AQUI  ¿Existe modalidad de pos...",
+          "footnote": true,
+          "label": "Programa de Maestría y Doctorado en Lingüística - UNAM",
+          "position": 37,
+          "url": "https://posgrado.unam.mx/linguistica/interiores/ingreso/preguntasf.html?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Una entrada a los materiales en línea que la UNAM tiene para ti  PREGUNTAS FRECUENTES  TODA LA UNAM EN LÍNEA  En el portal de Toda la UNAM en Línea podrás encontrar contenidos digitales generados por...",
+          "footnote": true,
+          "label": "Preguntas Frecuentes | Toda la UNAM en Línea",
+          "position": 38,
+          "url": "https://www.unamenlinea.unam.mx/preguntas?utm_source=chatgpt.com"
+        },
+        {
+          "description": "¿QUÉ POSGRADO ELEGIR?  UNAM  Tipos de posgrado  Los posgrados tienen como finalidad la formación de profesionistas y académicos del más alto nivel, preparados para generar y, en su caso, aplicar cono...",
+          "footnote": true,
+          "label": "UNAMORIENTA",
+          "position": 39,
+          "url": "https://www.orienta.unam.mx/UNAMORIENTA/htmls/Posgrado_1.html?utm_source=chatgpt.com"
+        },
+        {
+          "description": "SISTEMA INTEGRAL DE ADMINISTRACIÓN ESCOLAR DEL POSGRADO (SIAE-P)  Obtén tu cartilla nacional de salud  No esperes a tener una emergencia médica para tramitarla. Más información está a tu disposición...",
+          "footnote": true,
+          "label": "Subdirección de Asuntos Escolares del Posgrado - DGAE-Posgrado - UNAM",
+          "position": 40,
+          "url": "https://posgrado.dgae.unam.mx/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Universidad Nacional Autónoma de México Secretaría General Coordinación General de Estudios de Posgrado Dirección General de Administración Escolar  REGISTRO DE ASPIRANTES AL POSGRADO DE LA UNAM  * *...",
+          "footnote": true,
+          "label": "Registro de aspirantes al posgrado - UNAM",
+          "position": 41,
+          "url": "https://posgrado.dgae.unam.mx/ingreso?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Maestría en línea en México: costos, ventajas y opciones  11:18    Una maestría en línea en México es un posgrado con validez oficial SEP (RVOE) que puedes estudiar a distancia con horarios flexibles...",
+          "footnote": true,
+          "label": "Maestría en línea en México: costos, ventajas y opciones",
+          "position": 42,
+          "url": "https://blog.uvm.mx/maestria-en-linea-mexico-costos-opciones?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Maestría en línea o presencial, ¿cuál elegir? | Blog UVM  5:20    Elegir entre una maestría en línea o presencial depende de tu tiempo, tu estilo de aprendizaje y el tipo de experiencia que necesitas...",
+          "footnote": true,
+          "label": "Maestría en línea o presencial, ¿cuál elegir? | Blog UVM",
+          "position": 43,
+          "url": "https://blog.uvm.mx/maestria-en-linea-o-presencial-cual-elegir?utm_source=chatgpt.com"
+        },
+        {
+          "description": "VIVE TU EXPERIENCIA ACADÉMICA EN NUESTRA UNIVERSIDAD CAMPUS UVM EN LÍNEA  Únete a la comunidad de profesionales que han construido su futuro en la Universidad UVM Campus en Línea. Nuestra plataforma...",
+          "footnote": true,
+          "label": "Únete desde cualquier lugar - UVM Campus en Línea | Universidad del Valle de México",
+          "position": 44,
+          "url": "https://uvm.mx/la-uvm/campus/en-linea?utm_source=chatgpt.com"
+        },
+        {
+          "description": "CON LAS NUEVAS MAESTRÍAS UVM EN ALIANZA CON HARVARD TIENES 71% MÁS CRECIMIENTO PROFESIONAL*.  ¿Estás listo para dar el siguiente gran paso en tu carrera? El mercado laboral actual exige líderes globa...",
+          "footnote": true,
+          "label": "Maestrías UVM | Posgrados para Crecer Profesionalmente",
+          "position": 45,
+          "url": "https://uvm.mx/oferta-academica/maestrias-posgrados?utm_source=chatgpt.com"
+        },
+        {
+          "description": "CON LAS NUEVAS MAESTRÍAS UVM EN ALIANZA CON HARVARD TIENES 71% MÁS CRECIMIENTO PROFESIONAL*.  ¿Estás listo para dar el siguiente gran paso en tu carrera? El mercado laboral actual exige líderes globa...",
+          "footnote": true,
+          "label": "Maestrías UVM | Posgrados para Crecer Profesionalmente",
+          "position": 46,
+          "url": "https://uvm.mx/oferta-academica/maestr%C3%ADas-posgrados?utm_source=chatgpt.com"
+        },
+        {
+          "description": "¿DÓNDE PUEDO ESTUDIAR UNA MAESTRÍA EN LÍNEA?  Afortunadamente cada día son más los programas en línea que brindan flexibilidad a los profesionistas que deben respetar su horario laboral. La Universid...",
+          "footnote": true,
+          "label": "Estudiar una maestría mientras trabajas ¡es posible!",
+          "position": 47,
+          "url": "https://blog.uvm.mx/estudiar-un-posgrado-mientras-trabajas-como-hacerlo-posible?utm_source=chatgpt.com"
+        },
+        {
+          "description": "AUMENTA TU CRECIMIENTO PROFESIONAL CON LAS NUEVAS MAESTRÍAS UVM CERTIFICADAS POR HARVARD ONLINE¹  Sabemos que tu tiempo es valioso. Por ello, nuestra oferta educativa se adapta a tu estilo de vida y...",
+          "footnote": true,
+          "label": "Nuevas Maestrías y Posgrados UVM",
+          "position": 48,
+          "url": "https://uvm.mx/oferta-academica/maestrias-posgrados-online?hsCtaAttrib=184100930664&utm_source=chatgpt.com"
+        },
+        {
+          "description": "PREPA TECMILENIO   Image: Carreras Profesionales  CARRERAS PROFESIONALES  En Universidad Tecmilenio transformamos el modelo tradicional de materias y ahora te ofrecemos un plan de estudios innovador,...",
+          "footnote": true,
+          "label": "Universidad Tecmilenio",
+          "position": 49,
+          "url": "https://www.tecmilenio.mx/es?utm_source=chatgpt.com"
+        },
+        {
+          "description": "¿TIENES DUDAS?  Ingresa a nuestra sala virtual y resuelve tus dudas de admisiones al instante  Inicia Video Conferencia ¡AHORA! Horario de atención Lunes a viernes de 9:00 a 18:30 horas TCM Sábados de...",
+          "footnote": true,
+          "label": "Sesión Informativa - Admisiones",
+          "position": 50,
+          "url": "https://universidad.tecmilenio.mx/sesion-informativa-posgrados?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Formato  Online  Image: icono-birrete-maps  Plan  Bimestral  Image: icono-mundo  Idioma  Español  Image: icono-calendario-1  Inicio de clases  Enero, Abril, Junio, Agosto y Octubre   ¿QUÉ POSGRADOS P...",
+          "footnote": true,
+          "label": "Posgrados Tecmilenio",
+          "position": 51,
+          "url": "https://universidad.tecmilenio.mx/posgrados?utm_source=chatgpt.com"
+        },
+        {
+          "description": "ESPECIALIDAD EN INNOVACIÓN  Identificar oportunidades de mercado para crear nuevas iniciativas de negocio y estrategias que generen ventajas competitivas.  Formato  Online  Image: icono-calendario-1...",
+          "footnote": true,
+          "label": "Especialidad en Innovación",
+          "position": 52,
+          "url": "https://universidad.tecmilenio.mx/especialidad-en-innovacion?utm_source=chatgpt.com"
+        },
+        {
+          "description": "* * *  Tiempo estimado: 5 minutos  Modalidad: En línea  Canales: Intranet SIU · Portal Constancias DAEN  ¿QUÉ ES LA CONSTANCIA DE ESTUDIOS?  La constancia de estudios es un documento informativo que...",
+          "footnote": true,
+          "label": "Escuelas y Facultades | Universidad Anáhuac México",
+          "position": 53,
+          "url": "https://www.anahuac.mx/mexico/serviciosescolares/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "MASTERS GLOBALES: PREPARACIÓN AL NIVEL DE UN POSGRADO, MÁS ACCESIBLE  * * *  Los masters online son programas de formación avanzada con menos requisitos de admisión. Te ofrecen beneficios educativos...",
+          "footnote": true,
+          "label": "Masters Online | Anáhuac Online",
+          "position": 54,
+          "url": "https://online.anahuac.mx/master-online/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "COMIENZA FÁCILMENTE EL PROCESO DE ADMISIÓN A LOS PROGRAMAS ONLINE DE LA UNIVERSIDAD ANÁHUAC.  Estás a punto de mejorar tu vida personal y profesional con los programas online de la Universidad Anáhua...",
+          "footnote": true,
+          "label": "Admisiones | Anáhuac Online",
+          "position": 55,
+          "url": "https://online.anahuac.mx/admisiones/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "UN IMPULSO A TU CARRERA PROFESIONAL  ¿Por qué estudiar una maestría en la Anáhuac?  PLAN DE ESTUDIOS  Implementamos novedosos planes de estudios centrados en el crecimiento personal y profesional a t...",
+          "footnote": true,
+          "label": "Maestrías | Red de Universidades Anáhuac",
+          "position": 56,
+          "url": "https://www.anahuac.mx/posgrados/maestrias?utm_source=chatgpt.com"
+        },
+        {
+          "description": "POSGRADOS    CONOCE LA OFERTA DE MAESTRÍAS Y DOCTORADOS EN LÍNEA DE LA UNIVERSIDAD DE GUADALAJARA, CON UN MODELO DISEÑADO POR UDGPLUS EN EL QUE LA FLEXIBILIDAD SE COMBINA CON UNA EDUCACIÓN DE PRIMER...",
+          "footnote": true,
+          "label": "Posgrados | Dirección General de Universidad Virtual y Aprendizaje Digital para Toda la Vida (UDG+)",
+          "position": 57,
+          "url": "https://udgplus.udg.mx/posgrados?utm_source=chatgpt.com"
+        },
+        {
+          "description": "SE ENCUENTRA USTED AQUÍ  MAESTRÍA EN TEORÍA CRÍTICA  Image  Nivel educativo:  Maestría  Modalidad programa:  En línea  Tipo de institución:  Privada  Institución educativa:  17  Instituto de Estudios...",
+          "footnote": true,
+          "label": "Maestría en Teoría Crítica | Observatorio Latinoamericano de Gestión Cultural",
+          "position": 58,
+          "url": "https://observatoriocultural.udgvirtual.udg.mx/contenido/maestria-en-teoria-critica?utm_source=chatgpt.com"
+        }
+      ],
+      "text": "Sí. Pero la mejor universidad depende mucho de la maestría que quieras estudiar. Si hablamos de opciones en México con modalidad en línea, yo empezaría con estas:\nUniversidadLa elegiría si buscas…Punto fuerteUNAMPrestigio académico y bajo costoExcelente reputación; oferta a distancia más limitadaAnáhuac OnlineNegocios, dirección, RH, marketing, educación, saludOferta 100% en línea y enfoque ejecutivoUVMFlexibilidad y orientación profesionalAmplia oferta y opciones de certificación internacionalTecmilenioUna maestría práctica mientras trabajasModelo muy orientado al desarrollo profesional\n🥇 Mi primera opción: UNAM, si existe el programa que buscas\nLa Universidad Nacional Autónoma de México tiene una oferta de posgrado a distancia, pero no todas las maestrías son en línea. Actualmente su SUAyED reporta 2 maestrías a distancia (una con cinco campos de conocimiento), además de licenciaturas, especializaciones y doctorados. CUAED+1\nPor eso, si tu área coincide con uno de sus programas, yo la pondría por encima de las privadas, especialmente si te importa el prestigio académico y el costo.\nOferta de posgrados a distancia de la UNAM\n🥈 Anáhuac Online\nLa Universidad Anáhuac México me parece especialmente interesante si quieres una maestría orientada a crecer profesionalmente o acceder a puestos directivos. Tiene programas 100% en línea en áreas como Capital Humano, Finanzas, Derecho, Educación, Ingeniería, Marketing, Negocios, Salud y Turismo. Anáhuac Online\nAdemás, la universidad indica que sus programas en línea cuentan con reconocimiento oficial/RVOE de la SEP. Anáhuac Online\nMaestrías en línea de Anáhuac Online\n🥉 UVM\nLa Universidad del Valle de México es una alternativa que consideraría si trabajas y necesitas mucha flexibilidad. Tiene una oferta amplia de maestrías online y actualmente promociona certificaciones internacionales asociadas a Harvard Online y otros programas. Universidad UVM\nMaestrías y posgrados online de UVM\n¿Cuál escogería yo?\n\n\nPrestigio académico + costo: UNAM\n\n\nNegocios/administración + perfil ejecutivo: Anáhuac Online\n\n\nFlexibilidad + orientación laboral: UVM\n\n\nModelo práctico para trabajar y estudiar: Tecmilenio\n\n\nPero hay una pregunta mucho más importante: ¿qué maestría quieres estudiar?\nSi me dices el área (por ejemplo, MBA, Finanzas, Derecho, Psicología, Educación, Inteligencia Artificial, Marketing, Ingeniería, etc.), tu presupuesto aproximado y si estás trabajando, puedo compararte 5–7 universidades mexicanas concretas, incluyendo precio, duración, RVOE, prestigio y cuál te conviene más."
+    },
+    "success": true
+  },
+  "started_at": "2026-08-15T09:21:06.941297Z"
+}

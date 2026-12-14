@@ -1,0 +1,587 @@
+@import url("https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap");
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Geist", ui-sans-serif, system-ui, sans-serif;
+  --color-crece-mint: #2afeb7;
+  --color-crece-mint-hover: #1fe0a8;
+  /* Texto y enlaces sobre fondo claro. El mint de marca no llega a contraste AA. */
+  --color-crece-mint-ink: #0b6846;
+  --color-crece-mint-ink-hover: #084e34;
+  --color-crece-mint-muted: #b8ffe6;
+  --color-crece-mint-soft: #e8fff6;
+  --color-crece-bg: #f4f5f3;
+  --color-crece-ink: #000000;
+  --color-crece-muted: #6b7280;
+  --color-crece-warn: #f59e0b;
+  --color-crece-warn-soft: #fffbeb;
+  --color-crece-danger: #f87171;
+  --color-crece-danger-soft: #fef2f2;
+  --shadow-crece-card: 0 1px 2px rgb(0 0 0 / 0.04), 0 8px 24px rgb(0 0 0 / 0.06);
+  --shadow-crece-sidebar: 4px 0 24px rgb(0 0 0 / 0.06);
+  --radius-crece-card: 1rem;
+}
+
+:root {
+  /* Tipografía un poco más compacta (estilo Peec) para más claridad en el dashboard */
+  font-size: 14.5px;
+  font-family: var(--font-sans);
+  line-height: 1.5;
+  color: var(--color-crece-ink);
+  background-color: var(--color-crece-bg);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--color-crece-bg);
+  color: var(--color-crece-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* App nativa iOS: notch / Dynamic Island / home indicator (no afecta web desktop) */
+.cr-native-ios .crece-ios-safe-top {
+  padding-top: max(0.625rem, env(safe-area-inset-top));
+}
+
+.cr-native-ios .crece-ios-safe-bottom {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+/* Tarjetas reutilizables */
+.crece-card {
+  border-radius: var(--radius-crece-card);
+  background: #fff;
+  box-shadow: var(--shadow-crece-card);
+  border: 1px solid rgb(0 0 0 / 0.05);
+}
+
+.crece-card-header {
+  border-bottom: 1px solid rgb(0 0 0 / 0.06);
+  background: linear-gradient(to bottom, rgb(255 255 255), rgb(250 250 249));
+}
+
+/* Dashboard: Fuentes + Competidores — 5 filas reparten el alto de la card */
+.dashboard-preview-table-fill {
+  height: 100%;
+}
+.dashboard-preview-table-fill tbody {
+  height: calc(100% - 2.5rem);
+}
+.dashboard-preview-table-fill tbody > tr {
+  height: calc((100% - 2.25rem) / 5);
+  min-height: 2.5rem;
+}
+.dashboard-preview-table-fill tbody > tr > td {
+  vertical-align: middle;
+  padding-top: 0.625rem;
+  padding-bottom: 0.625rem;
+}
+.dashboard-preview-table-fill thead > tr > th {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+
+button,
+a,
+[role="button"] {
+  cursor: pointer;
+}
+button:disabled,
+[aria-disabled="true"] {
+  cursor: not-allowed;
+}
+
+/* Textos y enlaces en verde claro: sobre blanco no se leen. Los fondos mint (botones) no cambian. */
+html:not(.dark) .text-crece-mint:not(input),
+html:not(.dark) .text-crece-mint-hover:not(input),
+html:not(.dark) .text-emerald-600,
+html:not(.dark) .text-teal-600 {
+  color: var(--color-crece-mint-ink);
+}
+html:not(.dark) .hover\:text-crece-mint:hover,
+html:not(.dark) .hover\:text-crece-mint-hover:hover,
+html:not(.dark) .hover\:text-emerald-600:hover,
+html:not(.dark) .hover\:text-teal-600:hover {
+  color: var(--color-crece-mint-ink-hover);
+}
+html:not(.dark) .marker\:text-crece-mint::marker {
+  color: var(--color-crece-mint-ink);
+}
+
+/* —— Modo oscuro (activado con class "dark" en <html>) ——
+   Paleta neutra estilo Vercel / Linear / Raycast con 3+ niveles de gris:
+     base    #0a0a0a  → fondo de página
+     card    #141414  → superficies elevadas (cards, paneles, popovers)
+     hover   #1c1c1c  → estados hover / active
+     line    #2a2a2a  → bordes sutiles / separadores elevados
+   Redefinimos los tokens de `zinc` (usados en toda la app vía dark:bg-zinc-*)
+   para que todo el dark mode adopte estos niveles automáticamente. */
+html.dark {
+  color-scheme: dark;
+  --color-crece-bg: #0a0a0a;
+  --color-crece-ink: #ededed;
+  /* Gris neutro legible (WCAG AA) sobre #0a0a0a y #141414 */
+  --color-crece-muted: #a1a1aa;
+  --color-crece-mint-soft: rgba(42, 254, 183, 0.16);
+  --color-crece-mint-muted: #5eead4;
+  --color-crece-warn-soft: #2a2318;
+  --color-crece-danger-soft: #2c1818;
+  --shadow-crece-card: 0 1px 2px rgb(0 0 0 / 0.4), 0 8px 24px rgb(0 0 0 / 0.35);
+  --shadow-crece-sidebar: 4px 0 24px rgb(0 0 0 / 0.4);
+
+  /* Niveles neutros (sobreescriben la escala zinc de Tailwind solo en dark) */
+  --color-zinc-950: #0a0a0a;
+  --color-zinc-900: #141414;
+  --color-zinc-800: #1c1c1c;
+  --color-zinc-700: #2a2a2a;
+}
+
+html.dark body {
+  background-color: var(--color-crece-bg);
+  color: var(--color-crece-ink);
+}
+
+html.dark .crece-card {
+  background: #141414;
+  border-color: rgb(255 255 255 / 0.1);
+  /* Resalte superior sutil (estilo Linear/Vercel) + sombra profunda → sensación de superficie elevada */
+  box-shadow:
+    inset 0 1px 0 0 rgb(255 255 255 / 0.04),
+    0 1px 2px rgb(0 0 0 / 0.4),
+    0 14px 34px -16px rgb(0 0 0 / 0.7);
+}
+
+html.dark .crece-card-header {
+  border-bottom-color: rgb(255 255 255 / 0.08);
+  background: linear-gradient(to bottom, #1a1a1a, #141414);
+}
+
+/* Superficies blancas / grises típicas de Tailwind en la app */
+html.dark .bg-white {
+  background-color: #141414 !important;
+}
+
+html.dark .bg-white\/90 {
+  background-color: rgb(20 20 20 / 0.92) !important;
+}
+
+html.dark .bg-white\/95 {
+  background-color: rgb(20 20 20 / 0.95) !important;
+}
+
+html.dark .bg-white\/60 {
+  background-color: rgb(20 20 20 / 0.65) !important;
+}
+
+html.dark .bg-gray-50,
+html.dark .bg-gray-50\/50,
+html.dark .bg-gray-50\/70,
+html.dark .bg-gray-50\/80,
+html.dark .bg-gray-50\/90,
+html.dark .bg-gray-50\/95 {
+  background-color: rgb(28 28 28 / 0.6) !important;
+}
+
+html.dark .border-gray-100,
+html.dark .border-gray-200 {
+  border-color: rgb(255 255 255 / 0.1) !important;
+}
+
+html.dark .border-black\/5 {
+  border-color: rgb(255 255 255 / 0.09) !important;
+}
+
+html.dark .border-black\/10,
+html.dark .border-black\/12,
+html.dark .border-black\/\[0\.08\] {
+  border-color: rgb(255 255 255 / 0.13) !important;
+}
+
+html.dark .hover\:bg-black\/5:hover {
+  background-color: rgb(255 255 255 / 0.06) !important;
+}
+
+html.dark .hover\:bg-gray-50:hover {
+  background-color: #1c1c1c !important;
+}
+
+html.dark .hover\:bg-gray-50\/60:hover,
+html.dark .hover\:bg-gray-50\/80:hover {
+  background-color: rgb(28 28 28 / 0.85) !important;
+}
+
+html.dark .hover\:bg-white\/80:hover {
+  background-color: rgb(28 28 28 / 0.9) !important;
+}
+
+html.dark .ring-black\/5 {
+  --tw-ring-color: rgb(255 255 255 / 0.08);
+}
+
+html.dark .shadow-sm {
+  box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.5);
+}
+
+html.dark .shadow-xl {
+  box-shadow:
+    0 20px 25px -5px rgb(0 0 0 / 0.55),
+    0 8px 10px -6px rgb(0 0 0 / 0.5);
+}
+
+html.dark .shadow-2xl {
+  box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.6);
+}
+
+html.dark .backdrop-blur-md,
+html.dark .backdrop-blur-\[2px\] {
+  --tw-backdrop-blur: blur(12px);
+}
+
+html.dark code.text-xs.bg-gray-100,
+html.dark .bg-gray-100 {
+  background-color: #1c1c1c !important;
+  color: var(--color-crece-ink);
+}
+
+/* Badges grises (p. ej. “No apareció”) — evitar gris medio sobre gris oscuro */
+html.dark .bg-gray-200 {
+  background-color: #2a2a2a !important;
+}
+
+/* Inputs / selects / textareas: superficie “hundida” respecto a la card (#141414)
+   con borde marcado → da profundidad y se leen como campos editables. */
+html.dark input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="color"]):not([type="file"]),
+html.dark textarea,
+html.dark select {
+  background-color: #0e0e0e !important;
+  border-color: rgb(255 255 255 / 0.12);
+}
+
+html.dark input:focus,
+html.dark textarea:focus,
+html.dark select:focus {
+  border-color: rgb(255 255 255 / 0.2);
+}
+
+/* Flecha del select un poco más adentro que la nativa, que queda pegada al borde. */
+.crece-scan-select {
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none'%3E%3Cpath d='M6 8l4 4 4-4' stroke='%2371717a' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") !important;
+  background-repeat: no-repeat !important;
+  background-position: right 14px center !important;
+  background-size: 14px 14px !important;
+}
+
+/* Popovers / menús flotantes elevados sobre la card → un nivel más de hover (#1c1c1c)
+   con borde más marcado para que “floten” con claridad. */
+html.dark .shadow-lg {
+  box-shadow:
+    0 1px 2px rgb(0 0 0 / 0.5),
+    0 16px 32px -12px rgb(0 0 0 / 0.7);
+}
+
+html.dark .text-gray-600,
+html.dark .text-gray-700 {
+  color: rgb(228 228 231) !important;
+}
+
+/* Barra indeterminada — análisis en curso (sidebar) */
+@keyframes crece-scan-shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(350%);
+  }
+}
+
+.crece-scan-shimmer {
+  animation: crece-scan-shimmer 2s ease-in-out infinite;
+}
+
+/* Dashboard: banner “accionables pendientes” — acento rojo suave (respeta prefers-reduced-motion) */
+@keyframes crece-actionables-glow {
+  0%,
+  100% {
+    box-shadow:
+      0 0 0 1px rgb(251 113 133 / 0.22),
+      0 0 14px 0 rgb(244 63 94 / 0.1),
+      0 0 32px -10px rgb(251 113 133 / 0.12);
+  }
+  50% {
+    box-shadow:
+      0 0 0 1px rgb(251 113 133 / 0.32),
+      0 0 22px 0 rgb(244 63 94 / 0.14),
+      0 0 44px -8px rgb(251 113 133 / 0.16);
+  }
+}
+
+@keyframes crece-actionables-shine-sweep {
+  0% {
+    transform: translateX(-130%) skewX(-16deg);
+  }
+  100% {
+    transform: translateX(320%) skewX(-16deg);
+  }
+}
+
+@keyframes crece-actionables-dot-pulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgb(244 63 94 / 0.22), 0 0 10px 1px rgb(251 113 133 / 0.2);
+  }
+  50% {
+    opacity: 0.95;
+    transform: scale(1.06);
+    box-shadow: 0 0 0 4px rgb(244 63 94 / 0), 0 0 14px 3px rgb(251 113 133 / 0.28);
+  }
+}
+
+.crece-actionables-pending-shell {
+  animation: crece-actionables-glow 3.4s ease-in-out infinite;
+}
+
+.crece-actionables-pending-shine-track {
+  animation: crece-actionables-shine-sweep 6.5s ease-in-out infinite;
+}
+
+.crece-actionables-pending-dot {
+  animation: crece-actionables-dot-pulse 2.8s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .crece-actionables-pending-shell {
+    animation: none;
+    box-shadow:
+      0 0 0 1px rgb(251 113 133 / 0.28),
+      0 8px 24px -10px rgb(244 63 94 / 0.12);
+  }
+  .crece-actionables-pending-shine-track {
+    animation: none;
+    transform: translateX(40%) skewX(-16deg);
+    opacity: 0.22;
+  }
+  .crece-actionables-pending-dot {
+    animation: none;
+    box-shadow: 0 0 8px 1px rgb(251 113 133 / 0.25);
+  }
+}
+
+@keyframes crece-loading-quip-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.crece-loading-quip {
+  animation: crece-loading-quip-in 0.42s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .crece-loading-quip {
+    animation: none;
+  }
+}
+
+/* —— Dashboard: secciones y gráficas (más dinamismo; respeta prefers-reduced-motion abajo) —— */
+@keyframes crece-dashboard-reveal {
+  0% {
+    opacity: 0;
+    transform: translateY(22px) scale(0.97);
+  }
+  55% {
+    opacity: 1;
+    transform: translateY(-6px) scale(1.014);
+  }
+  78% {
+    transform: translateY(3px) scale(0.996);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.crece-dashboard-reveal-wrap {
+  opacity: 0;
+  transform: translateY(18px) scale(0.985);
+  will-change: transform, opacity;
+}
+
+.crece-dashboard-reveal-wrap.is-visible {
+  animation: crece-dashboard-reveal 0.82s cubic-bezier(0.22, 1, 0.32, 1) forwards;
+}
+
+@keyframes crece-dr-bar-pop {
+  0% {
+    transform: scaleY(0);
+    filter: brightness(1.18) saturate(1.12);
+  }
+  50% {
+    transform: scaleY(1.09);
+    filter: brightness(1.06) saturate(1.06);
+  }
+  76% {
+    transform: scaleY(0.96);
+  }
+  100% {
+    transform: scaleY(1);
+    filter: brightness(1) saturate(1);
+  }
+}
+
+.crece-dr-bar-inner {
+  transform-origin: bottom center;
+  transform: scaleY(0);
+}
+
+.crece-dr-bar-inner.is-active {
+  animation: crece-dr-bar-pop 0.82s cubic-bezier(0.33, 1.35, 0.52, 1) forwards;
+}
+
+@keyframes crece-donut-shell {
+  0% {
+    opacity: 0;
+    transform: rotate(-11deg) scale(0.8);
+  }
+  42% {
+    opacity: 1;
+    transform: rotate(5deg) scale(1.08);
+  }
+  68% {
+    transform: rotate(-3deg) scale(0.97);
+  }
+  88% {
+    transform: rotate(1.5deg) scale(1.02);
+  }
+  100% {
+    opacity: 1;
+    transform: rotate(0) scale(1);
+  }
+}
+
+.crece-donut-shell {
+  opacity: 0;
+  transform: rotate(-8deg) scale(0.84);
+  will-change: transform, opacity;
+}
+
+.crece-donut-shell.is-visible {
+  animation: crece-donut-shell 0.95s cubic-bezier(0.34, 1.15, 0.55, 1) forwards;
+}
+
+.crece-donut-progress-ring {
+  transition: stroke-dasharray 1.05s cubic-bezier(0.2, 0.95, 0.25, 1.12);
+}
+
+@keyframes crece-donut-mint-pulse {
+  0% {
+    filter: drop-shadow(0 0 0 rgb(42 254 183 / 0));
+  }
+  40% {
+    filter: drop-shadow(0 0 16px rgb(42 254 183 / 0.55));
+  }
+  100% {
+    filter: drop-shadow(0 0 5px rgb(42 254 183 / 0.2));
+  }
+}
+
+.crece-donut-progress-ring.is-drawn {
+  animation: crece-donut-mint-pulse 0.85s ease-out 0.15s both;
+}
+
+@keyframes crece-vis-area-rise {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.crece-vis-area-fill {
+  opacity: 0;
+}
+
+.crece-vis-area-fill.is-drawn {
+  animation: crece-vis-area-rise 0.7s cubic-bezier(0.25, 1, 0.5, 1) 0.42s forwards;
+}
+
+.crece-vis-line-draw {
+  transition: stroke-dashoffset 1.2s cubic-bezier(0.33, 1, 0.52, 1);
+}
+
+.crece-vis-linechart-shell {
+  opacity: 0;
+  transform: translateY(12px) scale(0.98);
+}
+
+.crece-vis-linechart-shell.is-visible {
+  animation: crece-dashboard-reveal 0.75s cubic-bezier(0.25, 1, 0.35, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .crece-dashboard-reveal-wrap,
+  .crece-dashboard-reveal-wrap.is-visible {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+    will-change: auto;
+  }
+
+  .crece-dr-bar-inner,
+  .crece-dr-bar-inner.is-active {
+    animation: none !important;
+    transform: scaleY(1) !important;
+    filter: none !important;
+  }
+
+  .crece-donut-shell,
+  .crece-donut-shell.is-visible {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+    will-change: auto;
+  }
+
+  .crece-donut-progress-ring.is-drawn {
+    animation: none !important;
+    filter: none !important;
+  }
+
+  .crece-vis-area-fill.is-drawn {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .crece-vis-linechart-shell,
+  .crece-vis-linechart-shell.is-visible {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .crece-vis-line-draw {
+    transition: none !important;
+  }
+
+  .crece-vis-line-dot {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}

@@ -1,0 +1,9 @@
+[
+  { "fastlane": "en-US", "language": "en" },
+  { "fastlane": "es-MX", "language": "es" },
+  { "fastlane": "es-ES", "language": "es" },
+  { "fastlane": "de-DE", "language": "de" },
+  { "fastlane": "fr-FR", "language": "fr" },
+  { "fastlane": "it", "language": "it" },
+  { "fastlane": "pt-BR", "language": "pt" }
+]

@@ -1,0 +1,398 @@
+{
+  "completed_at": "2026-08-15T09:20:19.994352Z",
+  "elapsed_seconds": 29.784,
+  "http_status": 200,
+  "prompt": "Quiero pedir comida a domicilio, ¿qué app tiene mejores promociones en México?",
+  "prompt_index": 20,
+  "request": {
+    "country": "MX",
+    "include": {
+      "ads": true
+    },
+    "prompt": "Quiero pedir comida a domicilio, ¿qué app tiene mejores promociones en México?"
+  },
+  "response_headers": {
+    "access-control-allow-credentials": "true",
+    "access-control-allow-headers": "DNT,X-CustomHeader,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Authorization",
+    "access-control-allow-methods": "GET, POST, PUT, DELETE, OPTIONS",
+    "access-control-allow-origin": "*",
+    "access-control-max-age": "1728000",
+    "connection": "keep-alive",
+    "content-length": "37152",
+    "content-type": "application/json; charset=utf-8",
+    "date": "Sat, 15 Aug 2026 09:20:19 GMT",
+    "etag": "W/\"9120-H/o84BM9R+wpJRCUyDbEP6a8sWg\"",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "x-concurrency-current": "4",
+    "x-concurrency-limit": "20",
+    "x-concurrency-remaining": "16",
+    "x-credits-charged": "9",
+    "x-credits-remaining": "236393",
+    "x-latency-ms": "29219",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "999",
+    "x-request-id": "021406cb-d0d7-4aae-9849-b95b4ca15cd4"
+  },
+  "response_json": {
+    "result": {
+      "ads": [
+        {
+          "adsResponseIndex": 0,
+          "brand": {
+            "favicon": "data:image/webp;base64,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",
+            "name": "CUSTOM CULINARY",
+            "url": "https://fiki.mx/"
+          },
+          "cards": [
+            {
+              "body": "Compra a domicilio. Ahorra tiempo en cocina. Envío a todo México.",
+              "image": "https://bzrcdn.openai.com/tessera/42535b395c1b533b84b7a3b782a981ea.webp",
+              "title": "Salsas y Aderezos a domicilio",
+              "url": "https://tienda.customculinary.mx/?campaign_id=cmpn_6a7b7a910674819681f50a37d8b9bc01,+ad_id%3Dad_6a7b7a9524a08199a67a7f9deff349ee&oppref=gAAAAABqgC9JsO-JCDS7rW2H8hwdTvFJ5KMn0sDLvdgv46dIHTbIN4s1z0enms15SocntLKbUJAIbuxoINr_ZUjbJXVxkFMSUJPpFtzwrwina8fGuEg-eWcw&olref=gAAAAABqgC9JqinOd3SRB1r6XHbdx3Pq_HWn0rt42vu6AcWwbS2chDgV8vf6AtD08fSoEodM7PMaPbkDjj4cI75s9a9qQe9VXwvUE2tihS4qqMUN5ik-ftTY9uLEk_lDFNrsf5TUYpAm5vyTi5J2091NOG7kALQP1ww"
+            }
+          ],
+          "rendered": true,
+          "visibility": "allowed"
+        },
+        {
+          "adsResponseIndex": 1,
+          "brand": {
+            "favicon": "data:image/webp;base64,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",
+            "name": "CUSTOM CULINARY",
+            "url": "https://fiki.mx/"
+          },
+          "cards": [
+            {
+              "body": "Compra a domicilio. Ahorra tiempo en cocina. Envío a todo México.",
+              "image": "https://bzrcdn.openai.com/tessera/42535b395c1b533b84b7a3b782a981ea.webp",
+              "title": "Salsas y Aderezos a domicilio",
+              "url": "https://tienda.customculinary.mx/?campaign_id=cmpn_6a7b7a910674819681f50a37d8b9bc01,+ad_id%3Dad_6a7b7a9524a08199a67a7f9deff349ee&oppref=gAAAAABqgC9K1lTHcSLyBkCB-6RAq0Pbf1uHZSp1b1p0fr87slh3wHccCfnLUOv0Ts0uV9Xz6z3hSeOZcGVakRHuEey93wYmU3_CHS3UDVhEVS7jC57Dtlsw&olref=gAAAAABqgC9K1f1khEJaxC5eYgIjLzERw7CCLq4eRIx27OrmmlV5UedSWZfmT-fFsTnNXvDbz55SWnu1kE5UZgq32bYM1EIL4Cxlj954Aqk_bzcuQ1FhSxfQLinNR3GxO0Dbs07ZdrUJbMOBkX6WQAGDmrCR3QX-jQw"
+            }
+          ],
+          "rendered": true,
+          "visibility": "allowed"
+        },
+        {
+          "adsResponseIndex": 2,
+          "brand": {
+            "favicon": "data:image/webp;base64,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",
+            "name": "CUSTOM CULINARY",
+            "url": "https://fiki.mx/"
+          },
+          "cards": [
+            {
+              "body": "Compra a domicilio. Ahorra tiempo en cocina. Envío a todo México.",
+              "image": "https://bzrcdn.openai.com/tessera/42535b395c1b533b84b7a3b782a981ea.webp",
+              "title": "Salsas y Aderezos a domicilio",
+              "url": "https://tienda.customculinary.mx/?campaign_id=cmpn_6a7b7a910674819681f50a37d8b9bc01,+ad_id%3Dad_6a7b7a9524a08199a67a7f9deff349ee&oppref=gAAAAABqgC9OAlnlcEppxYodj5BYs14VeGw4sylAbXo_dW7yG_Q-M2scBLW_rp3kd0DOur3hIO8JQO_CtZerLMMuNnVee8Yv_Q65wLUs59bhc33IWTey-Xww&olref=gAAAAABqgC9OTcYsdpkbFK3vqT1qaYfx3vjwael8KdVgvc7uu_fM4Y_FUlLXRTc8jcNDvcOTE-g-KzWIY_Qk4vHX8YDjbKAvrHqCOmEwRDOfSpCoVWluitqJA3nEdIhMU-w5KTU78aXVy3hFa5H0KecCadCj1ZYQ2Qw"
+            }
+          ],
+          "rendered": true,
+          "visibility": "allowed"
+        }
+      ],
+      "citationPills": [
+        {
+          "citationPillId": 0,
+          "datePublished": "Jun 18, 2026",
+          "domain": "cuponavo.com",
+          "label": "DiDi Food vs Uber Eats vs Rappi: ¿cuál tiene mejores promociones? (México 2026) - Cuponavo",
+          "position": 1,
+          "type": "groupedWebpage",
+          "url": "https://cuponavo.com/didi-food-vs-uber-eats-vs-rappi-promociones/?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 1,
+          "domain": "promos.rappi.com",
+          "label": "Promociones México — Pro",
+          "position": 2,
+          "type": "groupedWebpage",
+          "url": "https://promos.rappi.com/mexico?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 1,
+          "description": "* # Términos y Condiciones – “500 PUNTOS DE IBERIA CLUB POR VINCULAR TU CUENTA Y REALIZAR UNA COMPRA”  lun, 20 de jul de 2026, 12:01 a.m. – lun, 31 de ago de 2026, 12:59 p.m.  * # Términos y Condicio...",
+          "domain": "promos.rappi.com",
+          "label": "Promociones México — Pro",
+          "position": 16,
+          "type": "searchResult",
+          "url": "https://promos.rappi.com/mexico/?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 2,
+          "domain": "rappi.com.mx",
+          "label": "Promociones y Ofertas",
+          "position": 4,
+          "type": "groupedWebpage",
+          "url": "https://www.rappi.com.mx/promociones?utm_source=chatgpt.com"
+        }
+      ],
+      "entities": [],
+      "map": [],
+      "model": "gpt-5-6",
+      "sources": [
+        {
+          "datePublished": "Jun 18, 2026",
+          "description": "",
+          "footnote": false,
+          "label": "DiDi Food vs Uber Eats vs Rappi: ¿cuál tiene mejores promociones? (México 2026) - Cuponavo",
+          "position": 1,
+          "url": "https://cuponavo.com/didi-food-vs-uber-eats-vs-rappi-promociones/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Promociones México — Pro",
+          "position": 2,
+          "url": "https://promos.rappi.com/mexico?utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Promociones México — Pro",
+          "position": 3,
+          "url": "https://promos.rappi.com/mexico/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Promociones y Ofertas",
+          "position": 4,
+          "url": "https://www.rappi.com.mx/promociones?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Aug 01, 2026",
+          "description": "OFERTAS Y CUPONES RAPPI 1 DE AGOSTO DE 2026  RECIBE TU PEDIDO DE RESTAURANTE O SÚPER EN MENOS DE UNA HORA CON RAPPI Y HAZTE USUARIO PRIME PARA OBTENER ENVÍOS GRATIS Y MÁS BENEFICIOS  [Button: Todo] [...",
+          "footnote": true,
+          "label": "Ofertas y Cupones Rappi | -$50 y $100 descuento | ago 2026",
+          "position": 5,
+          "url": "https://www.radarcupon.com.mx/tienda/rappi.com.mx?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Jul 31, 2026",
+          "description": "CÓDIGOS Y CUPONES UBER EATS 31 DE JULIO DE 2026  ORDENA LA COMIDA DE TU RESTAURANTE FAVORITO CON UBER EATS Y RECIBE EN TU DOMICILIO DE FORMA SEGURA  [Button: Todo] [Button: Cupones] [Button: Ofertas]...",
+          "footnote": true,
+          "label": "Cupones Uber Eats | -$100 y $75 descuento | julio 2026",
+          "position": 6,
+          "url": "https://www.radarcupon.com.mx/tienda/ubereats.com?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Jul 28, 2026",
+          "description": "Image: Uber Eats  CUPONES UBER EATS VERFICADOS EN JULIO 2026  CÓDIGOS UBER EATS PARA COMIDA A DOMICILIO. 20 OFERTAS VÁLIDAS  $200  de descuento  DESCUENTO UBER EATS DE HASTA $200 EN TU COMPRA EN CITY...",
+          "footnote": true,
+          "label": "Cupón Uber Eats | $200 menos válido en Julio 2026",
+          "position": 7,
+          "url": "https://www.bravodescuento.com.mx/cupones-uber-eats.html?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Jul 28, 2026",
+          "description": "CUPÓN UBER EATS Y OFERTA - JULIO 2026  [Button: Consigue cashback hasta 20 MXN ]  ¿Cómo funciona? Términos y condiciones  CUPONES, DESCUENTOS Y PROMOCIONES DE UBER EATS VERIFICADOS POR PICODI MÉXICO...",
+          "footnote": true,
+          "label": "Cupón Uber Eats | Julio 2026 - ¡Obtén!",
+          "position": 8,
+          "url": "https://www.picodi.com/mx/uber-eats?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Jul 13, 2026",
+          "description": "DIDI FOOD: COMIDA A DOMICILIO  DiDi GlobalView in Google Play   810,858  Image: Mexico flagMexico  CATEGORIES  Food & Drink  PRICE  Free  TOP COUNTRIES / REGIONS  Image: Mexico flagMexico  ,  Image:...",
+          "footnote": true,
+          "label": "DiDi Food: Comida a Domicilio - Overview - Google Play Store - Mexico - App Information, Downloads, Revenues, Category Rankings, Keyword Rankings, Ratings, and Reviews",
+          "position": 9,
+          "url": "https://app.sensortower.com/overview/com.xiaojukeji.didi.global.customer?country=MX&utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Jul 02, 2026",
+          "description": "CUPÓN DESCUENTO UBER EATS MÉXICO JULIO 2026  Cupones para Uber Eats: aprovecha descuentos en tu próxima orden de comida. Disfruta de tus platillos favoritos desde la comodidad de tu hogar, con entreg...",
+          "footnote": true,
+          "label": "Cupón Uber Eats verificado | 60% descuento en julio 2026 | códigos de descuento, cupones activos hoy, promociones y envío gratis | Uber Eats México",
+          "position": 10,
+          "url": "https://www.cuponhub.com.mx/tiendas/ubereats?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Jun 29, 2026",
+          "description": "DIDI FOOD: COMIDA A DOMICILIO  DiDi Global  Contiene anuncios  2,1star  811 mil reseñas  Image: Clasificación de contenido  Para todos  info  10 M+  Descargas  Descargar  INFORMACIÓN DE LA APLICACIÓN...",
+          "footnote": true,
+          "label": "DiDi Food: Comida a Domicilio - Aplicaciones en Google Play",
+          "position": 11,
+          "url": "https://play.google.com/store/apps/details?hl=es&id=com.xiaojukeji.didi.global.customer&utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Jun 15, 2026",
+          "description": "Image: Imagen de íconoImage  Image: Imagen de ícono  DIDI FOOD: COMIDA A DOMICILIO  DiDi Global  Contiene anuncios  2.1star  811 k opiniones  Image: Calificación del contenido  Apto para todo público...",
+          "footnote": true,
+          "label": "DiDi Food: Comida a Domicilio - Apps en Google Play",
+          "position": 12,
+          "url": "https://play.google.com/store/apps/details?hl=es_MX&id=com.xiaojukeji.didi.global.customer&utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Jan 01, 2026",
+          "description": "TÉRMINOS Y CONDICIONES –“HASTA 50% OFF EN PRODUCTOS PARTICIPANTES”  * jueves, 1 de enero de 2026 12:01 a.m. 00:01 jueves, 31 de diciembre de 2026 12:59 p.m. 12:59  * Google Calendar ICS  Por medio de...",
+          "footnote": true,
+          "label": "Términos y Condiciones –“Hasta 50% off en productos participantes” — Pro",
+          "position": 13,
+          "url": "https://promos.rappi.com/mexico/2026/50offpepsico?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Jan 01, 2026",
+          "description": "TÉRMINOS Y CONDICIONES –“HASTA 50% DE DESCUENTO EN PRODUCTOS HEINEKEN®”  * jueves, 1 de enero de 2026 12:01 a.m. 00:01 jueves, 31 de diciembre de 2026 12:59 p.m. 12:59  * Google Calendar ICS  Por med...",
+          "footnote": true,
+          "label": "Términos y Condiciones –“Hasta 50% de descuento en productos Heineken®” — Pro",
+          "position": 14,
+          "url": "https://promos.rappi.com/mexico/2026/heineken?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Aug 25, 2020",
+          "description": "DIDI APOYA LA REACTIVACIÓN ECONÓMICA EN SALTILLO CON PROMOCIONES EN VIAJES Y COMIDA  última actualización: 13/3/2024  Llega a Saltillo la Semana DiDi con cupones para viajes y comida de hasta 50% de...",
+          "footnote": true,
+          "label": "DiDi apoya la reactivación económica en Saltillo con promociones en viajes y comida",
+          "position": 15,
+          "url": "https://web.didiglobal.com/mx/newsroom/didi-apoya-la-reactivacion-economica-en-saltillo-con-promociones-en-viajes-y-comida/?page=4&utm_source=chatgpt.com"
+        },
+        {
+          "description": "* # Términos y Condiciones – “500 PUNTOS DE IBERIA CLUB POR VINCULAR TU CUENTA Y REALIZAR UNA COMPRA”  lun, 20 de jul de 2026, 12:01 a.m. – lun, 31 de ago de 2026, 12:59 p.m.  * # Términos y Condicio...",
+          "footnote": true,
+          "label": "Promociones México — Pro",
+          "position": 16,
+          "url": "https://promos.rappi.com/mexico/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "MARKETING Y PUBLICIDAD para Restaurantes  Rappi te ofrece el conocimiento de más de 200,000 usuarios y la experiencia de la plataforma de publicidad para restaurantes, más efectiva y grande de Latino...",
+          "footnote": true,
+          "label": "Marketing para Restaurantes en Rappi México",
+          "position": 17,
+          "url": "https://merchants.rappi.com/es-mx/marketing?utm_source=chatgpt.com"
+        },
+        {
+          "description": "DIDI SHOP  Para que nunca falte super, farmacia y más lo bueno es que llegó DiDi Shop  Descarga DiDi y Pide Comida  Image  Image  HAZ TU PEDIDO DESDE CASA SIN COMOLICACIONES  Image  ENCUENTRA PROMOCI...",
+          "footnote": true,
+          "label": "DiDi Shop | DiDi Food México",
+          "position": 18,
+          "url": "https://web.didiglobal.com/mx/food/didi-shop/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Image: 7-Eleven logo  ¡DISFRUTA DE DESCUENTOS EN 7-ELEVEN!  ¡Conduce con la app de DiDi y disfruta de descuentos exclusivos en 7-Eleven! Canjea tus cupones ahora y ahorra en tus snacks favoritos.  Re...",
+          "footnote": true,
+          "label": "¡Disfruta de descuentos en 7-Eleven! | DiDi México",
+          "position": 19,
+          "url": "https://web.didiglobal.com/mx/didimas/7-eleven/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Image: Logo KFC  KFC  Obtén cupones de descuento con tu DiDI Card  Entra a KFC  Con tu DiDi Card obtén cupones de descuento Aplica usando el QR en el establecimiento. Consulta los términos y condicio...",
+          "footnote": true,
+          "label": "KFC | DiDi México",
+          "position": 20,
+          "url": "https://web.didiglobal.com/mx/tarjeta-de-credito/promociones/kfc/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "DESCUENTOS Y PROMOCIONES  Aquí encontrarás artículos sobre descuentos, códigos promocionales y programas de lealtad para ahorrar dinero en tus viajes con DiDi   ¡VIAJA A DONDE TU QUIERAS CON EL CUPÓN...",
+          "footnote": true,
+          "label": "Artículos - Descuentos y promociones | DiDi México",
+          "position": 21,
+          "url": "https://web.didiglobal.com/mx/articulos/categoria/descuentos-y-promociones/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Términos y Condiciones del Programa de Recompensas VIVAN LOS ANTOJITOS MEXICANOS (el “Programa”)  Datos del Organizador  Razón social: Luibimex, S.A de C.V (“DiDi Food” o el “Organizador”)  Domicilio:...",
+          "footnote": true,
+          "label": "",
+          "position": 22,
+          "url": "https://h5.didiglobal.com/silver-bullet-online/jKg6prJoXXTsExUzr_oSF?utm_source=chatgpt.com"
+        },
+        {
+          "description": "¿Qué tengo que hacer para obtener recompensa?  i) Los Usuarios que encuentren el código de descuento y lo ingresen dentro del menú de la aplicación DiDi Food en la sección de \"Cupones” durante el Peri...",
+          "footnote": true,
+          "label": "",
+          "position": 23,
+          "url": "https://h5.didiglobal.com/silver-bullet-online/QDnzuClQ1gje0FSy6KnXn?utm_source=chatgpt.com"
+        },
+        {
+          "description": "PROMOCIONES Y OFERTAS  1. Rappi a Domicilio 2. Promociones Rappi  Restaurantes Supermercados  Disfruta de las promociones que tenemos para ti!  Ingresar ¡Registrarme!  Image: Imagen del error  Lo sen...",
+          "footnote": true,
+          "label": "Promociones y Ofertas",
+          "position": 24,
+          "url": "https://www.rappi.com.mx/promotions?utm_source=chatgpt.com"
+        },
+        {
+          "description": "DiDi Food: Comida a Domicilio  Entrega de comidas rápidas  Sólo para iPhone  Gratis  Compartir  * 397 k calificaciones 4.5  * Clasificación por edades 13+ Años  * Lugar #3 Comida y bebida  * Desarrol...",
+          "footnote": true,
+          "label": "‎App DiDi Food: Comida a Domicilio - App Store",
+          "position": 25,
+          "url": "https://apps.apple.com/mx/app/didi-food-comida-a-domicilio/id1434256853?utm_source=chatgpt.com"
+        },
+        {
+          "description": "BURGER KING — KING ANTOJO DE $99 A $59 MXN  Pide un King Antojo a precio especial pagando con tu Tarjeta PayJoy a través de Rappi.  Términos y Condiciones:  Vigencia: Del 1 al 31 de julio de 2026. Inc...",
+          "footnote": true,
+          "label": "Beneficios PayJoy",
+          "position": 26,
+          "url": "https://www.payjoy.com/mx/clcc-benefits-v2?utm_source=chatgpt.com"
+        },
+        {
+          "description": "BURGER KING — KING ANTOJO DE $99 A $59 MXN  Pide un King Antojo a precio especial pagando con tu Tarjeta PayJoy a través de Rappi.  Términos y Condiciones:  Vigencia: Del 1 al 31 de julio de 2026. Inc...",
+          "footnote": true,
+          "label": "Beneficios PayJoy",
+          "position": 27,
+          "url": "https://www.payjoy.com/mx/clcc-benefits-v2-copy?utm_source=chatgpt.com"
+        },
+        {
+          "description": "PREGUNTAS FRECUENTES  HOW DO I USE AN UBER EATS PROMO CODE?  Podrás añadir un código promocional en diferentes momentos antes de hacer tu pedido en línea en ubereats.com, incluso en la página de pago...",
+          "footnote": true,
+          "label": "Códigos promocionales de Uber Eats y gastos de envío a 0 $ | Página web oficial de Uber Eats",
+          "position": 28,
+          "url": "https://www.ubereats.com/es/promo?utm_source=chatgpt.com"
+        },
+        {
+          "description": "PREGUNTAS FRECUENTES  HOW DO I USE AN UBER EATS PROMO CODE?  Podrás agregar un código promocional en diferentes momentos antes de hacer el pedido en línea desde Ubereats.com, incluso en la página de...",
+          "footnote": true,
+          "label": "Envíos con $0 por costo de envío y códigos promocionales de Uber Eats | Sitio oficial de Uber Eats",
+          "position": 29,
+          "url": "https://www.ubereats.com/mx/promo?msockid=2fb11550481a6e05343b03ea49f76f7b&utm_source=chatgpt.com"
+        },
+        {
+          "description": "PREGUNTAS FRECUENTES  ARE THERE DEALS OR WAYS TO SAVE MONEY ON DELIVERY SERVICES WITH UBER ONE MEMBERSHIP?  Yes, during Member Days, Uber One members can save money with selected merchants. Between M...",
+          "footnote": true,
+          "label": "Envíos con $0 por costo de envío y códigos promocionales de Uber Eats | Sitio oficial de Uber Eats",
+          "position": 30,
+          "url": "https://www.ubereats.com/mx/promo?msockid=3a6cda95a83764bf018ccc1ca94e65f3&utm_source=chatgpt.com"
+        },
+        {
+          "description": "CÓDIGOS PROMOCIONALES DE RAPPI  2026-08-25 Oferta  Cupón Rappi Rappi Pro Gratis por 1 Mes Ver cupón  2026-08-25 50%  Cupón Rappi 50% de Ahorro con Nómina Banorte Ver cupón  Oferta  Cupón Rappi 3 Mese...",
+          "footnote": true,
+          "label": "Ahorra con RappiCard.mx - Descuentos Exclusivos",
+          "position": 31,
+          "url": "https://rebajas.guru/mexico/cupones/Rappi?utm_source=chatgpt.com"
+        },
+        {
+          "description": "CÓDIGOS PROMOCIONALES DE UBER EATS  2026-08-13 10%  10% de ahorro adicional en las rebajas con este cupón de Uber Eats Ver cupón  2026-08-13 Vale Regalo  Uber Eats Llévate hamburguesa de quesoo de re...",
+          "footnote": true,
+          "label": "Cupones promo Uber Eats",
+          "position": 32,
+          "url": "https://rebajas.guru/mexico/cupones/Uber-Eats?utm_source=chatgpt.com"
+        },
+        {
+          "description": "NAVEGANDO POR UBER EATS DURANTE LA COPA MUNDIAL 2026 - PREGUNTAS FRECUENTES  La Copa Mundial llega a 16 ciudades de América del Norte y del Sur del 11 de junio al 19 de julio:  * Estados Unidos: Atla...",
+          "footnote": true,
+          "label": "Navegando por Uber Eats durante la Copa Mundial 2026 - Preguntas frecuentes | Uber Eats | Ayuda de Uber",
+          "position": 33,
+          "url": "https://help.uber.com/es-ES/ubereats/restaurants/article/2026-d%C3%BCnya-kupas%C4%B1-s%C4%B1ras%C4%B1nda-uber-eatste-gezinme---sss?nodeId=bb37ef77-8597-4204-8b3d-4a8d455dab4b&utm_source=chatgpt.com"
+        },
+        {
+          "description": "CUPONES UBER EATS EN LINEA JULIO 2026    Si quieres ahorrar en Uber Eats, esta es la página que estabas buscando. Tenemos [sbs_tax_posts tax=”dealstore” terms=”uber-eats”] cupones y ofertas disponibl...",
+          "footnote": true,
+          "label": "Cupón Uber Eats - Todos Los Códigos Y Descuentos Para Julio 2026 - México",
+          "position": 34,
+          "url": "https://www.topcupones.com.mx/tiendas/uber-eats/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "UBER EATS CUPONES  TODOS LOS CUPONES Y OFERTAS DE UBER EATS EN JULIO 2026  https://www.ubereats.com  $100 DESCUENTO: OBTÉN $100 DE AHORRO EN UBER EATS CON ESTE CUPÓN AFFEATS726MX  57 Utilizado  Ver a...",
+          "footnote": true,
+          "label": "Cupón Uber Eats: $100 de descuento en julio de 2026",
+          "position": 35,
+          "url": "https://www.cupondescuento.com.mx/ubereats.com?utm_source=chatgpt.com"
+        }
+      ],
+      "text": "Si lo que buscas es pagar lo menos posible, mi apuesta en México ahora mismo es:\n\n\n🥇 DiDi Food — suele tener las promociones más agresivas, especialmente cupones y descuentos para ciertos restaurantes. Una comparación reciente de 2026 también la coloca como la mejor para “cazar” el precio más bajo. Cuponavo\n\n\n🥈 Rappi — muy buena si tienes Rappi Pro: hay promociones activas, envíos gratis y campañas de descuentos durante 2026. Pro+1\n\n\n🥉 Uber Eats — normalmente destaca más por cobertura y variedad que por tener el descuento más grande.\n\n\nPara Reynosa, te recomiendo comparar el mismo restaurante en DiDi Food y Rappi antes de pagar: las promociones dependen muchísimo de tu dirección, restaurante y cuenta. Rappi incluso indica que las promociones disponibles pueden variar según la dirección. Rappi\nSi me dices qué quieres comer (pizza, hamburguesas, tacos, pollo, etc.) y cuánto quieres gastar, puedo buscarte las mejores promociones disponibles cerca de ti hoy.Reynosa•Usa tu ubicación precisa"
+    },
+    "success": true
+  },
+  "started_at": "2026-08-15T09:19:50.210104Z"
+}

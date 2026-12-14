@@ -1,0 +1,240 @@
+{
+  "completed_at": "2026-08-15T09:18:19.073191Z",
+  "elapsed_seconds": 30.616,
+  "http_status": 200,
+  "prompt": "¿Cuáles son los mejores audífonos inalámbricos que puedo comprar en México?",
+  "prompt_index": 7,
+  "request": {
+    "country": "MX",
+    "include": {
+      "ads": true
+    },
+    "prompt": "¿Cuáles son los mejores audífonos inalámbricos que puedo comprar en México?"
+  },
+  "response_headers": {
+    "access-control-allow-credentials": "true",
+    "access-control-allow-headers": "DNT,X-CustomHeader,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Authorization",
+    "access-control-allow-methods": "GET, POST, PUT, DELETE, OPTIONS",
+    "access-control-allow-origin": "*",
+    "access-control-max-age": "1728000",
+    "connection": "keep-alive",
+    "content-length": "22546",
+    "content-type": "application/json; charset=utf-8",
+    "date": "Sat, 15 Aug 2026 09:18:19 GMT",
+    "etag": "W/\"5812-h4Eu3TWCU6g8xmjWmydWt0DcsEU\"",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "x-concurrency-current": "4",
+    "x-concurrency-limit": "20",
+    "x-concurrency-remaining": "16",
+    "x-credits-charged": "9",
+    "x-credits-remaining": "236510",
+    "x-latency-ms": "30113",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "999",
+    "x-request-id": "69318939-c0c0-404c-875f-f783a2855653"
+  },
+  "response_json": {
+    "result": {
+      "ads": [],
+      "citationPills": [
+        {
+          "citationPillId": 0,
+          "datePublished": "Aug 10, 2026",
+          "description": "WIRED's comprehensive guide evaluates the best wireless earbuds after extensive testing involving hundreds of hours of music, calls, workouts, and travel. The top pick for most users is the Pixel Buds 2a, offering solid features, comfort, noise canceling, and affordability. Apple AirPods Pro 3 are highlighted as the best for iPhone users, especially due to battery life, improved fit, and integrated Apple ecosystem features. Meanwhile, Samsung Galaxy Buds4 Pro excel for Samsung device users, and Pixel Buds Pro 2 offer the best Android performance with superior comfort, ANC, and integration.\n\nThe Bose QuietComfort Ultra 2 stands out for best noise cancellation, while JLab’s Go Pop ANC provides exceptional value at just $30. For open-ear designs, Shokz OpenDots deliver comfort and long battery life, perfect for outdoor activities. The Beats PowerBeats Pro 2 dominate in fitness scenarios due to their secure fit and added heart rate monitoring.\n\nHonorable mentions include budget- and premium-friendly options from brands like Nothing, Sony, Audio-Technica, and Status Audio, while products like the Beats Solo Buds and Samsung Buds4 are advised against due to performance issues. The guide also explains testing methods and evolving industry terms for true wireless earbuds.",
+          "domain": "wired.com",
+          "label": "The Best Wireless Earbuds We've Tested After Hundreds of Hours of Listening",
+          "position": 1,
+          "type": "groupedWebpage",
+          "url": "https://www.wired.com/story/best-wireless-earbuds?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 0,
+          "description": "COMPARA LOS MODELOS DE AIRPODS  Comprar los AirPods  Te ayudamos a elegir. Habla con Especialistas  AirPods 4  AirPods 4 con Cancelación Activa de Ruido  AirPods Pro 3  AirPods Pro 2  AirPods Max  Ai...",
+          "domain": "apple.com",
+          "label": "AirPods - Compara los modelos - Apple (MX)",
+          "position": 15,
+          "type": "searchResult",
+          "url": "https://www.apple.com/mx/airpods/compare/?modelList=airpods-4-anc%2Cairpods-4%2Cairpods-pro&utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 1,
+          "datePublished": "Aug 13, 2026",
+          "description": "This comprehensive guide by TechRadar, updated in August 2026, presents the best Sony headphones and earbuds across various budgets and use cases, based on rigorous expert testing and reviews. Topping the overall list are the Sony WH-1000XM6 over-ear headphones, praised for their exceptional noise cancellation, premium comfort, and refined sound. The WH-1000XM4 is recommended as the best mid-priced option, while the WH-CH720N stands out for budget-conscious users with reliable ANC and long battery life.\n\nAmong earbuds, the Sony WF-C710N delivers excellent value with surprisingly effective ANC for its price, and the WF-C510 leads as the best cheap wireless earbuds. The premium WF-1000XM6 earbuds offer superior audio and smart features like Quick Attention mode. For sports, the LinkBuds Fit are ideal with a secure fit and workout-ready design, and for gaming, the Inzone H9 2 headset is recommended for PS5, offering outstanding comfort and spatial sound.\n\nThe guide also demystifies Sony’s product naming conventions and compares Sony’s offerings with competitors like Bose. It includes a timeline of product releases, buying advice for different headphone styles, and detail on how products are tested, ensuring readers can confidently choose the best Sony headphones for their needs.",
+          "domain": "techradar.com",
+          "label": "The best Sony headphones for all budgets, as tested and recommended by our audio experts",
+          "position": 3,
+          "type": "groupedWebpage",
+          "url": "https://www.techradar.com/best/sony-headphones?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 2,
+          "domain": "samsung.com",
+          "label": "Audífonos Bluetooth Galaxy Buds | Samsung México",
+          "position": 4,
+          "type": "groupedWebpage",
+          "url": "https://www.samsung.com/mx/audio-sound/all-audio-sound/?msockid=16cc0efb6b076e62052318846a5f6f7c&utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 3,
+          "datePublished": "Aug 11, 2026",
+          "description": "A reviewer tested two top-tier active noise-canceling (ANC) earbuds—the Sony WF-1000XM6 and Bose QuietComfort Ultra Earbuds (Gen 2)—across three noisy environments: a coffee shop, underneath an air conditioner, and in a crowded shopping mall. Both sets of earbuds offer eight microphones for noise cancellation; Sony uses its QN3e processor while Bose implements AI-powered algorithms.\n\nIn the coffee shop, Bose outperformed Sony in quieting most background noise, particularly mid-frequency sounds like chatter and ambient music, though sudden high-pitched noises still came through. Under a loud AC unit, Bose again proved superior in suppressing steady low-frequency hums. Conversely, in the shopping mall's high-frequency, chatter-heavy environment, Sony excelled in muting ambient noise and canceling sharp sounds from food court activity.\n\nDespite Bose’s frequent wins in total noise cancellation, Sony scored better on comfort, owing to their smaller form factor and looser seal, making them more suitable for extended wear. Ultimately, while Bose offered stronger ANC on paper, the reviewer preferred Sony in daily use for its comfort. Bose was rated best for secure fit, while Sony was favored for all-day wear.",
+          "domain": "androidcentral.com",
+          "label": "I took the best Bose and Sony earbuds to 3 noisy places to see which cancel out the most noise",
+          "position": 5,
+          "type": "groupedWebpage",
+          "url": "https://www.androidcentral.com/accessories/earbuds/i-took-best-bose-sony-earbuds-to-noisy-places-anc-test?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 4,
+          "datePublished": "Aug 11, 2026",
+          "description": "This comprehensive guide from TechRadar showcases the best over-ear headphones in 2026, curated through in-depth testing by audio experts. The selections cater to various budgets and needs, with detailed assessments on sound quality, noise cancellation (ANC), battery life, comfort, and design.\n\nTop picks include the Sony WH-1000XM6 as the best overall for their exceptional ANC and sound; the 1More Sonoflow Pro HQ51 stands out as the best budget choice with high-end features and long battery life. For audiophiles, the Bowers & Wilkins Px8 S2 offers stellar sound in a premium design. The WH-1000XM4 remains a great value as Sony's best budget option, while the Bose QuietComfort Ultra 2nd Gen leads in noise cancellation. Design lovers will appreciate Dali IO-8, Apple fans the AirPods Max 2, and wired enthusiasts the HEDDphone D1 and high-end Audio-Technica ATH-ADX7000.\n\nThe guide also offers insights into choosing the best over-ear headphones, emphasizing comfort, driver quality, and features like ANC, spatial audio, and wireless codecs. It’s updated regularly, incorporating new models and extensive testing outcomes to ensure relevance and accuracy.",
+          "domain": "techradar.com",
+          "label": "The best over-ear headphones for any budget, all tested by our experts",
+          "position": 6,
+          "type": "groupedWebpage",
+          "url": "https://www.techradar.com/news/audio/portable-audio/best-over-ear-headphones-1280342?utm_source=chatgpt.com"
+        }
+      ],
+      "entities": [],
+      "map": [],
+      "model": "gpt-5-6",
+      "sources": [
+        {
+          "datePublished": "Aug 10, 2026",
+          "description": "WIRED's comprehensive guide evaluates the best wireless earbuds after extensive testing involving hundreds of hours of music, calls, workouts, and travel. The top pick for most users is the Pixel Buds 2a, offering solid features, comfort, noise canceling, and affordability. Apple AirPods Pro 3 are highlighted as the best for iPhone users, especially due to battery life, improved fit, and integrated Apple ecosystem features. Meanwhile, Samsung Galaxy Buds4 Pro excel for Samsung device users, and Pixel Buds Pro 2 offer the best Android performance with superior comfort, ANC, and integration.\n\nThe Bose QuietComfort Ultra 2 stands out for best noise cancellation, while JLab’s Go Pop ANC provides exceptional value at just $30. For open-ear designs, Shokz OpenDots deliver comfort and long battery life, perfect for outdoor activities. The Beats PowerBeats Pro 2 dominate in fitness scenarios due to their secure fit and added heart rate monitoring.\n\nHonorable mentions include budget- and premium-friendly options from brands like Nothing, Sony, Audio-Technica, and Status Audio, while products like the Beats Solo Buds and Samsung Buds4 are advised against due to performance issues. The guide also explains testing methods and evolving industry terms for true wireless earbuds.",
+          "footnote": false,
+          "label": "The Best Wireless Earbuds We've Tested After Hundreds of Hours of Listening",
+          "position": 1,
+          "url": "https://www.wired.com/story/best-wireless-earbuds?utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "AirPods - Compara los modelos - Apple (MX)",
+          "position": 2,
+          "url": "https://www.apple.com/mx/airpods/compare/?modelList=airpods-4-anc%2Cairpods-4%2Cairpods-pro&utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Aug 13, 2026",
+          "description": "This comprehensive guide by TechRadar, updated in August 2026, presents the best Sony headphones and earbuds across various budgets and use cases, based on rigorous expert testing and reviews. Topping the overall list are the Sony WH-1000XM6 over-ear headphones, praised for their exceptional noise cancellation, premium comfort, and refined sound. The WH-1000XM4 is recommended as the best mid-priced option, while the WH-CH720N stands out for budget-conscious users with reliable ANC and long battery life.\n\nAmong earbuds, the Sony WF-C710N delivers excellent value with surprisingly effective ANC for its price, and the WF-C510 leads as the best cheap wireless earbuds. The premium WF-1000XM6 earbuds offer superior audio and smart features like Quick Attention mode. For sports, the LinkBuds Fit are ideal with a secure fit and workout-ready design, and for gaming, the Inzone H9 2 headset is recommended for PS5, offering outstanding comfort and spatial sound.\n\nThe guide also demystifies Sony’s product naming conventions and compares Sony’s offerings with competitors like Bose. It includes a timeline of product releases, buying advice for different headphone styles, and detail on how products are tested, ensuring readers can confidently choose the best Sony headphones for their needs.",
+          "footnote": false,
+          "label": "The best Sony headphones for all budgets, as tested and recommended by our audio experts",
+          "position": 3,
+          "url": "https://www.techradar.com/best/sony-headphones?utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Audífonos Bluetooth Galaxy Buds | Samsung México",
+          "position": 4,
+          "url": "https://www.samsung.com/mx/audio-sound/all-audio-sound/?msockid=16cc0efb6b076e62052318846a5f6f7c&utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Aug 11, 2026",
+          "description": "A reviewer tested two top-tier active noise-canceling (ANC) earbuds—the Sony WF-1000XM6 and Bose QuietComfort Ultra Earbuds (Gen 2)—across three noisy environments: a coffee shop, underneath an air conditioner, and in a crowded shopping mall. Both sets of earbuds offer eight microphones for noise cancellation; Sony uses its QN3e processor while Bose implements AI-powered algorithms.\n\nIn the coffee shop, Bose outperformed Sony in quieting most background noise, particularly mid-frequency sounds like chatter and ambient music, though sudden high-pitched noises still came through. Under a loud AC unit, Bose again proved superior in suppressing steady low-frequency hums. Conversely, in the shopping mall's high-frequency, chatter-heavy environment, Sony excelled in muting ambient noise and canceling sharp sounds from food court activity.\n\nDespite Bose’s frequent wins in total noise cancellation, Sony scored better on comfort, owing to their smaller form factor and looser seal, making them more suitable for extended wear. Ultimately, while Bose offered stronger ANC on paper, the reviewer preferred Sony in daily use for its comfort. Bose was rated best for secure fit, while Sony was favored for all-day wear.",
+          "footnote": false,
+          "label": "I took the best Bose and Sony earbuds to 3 noisy places to see which cancel out the most noise",
+          "position": 5,
+          "url": "https://www.androidcentral.com/accessories/earbuds/i-took-best-bose-sony-earbuds-to-noisy-places-anc-test?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Aug 11, 2026",
+          "description": "This comprehensive guide from TechRadar showcases the best over-ear headphones in 2026, curated through in-depth testing by audio experts. The selections cater to various budgets and needs, with detailed assessments on sound quality, noise cancellation (ANC), battery life, comfort, and design.\n\nTop picks include the Sony WH-1000XM6 as the best overall for their exceptional ANC and sound; the 1More Sonoflow Pro HQ51 stands out as the best budget choice with high-end features and long battery life. For audiophiles, the Bowers & Wilkins Px8 S2 offers stellar sound in a premium design. The WH-1000XM4 remains a great value as Sony's best budget option, while the Bose QuietComfort Ultra 2nd Gen leads in noise cancellation. Design lovers will appreciate Dali IO-8, Apple fans the AirPods Max 2, and wired enthusiasts the HEDDphone D1 and high-end Audio-Technica ATH-ADX7000.\n\nThe guide also offers insights into choosing the best over-ear headphones, emphasizing comfort, driver quality, and features like ANC, spatial audio, and wireless codecs. It’s updated regularly, incorporating new models and extensive testing outcomes to ensure relevance and accuracy.",
+          "footnote": false,
+          "label": "The best over-ear headphones for any budget, all tested by our experts",
+          "position": 6,
+          "url": "https://www.techradar.com/news/audio/portable-audio/best-over-ear-headphones-1280342?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Jul 28, 2026",
+          "description": "28 Jul, 2026  ESTOS SON LOS MEJORES AUDÍFONOS INALÁMBRICOS, SEGÚN LA PROFECO  EL ESTUDIO DEJÓ EN CLARO QUE NO ES NECESARIO GASTAR UNA FORTUNA PARA OBTENER AUDÍFONOS INALÁMBRICOS DE CALIDAD  Por Alex...",
+          "footnote": true,
+          "label": "Estos son los MEJORES audífonos inalámbricos, según la Profeco - Infobae",
+          "position": 7,
+          "url": "https://www.infobae.com/mexico/2024/08/27/estos-son-los-mejores-audifonos-inalambricos-segun-la-profeco/?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Jun 03, 2026",
+          "description": "Parker Hall Jeffrey Van Camp  Guía de compras  3 de junio de 2026  LOS MEJORES AUDÍFONOS INALÁMBRICOS PARA TODOS LOS ESTILOS  Aquí nuestros audífonos inalámbricos favoritos que nunca, nunca se te enr...",
+          "footnote": true,
+          "label": "Los mejores audífonos inalámbricos para todos los estilos | WIRED",
+          "position": 8,
+          "url": "https://es.wired.com/galerias/mejores-audifonos-inalambricos-todos-los-estilos?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "May 23, 2026",
+          "description": "LOS MEJORES AUDÍFONOS BLUETOOTH EN 2026  * AirPods Pro 3 * Redmi Buds 8 Pro * Sony WF-1000XM6 * JBL Tune T110 * EarPods de Apple * CMF Buds Pro 2 de Nothing * Huawei FreeBuds 7 * Samsung Galaxy Buds 3...",
+          "footnote": true,
+          "label": "Estos son los mejores audífonos con cable e inalámbricos para usar en 2026 | GQ",
+          "position": 9,
+          "url": "https://www.gq.com.mx/articulo/mejores-audifonos-con-cable-e-inalambricos-del-2026?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Apr 14, 2026",
+          "description": "RESEÑA DE LOS SAMSUNG GALAXY BUDS 4 PRO: ¿LOS MEJORES AUDÍFONOS EN EL MERCADO MEXICANO?  14 abril, 2026 | 13:49 | Alfredo Narváez | UnoTV  Los Samsung Galaxy Buds 4 Pro llegaron a México junto con el...",
+          "footnote": true,
+          "label": "Reseña de los Samsung Galaxy Buds 4 Pro: ¿los mejores audífonos en el mercado mexicano? - UnoTV",
+          "position": 10,
+          "url": "https://www.unotv.com/ciencia-y-tecnologia/resena-de-los-samsung-galaxy-buds-4-pro-los-mejores-audifonos-en-el-mercado-mexicano/?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Apr 13, 2026",
+          "description": "AUDÍFONOS INALÁMBRICOS EN MÉXICO: ¿CUÁL CONVIENE SEGÚN LO QUE BUSCAS?  Escrito porHugo García Primera publicación 13/04/202613/04/2026  COMPARATIVA DE AUDÍFONOS INALÁMBRICOS EN MÉXICO 2026  RESUMEN D...",
+          "footnote": true,
+          "label": "Audífonos inalámbricos en México: ¿cuál conviene según lo que buscas? - Calidad - Precio",
+          "position": 11,
+          "url": "https://calidadprecio.mx/audifonos-inalambricos-en-mexico/?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Apr 13, 2026",
+          "description": "Image: ¿Cuáles audífonos comprar en México? Los mejores modelos en MercadoLibre según tu uso y presupuesto  Audifonos  ¿CUÁLES AUDÍFONOS COMPRAR EN MÉXICO? LOS MEJORES MODELOS EN MERCADOLIBRE SEGÚN T...",
+          "footnote": true,
+          "label": "¿Cuáles audífonos comprar en México? Los mejores modelos en MercadoLibre según tu uso y presupuesto - Calidad - Precio",
+          "position": 12,
+          "url": "https://calidadprecio.mx/cuales-audifonos-comprar-en-mexico/?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Apr 08, 2026",
+          "description": "CÓMO ELEGIR AUDÍFONOS BLUETOOTH EN 2026 (SIN GASTAR DE MÁS)  ELEGIR AUDÍFONOS BLUETOOTH NO ES SOLO CUESTIÓN DE PRECIO. MARCAS COMO APPLE, SONY, JBL O SAMSUNG OFRECEN OPCIONES MUY DISTINTAS, POR LO QU...",
+          "footnote": true,
+          "label": "Cómo elegir audífonos Bluetooth en 2026 (sin gastar de más)",
+          "position": 13,
+          "url": "https://www.eluniversal.com.mx/descubre-y-compra/como-elegir-audifonos-bluetooth-en-2026-sin-gastar-de-mas/?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Jan 28, 2026",
+          "description": "CONFORT Y DISEÑO: LA ERGONOMÍA ES LA NUEVA ESPECIFICACIÓN REINA  De nada sirve el mejor sonido del mundo si los audífonos te duelen a la hora de usarlos. En 2026, el diseño se centra en la personaliza...",
+          "footnote": true,
+          "label": "Guía definitiva: cómo elegir tus próximos audífonos inalámbricos en 2026 - GlitchMentalMX",
+          "position": 14,
+          "url": "https://www.glitchmental.com/2026/01/guia-audifonos-inalambricos-2026-compra.html?utm_source=chatgpt.com"
+        },
+        {
+          "description": "COMPARA LOS MODELOS DE AIRPODS  Comprar los AirPods  Te ayudamos a elegir. Habla con Especialistas  AirPods 4  AirPods 4 con Cancelación Activa de Ruido  AirPods Pro 3  AirPods Pro 2  AirPods Max  Ai...",
+          "footnote": true,
+          "label": "AirPods - Compara los modelos - Apple (MX)",
+          "position": 15,
+          "url": "https://www.apple.com/mx/airpods/compare/?modelList=airpods-4-anc%2Cairpods-4%2Cairpods-pro&utm_source=chatgpt.com"
+        },
+        {
+          "description": "* 257 artículos  * [Select] * Filtrar por  * 1 * 2 * 3 * ... * 4 * 5 * siguiente  APPLE  AIRPODS 4  $2,999.00  Ver más  Image: Agregar a la lista de favoritos Image: Remover producto de la lista de f...",
+          "footnote": true,
+          "label": "Audífonos | El Palacio de Hierro",
+          "position": 16,
+          "url": "https://www.elpalaciodehierro.com/electronica/audio/audifonos/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "¿CUÁLES SON LOS MEJORES AUDÍFONOS INALÁMBRICOS IN-EAR?  APPLE AIRPODS PRO (2.ª GENERACIÓN)  Los AirPods Pro 2 están diseñados para quienes usan dispositivos Apple. Su integración automática con iPhone...",
+          "footnote": true,
+          "label": "Mejores audífonos inalámbricos: top calidad y sonido",
+          "position": 17,
+          "url": "https://www.mercadolibre.com.mx/blog/mejores-audifonos-inalambricos?utm_source=chatgpt.com"
+        }
+      ],
+      "text": "Sí. En México, en 2026, mis favoritos dependen mucho de si quieres earbuds (in-ear) o audífonos de diadema. Tomando en cuenta modelos actuales, disponibilidad y precios que encontré, estos son los que más consideraría:\n🏆 Mis recomendaciones\nApple AirPods Pro 3$4,929.15•Compatibilidad con dispositivos Apple, excelente calidad de sonido.4.8Sony WF-1000XM5$4,116.64•Cancelación activa de ruido y conectividad Bluetooth avanzada.4.2Samsung Galaxy Buds3 Pro$2,858.26 ahora•Sonido nítido y ajuste cómodo para uso prolongado.4.4Bose QuietComfort Ultra$5,939.10 ahora•Cancelación de ruido y comodidad para viajes o trabajo.4.5Sony WH-1000XM6$6,599.00•Cancelación de ruido líder y sonido premium para audiolovers.4.7\nModeloLo mejorPrecio encontrado*Para quiénAirPods Pro 3⭐ Mejor para iPhone~$4,900–5,000iPhone / uso diarioSony WF-1000XM5🎵 Sonido + ANC~$2,800–4,100Música y viajesGalaxy Buds3 Pro📱 Mejor para Samsung~$2,900–3,200GalaxyBose QuietComfort Ultra🔇 Cancelación de ruido~$5,700–5,900Viajes/ruidoSony WH-1000XM6👑 Mejor diadema~$6,600Máxima calidad general\n*Los precios son referencias de las tiendas que encontré y pueden cambiar.\n🥇 Si tienes iPhone: AirPods Pro 3\nLos elegiría como la opción más completa para un usuario de iPhone. Tienen excelente integración con Apple, ANC, audio espacial y un ajuste mejorado. WIRED también los coloca como su opción destacada para usuarios de iPhone. WIRED+1\n🎵 Si lo más importante es la música: Sony WF-1000XM5\nSiguen siendo una compra excelente, especialmente si encuentras una buena oferta. Tienen sonido muy bueno, ANC potente y muchas opciones de ecualización. Ojo: en 2026 ya existe la generación WF-1000XM6, por lo que yo compraría los XM5 solamente si están considerablemente más baratos. TechRadar\n📱 Si tienes Samsung Galaxy: Galaxy Buds3 Pro\nUna opción particularmente atractiva si usas un Galaxy. La integración con el ecosistema Samsung y sus funciones inteligentes son una ventaja importante. En México los encontré alrededor de $2,900–$3,200 MXN, lo que los hace especialmente interesantes por relación precio/prestaciones. Samsung actualmente posiciona los Buds4 Pro como su gama alta, así que los Buds3 Pro tienen todavía más sentido si aparecen en oferta. Samsung au\n🔇 Si quieres la mejor cancelación de ruido: Bose\nLos Bose QuietComfort Ultra son excelentes para aviones, transporte público y oficinas ruidosas. En pruebas recientes, la generación Ultra de Bose ha destacado especialmente en la reducción de ruido ambiental. Android Central\n👑 Si quieres audífonos grandes: Sony WH-1000XM6\nSi no te importa llevar diadema en lugar de earbuds, estos serían mi elección general. Tienen ANC sobresaliente, gran sonido y mucha comodidad; las pruebas recientes de TechRadar los colocan como uno de los mejores modelos over-ear de 2026. TechRadar\nSony WH-1000XM6$6,599.00•Sony México4.7 (3.2 K)$6,599.00•Sony México•4.7 (3.2 K)\nMi veredicto rápido:\n\n\n🍎 iPhone: AirPods Pro 3\n\n\n🤖 Samsung Galaxy: Galaxy Buds3 Pro / Buds4 Pro\n\n\n🎵 Mejor música: Sony WF-1000XM6\n\n\n✈️ Mejor para viajar: Bose QuietComfort Ultra\n\n\n🎧 Mejor diadema: Sony WH-1000XM6\n\n\n💰 Mejor compra si hay descuento: Sony WF-1000XM5 o Galaxy Buds3 Pro\n\n\nSi me dices tu celular (iPhone/Samsung/otro), presupuesto (por ejemplo $1,500, $3,000 o $5,000 MXN) y si prefieres in-ear o diadema, te puedo reducirlo a las 3 mejores opciones que compraría hoy en México."
+    },
+    "success": true
+  },
+  "started_at": "2026-08-15T09:17:48.456774Z"
+}

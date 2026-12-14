@@ -1,0 +1,346 @@
+{
+  "completed_at": "2026-08-15T09:21:56.205292Z",
+  "elapsed_seconds": 35.173,
+  "http_status": 200,
+  "prompt": "Busco un software de facturación electrónica para mi negocio en México.",
+  "prompt_index": 28,
+  "request": {
+    "country": "MX",
+    "include": {
+      "ads": true
+    },
+    "prompt": "Busco un software de facturación electrónica para mi negocio en México."
+  },
+  "response_headers": {
+    "access-control-allow-credentials": "true",
+    "access-control-allow-headers": "DNT,X-CustomHeader,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Authorization",
+    "access-control-allow-methods": "GET, POST, PUT, DELETE, OPTIONS",
+    "access-control-allow-origin": "*",
+    "access-control-max-age": "1728000",
+    "connection": "keep-alive",
+    "content-length": "32276",
+    "content-type": "application/json; charset=utf-8",
+    "date": "Sat, 15 Aug 2026 09:21:56 GMT",
+    "etag": "W/\"7e14-mJUWc2QJ+eL8QR80+uDAgPcX8Mw\"",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "x-concurrency-current": "4",
+    "x-concurrency-limit": "20",
+    "x-concurrency-remaining": "16",
+    "x-credits-charged": "9",
+    "x-credits-remaining": "236312",
+    "x-latency-ms": "34336",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "999",
+    "x-request-id": "b103a7f9-733a-4642-8683-068c57d1abcc"
+  },
+  "response_json": {
+    "result": {
+      "ads": [
+        {
+          "adsResponseIndex": 0,
+          "brand": {
+            "favicon": "data:image/webp;base64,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",
+            "name": "Nebula Consultoria",
+            "url": "https://www.nebulaconsultoria.com/"
+          },
+          "cards": [
+            {
+              "body": "Centraliza y automatiza tu operación en Odoo con partners certificados",
+              "image": "https://bzrcdn.openai.com/tessera/ccce5f99ab77547e8fccbbcae73504a8.webp",
+              "title": "Migra a Odoo y ve los resultados en tu operación",
+              "url": "https://www.nebulaconsultoria.com/odoo-cdmxqro?oppref=gAAAAABqgC-pWB5hx4lJwPUbajfQ3Zu0nCBZGzrkV2Ss--TRxAFugAB5hoZKPwE7y7TKGnbDQmYlAI8PR8e4dHZymA3kyVa_6IURZktmf_QORZV66n4mz3ow&olref=gAAAAABqgC-ppmKGNjDWP4GBYbN_klabQ0bKOmhFVuejytndm8pBc_yxRIePjlf228oTXMVWjMkN9VDgzG8e0rnnzSh9bDlQgXa12sT8kNpLhiGujKcIkCwA-n8Xxk_tJ5LhI7M5oE6VRsJFPDVyR0dATM-ElGuaTAw"
+            }
+          ],
+          "rendered": true,
+          "visibility": "allowed"
+        },
+        {
+          "adsResponseIndex": 1,
+          "brand": {
+            "favicon": "data:image/webp;base64,UklGRqAPAABXRUJQVlA4WAoAAAAQAAAAfwAAfwAAQUxQSBkHAAABoIZteyFZer/k67Vt27Zt27Zt27Zt28bMWWtmbdsz+ZL3RyU102eq9+deETEB+P+xMvAaUrdtUi5JeXgYRCnVdu0a2k4G6lDUlpQdpE1O8k5y4iTv2uaxYu87PfXfff86eAFExnqm592e7Du9u8G3wWOe3vd6qu/0Hg1fubv33Z7qO71rwrdHsSEHcV8oAI91WLNvdvh2LM7y5dBKD8tbQdu1buyPA7TQPx88AI9T2Rezga+2vLRh0Wix2hcvzL0WQ6z2xc3atx6NA418b1QvgPjWMBqzgSdC28HEauBFuTcYWQ3cfCgw8HIoAIeZ/7KUSZaWgO8YDNwIHoBie4YMIz8c3UnHSPHXqeAAKG6mZRh4KbRj0PiM8wKIG/tTxgwD14LvGAw8GgrAY8kUUibG7yZ0rmOkkJaEB6A4miFD453QjsHIT8d2Aoh3z9AyDNwW2mgpxGSWo/FmKACHqX+NKZPi79PCNVhkPmUYuB0UgMfGDBkanxEvjWX8/oTlF17/RjJlkv01MxwAxRUMGQYeBG2qyEcnRXWFH5kqNA5reQHEj9rDmEnWPzdcM0V2j4SW976FRf6JqcLA06EAPOYPlio0vjmilyZKsX9OKKoj4BhaJgWuAg9AsT9DhoGnQ5so8C54ZJ0b/1emCmP6dkJxgCgeomVS4LLwjbS5aA4O99IyNN4HBeBk4u9jrDCmT8d00jyJ88IVVI5lyDFwbygAjzUYMjReDW2cxDBtHexVI1nfPPAAFOcwZBi4PnzTkGm2WofUYOS7o3gBxI/4Oi0T4w+TiGsa42qiBY+r6zDwEigAh9n+sVSh8T5o0wSejYJI60PGGgzcAB6AYmeGDAN3hjZM4ndjOZdRrEVj3Rh/nlIcAMXttEyyv2aAaxYaL0RGMEpvirVofFJUAOfG/SLFCo0vOC/NQuOB3gHixrmfkQMMPAIKwGNZhlRh4BHQhkmJU8BBsTX7OdAU4uLwABQnMGSS2QLwDcO/p8zFMCBGfjymE0C8f4FWYeQ7I3tpmH8LHAQab4ACcJju95gqDDwH2jkYuA0UgGILhgwDV4RvulQj2Z8zwgFQXEPLxPTFOE4ajqlEY1fLCyBu9A8ZKzTeAG2yyOcepJUYeCoUgMfCZqnCwE3gB+n1RjA+NuGPMZZS4ErwABSHMGRS/HlycfXShbk3UzN0YW2GEmP6egJxgCgeo1VofBhaq59XVgSv0RrhecGZDCUa74ECcDLZjzFWGLgHtEaKPy8kDnAy5+eMjQBtddFKDNwDCsBjHYZMsr9nQasUuRo8AHgs0BdTM2D6P2IqJeubGx6A4gKGCo1dWjLeiRayLZzL0Aii2IyhxMi3R/YCiB/pLcYKA4+F5CJXEJ/zMpulZoDiMoYSAy+CAvCY619LlWRxcSxZSfx5HEgO8D2MzSB+lLcZSwxcFx6AYg+GCiM/bC1ciXxTUPa4n9YM8JjrX0ulGH+aXBwAxT20CgNPnjnXDakhtzI0BBQ7M5RofBwqgJMJvk6xwmin9rHyvocUHJ6gNQUUN9NKDDwUCsBjRYZUIRlJJv4zpbicYJSvGRvDuTE/Ziwli4vCA1CcypBJzAbuCM2prMjIxoDHImapwMiPxnACiNcuWqUYU0/Lu4q08DitQaA4kKFE43VQAA4z/mmpDo1nwql36rEnjU0iigdoJQZuCQWg2IahFo0nKap70lKjwMmEX6dYSvGP6eEAKG6g1WLka3sssuB2TzMx2xzwWJ4hFWh8Sb0A4sb6mLEWjdnIxoHiOIYSA0+CAvBYPFqqxRhSCsYGEu+eoZVS4PLwABRHMtQbaJPAyRQ/x1hgTF+N5xwgKk/ROgM81mEo0XgnFIDDlL/E1BmgOIehxMDdoAA8NmToEOJHGEYrJft3DngAiksZOgMcZvrTUoGRb4zoBRA/ynuMnQGKLRlKDDwPCsBjvn5LnQGKqxhKDFwLHoBiX4YOIX7U9xhLMf4wqThAFA/SOgM85umzVKDxUagATib6NvbbYP5rmzUNFLszlBh4MBSAx6oc7G0aB4rbaaVkthA8AMGy662z7iCus94UkKZxbuxPGQuM/GB0JwAEQ3QowGPxaKlA49VQAPDqB1WlgaA4hKHEwM3hMXSHhigeppVS/H1auM4CJxN9m2KBxhe8l84Cj5UZUoGBx6PlB12aCYqTGEopcDkM2SEj3j9PKzDx5/sfuH9w731wGfhGgsPUv8RYaO820GaCx/oMNZIN9r+2WWNBcT5DafADN28u8SO+RutkcJjlL0udDIptGDoaFNcydDRxo/UydjJ4zNdvaaita31WDfZ3bivrs2qfPds+KPZin7WzzzZr30asOVVme5ZfHQ6guJNt3rpdHst2v9SV7X5+Yjh4rN79Ylf1pe7Lhwcn4z7a3dXGF7tXgW/Pf0KpWZCaw4c4ae/w8L97AQBWUDggYAgAANAlAJ0BKoAAgAA+USKORSOiIxTJtfQ4BQSzBtqln/5QF+AWsxV5pfePyn5woIv2LmXyI+rfzAP0/6SfmA/lH+A/0f9u93f+q/rl7j/QA/mP9v6w30AP4l/ZPTF/ar4GP3F/bj4Fv5J/a//R1gHoAQEd2Wyp2A/GN3tH0z/UeoL/YfQMzkPnP+O9gH+V/1/0nvWp+y3sXftM2MWMdhL2cJ3YlIQ012SGeUm59DZiXoPrIjb41Wxyqs/Qwtxv1i6rYNZC6Qtqr3yMfzvx+dwNsZ9Jng2+tP16Q4Yo4cy5BpzNnobNRVclynIdBUVLduarGdxyJa1KdLchZzy7NooLy3EtKULNACNmO4dA92qzJJnP+hhcznTQr7ZrAmxypyqZYBsSwDBhfJeDB2IQMk1XBWpeUFX13/QAAP7+0BwALT/MRP/+gs+d2/etOhKPl8mf1+4X8fQYeU3DN9+z3vzMdAHHNUIpOmXywYR0axbEDzp39DCGbHTl8pMGxZBdPLgTt174PGaggZHxHSj6fvo0RnLWfdficU2qCLKOuN8CLXEhFOwxemfTA/xfTbGl98n0c7vRcOpexVHx3GK//M6wAAn/rP75WpVQyTTFk8WyvgvEjJRQmk206Qnv5GoMhrgTpZ7wwrN0aCfi+d93jLllDv/uz/mHXCUsj6Z/1xmt07MWy2ah1PmVzSN0MfXwWJ84ilHXG+BFrudPVf3xXGhrl1WJUFKW3OrSUjeCtKSSuORWRsnFcAJIfgRynRbKf42FaowqcjUcH7mQOVY/T9JEd2T2YHyiS/TD3qkYDL0+AzENv7XPi4DmxzrCgPG64JbgPZmhEcZkqa+QF3jjTfY8bl4WbJ/8xd8CYHgtvMbvQnX/3haSLC7zxaxaQvVzBWr7vPLOeqx/HwB8E7TMhIPOQUjBhE7Q4tfKDwntOeUKrW0fxysCqFfCK9+0cp9XRe4TccxCHBnLAGrsnCq/pExgX+rR8le43Avjr7Lhxoccu2S9g/xhnGVv//l4K2Q6UJVHmtfFOSzshSStOdQlmUhs/D5Ztw/PyRSvDHkTaWqnjwOO2IHt3gcn4ZD7uAsVvv/zEgvqMwxekoCCtiTA338/jinroL9BJoxLWSW9BT0XtWcCBeaLtQqj+GV08N+mksx4kK7ksID3M8r4RfXtDzBbq7ixeBPMijNY3d479jGsTSSeKmbNY4XI43XhJt0Q5dKq090jbl7rneIKdlTt4H/YcnVgWOJ1LWhteC0cdEYoefeuLIlvJtRjuyVN3sl5JNVx1RkIu4evUKnmfSsjBaeQQnGEF4yX1c2s96ni3thfTF1fOceMGVOlpeRF+JJrp29hcJCT+J5tgLTC6aF+yXyc8zzNXjt36E6jTlXOjVTWK+ZO5HLCH97V8cidXT4XaTv5s1N6hW1lt2Fa4mNgzGJ2MayWxlBihPHDb5Nnd0tSjiV638EDfSWDcq7DGOS4ci4WJZQx6OOHi1dKzixH4ARuQCfaGBXTBUQamct4JH6pRi9tz3xHndNLYfJT4YfDi6W0gHupCkWRzDmxL60M2xUgM0kQdTgCd+w/oBWStYwxcRk5QwGHUWB+iEfcog/Veg74FwdT3WMHe7Ja9bq7bpFQTNR/dCmji5Z03hFnrVRtHhHREPYX0kXDzGpk8nfVdMQnec9IcdMepJfBPPrIV4n0BAhoyt7I84zc9+NbaM2+jx3AmA512JAyg4YTHxd8+FGOxOtS01ws0gfOa+YarblIwch2XfVa3BgoLDPu3uBYjYGZ9PtaFa+ozxSlF7kY04KzAoALScpzQAcxzWe+tWchPxZ+GUbtqeCR5rzQFB+6JWpTGCMrHpqAprYozAMdQB/OflzWH9D5/z/5G1/C6h4d+eRP4BHJddwg8HDpcJrKl15Ws4e5+QBhuAiq6N01FPRZk4/FxOx/Z1zpccFmkwtnbeGm/OUlBpplTaTqn1MzC6lmaf2zcRqfRqi8tyWqyrsK+vMniupDvRK5tyyfkaZd+W9IDtmrr6kPbc7bwk7tUeOWkiQjKHFoDdBw+xNCXozKvbfmlkROWExdpIvYCRm4IrRDJ7BPf01DYbSTQR/aUsrE1UVVgtqtahHYev8CnR53OTRVIsD85CLU+hvscUGhE0p223J7pxqpzSSWDn5unwAhSXca7uxBYpzpv43um5xr/qdwX0Zi7Pbd0onQ4N7iXE3ij/oOX6EBsBb0gBWVoW7jJwUJ9pKHlXrgwlN9dpL6sasuRaeR0P9zGcVDWD5QXmsCcZwB/vwzoWUuaiJQ7b81r1ryTFBMOV3J72aGjaIUjOhlSP2Fd8yLC7hzSD+j27y6OPaxfu0ztXHFYXoD+QDNhXs5Tnbe2UbZ06B+REuA4WHi6QZ/vRouGzTnbIEbtPEvRw03kFN5mp1L0W/4FyjNQ0ZW6ck+yPt9XvtYFA2fo/NS5IYDEHUrwXdLZPAVEUThpUdYwV/uGpWxws0TkZqIG/p3qlJlOXFPF8FeCcYcTi1NlINffPdTXWBK4C7WVmCZrq0tLSLTAgIWb8L7kCLVCtZdOr8z+i67qMR8hzvUjpead3J68x91mfjUNmVx0JM4hpxJy4gv/1nzgBYYFuBS26A5Zvtx3zq53M/b9lQZo+bmPwgvsVm40NejJlfMjeo37tID0xsVJ1TnIeFe1yhSiJTzGDVgClTkYsyfHFXuufNAODof6B7JENmNUHnL79iXTiBFRGKQV2xiEiwJeQvkAglYkCvBCg+i0f3Yg/x9qndBVlxcGKn8O3k/E1Ydu7k/rf6INvkcIrKNb1cVF6p3HIolBLeO3ekARcDMTkgoCBDb7/fpfwF3o1nVHsEAVsvH/+EX0A0G6uIUEtgAAAAA",
+            "name": "Nebula Consultoria",
+            "url": "https://www.nebulaconsultoria.com/"
+          },
+          "cards": [
+            {
+              "body": "Centraliza y automatiza tu operación en Odoo con partners certificados",
+              "image": "https://bzrcdn.openai.com/tessera/ccce5f99ab77547e8fccbbcae73504a8.webp",
+              "title": "Migra a Odoo y ve los resultados en tu operación",
+              "url": "https://www.nebulaconsultoria.com/odoo-cdmxqro?oppref=gAAAAABqgC-r_PRdyhQNBNMk66TLPKfaItcuW7703OEsyBuio8Oz3tFmGFntPIWrUBqwoE5Pz0BTErA4R0zkzJ3yJJa3keX8Brb2z_zeE_EMSTmZaSWSiMww&olref=gAAAAABqgC-r6oSLDkqcU2b76CIr3Nt_qlaFU-SqrqRx0AUNo3gdpnTpMtJHfXvYtjvzLK0codvqkdamXix-Snq0_D7JhKmoZXbuDOiXjdjoZyxqIi8X_CKW7T7lBrKVL2CJqGOy7pgBMMHCaKaNEp8usLn_ZayUxgw"
+            }
+          ],
+          "rendered": true,
+          "visibility": "allowed"
+        },
+        {
+          "adsResponseIndex": 2,
+          "brand": {
+            "favicon": "data:image/webp;base64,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",
+            "name": "Nebula Consultoria",
+            "url": "https://www.nebulaconsultoria.com/"
+          },
+          "cards": [
+            {
+              "body": "Centraliza y automatiza tu operación en Odoo con partners certificados",
+              "image": "https://bzrcdn.openai.com/tessera/ccce5f99ab77547e8fccbbcae73504a8.webp",
+              "title": "Migra a Odoo y ve los resultados en tu operación",
+              "url": "https://www.nebulaconsultoria.com/odoo-cdmxqro?oppref=gAAAAABqgC-uj1GmIarRPp7oRoYfJnZDxRdliC-FvQRrFAtbW-2QXgrvTUjTfWwBgxTOR7uqDIOokQRu0QdLJ3DvXKa4Mhr-xlTFiTdqcabWEAF9HfTY9scw&olref=gAAAAABqgC-uEzt4yd6x5xJM7HqUGH0511zXMp8L1UcInxg-RHTNjsjj4AihXEovxpvWRjQ8AvxsCHZ609etLiZNTCVLG5f_d1L9TvYrjOvM06TmCL4K83RFmUCTVk1zFQ_Gs3fV-Npx6cwdGpueb9MapElogfHltQw"
+            }
+          ],
+          "rendered": true,
+          "visibility": "allowed"
+        }
+      ],
+      "citationPills": [
+        {
+          "citationPillId": 0,
+          "domain": "facturama.mx",
+          "label": "Facturar en línea CFDI | Sistema de Facturación Electrónica",
+          "position": 1,
+          "type": "groupedWebpage",
+          "url": "https://facturama.mx/?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 0,
+          "description": "EL MEJOR PORTAL DE FACTURACIÓN ELECTRÓNICA EN MÉXICO  FACTURAMA ES LA HERRAMIENTA PARA FACTURAR MÁS COMPLETA Y AMIGABLE  Con nuestro innovador Sistema de Facturación en Línea tu contabilidad será más...",
+          "domain": "facturama.mx",
+          "label": "Facturación en línea, Programa para emitir cfdi",
+          "position": 21,
+          "type": "searchResult",
+          "url": "https://facturama.mx/facturacion?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 1,
+          "datePublished": "Dec 24, 2022",
+          "domain": "bind.com.mx",
+          "label": "ᐅ Software Contable para PYMES Mexicanas |〖BIND ERP〗",
+          "position": 3,
+          "type": "groupedWebpage",
+          "url": "https://bind.com.mx/erp/software-contable?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 1,
+          "description": "¿BIND ERP CUENTA CON UNA INTERFAZ CON EL SAT PARA DESCARGAR FACTURAS AUTOMÁTICAMENTE?    * * *  Sí. Bind ERP cuenta con una funcionalidad que te permite descargar tus archivos XML directamente desde...",
+          "domain": "ayuda.bind.com.mx",
+          "label": "¿Bind ERP cuenta con una interfaz con el SAT para descargar facturas automáticamente?",
+          "position": 24,
+          "type": "searchResult",
+          "url": "https://ayuda.bind.com.mx/hc/es/articles/115004180647-bind-cuenta-con-alguna-interfaz-con-el-sat-para-que-este-descargue-las-facturas-y-se-carguen-dentro-del-mismo-?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 2,
+          "domain": "wwwmat.sat.gob.mx",
+          "label": "Consulta los proveedores de facturas. - Consultas de orientación - Portal de trámites y servicios - SAT",
+          "position": 5,
+          "type": "groupedWebpage",
+          "url": "https://wwwmat.sat.gob.mx/consulta/30795/consulta-los-proveedores-de-facturas-electronicas?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 3,
+          "domain": "wwwmat.sat.gob.mx",
+          "label": "Servicio de facturación CFDI versión 4.0 - Factura electrónica - Portal de trámites y servicios - SAT",
+          "position": 6,
+          "type": "groupedWebpage",
+          "url": "https://wwwmat.sat.gob.mx/aplicacion/75169/servicio-de-facturacion-cfdi-version-4.0-%28vigente-a-partir-del-1-de-enero-de-2022%29?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 4,
+          "domain": "sat.gob.mx",
+          "label": "Portal de Trámites y Servicios del SAT",
+          "position": 7,
+          "type": "groupedWebpage",
+          "url": "https://www.sat.gob.mx/portal/public/tramites/lista-de-proveedores-autorizados-de-certificacion-de-cfdi?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 4,
+          "description": "> Factura electrónica > Proveedores autorizados de certificación  PROVEEDORES AUTORIZADOS DE CERTIFICACIÓN  < Volver    Lista de proveedores de certificación de factura autorizados por el SAT, para a...",
+          "domain": "wwwmat.sat.gob.mx",
+          "label": "Proveedores autorizados de certificación - Factura electrónica - Portal de trámites y servicios - SAT",
+          "position": 11,
+          "type": "searchResult",
+          "url": "https://wwwmat.sat.gob.mx/aplicacion/30796/proveedor-de-certificacion-de-factura-electronica-?utm_source=chatgpt.com"
+        }
+      ],
+      "entities": [],
+      "map": [],
+      "model": "gpt-5-6",
+      "sources": [
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Facturar en línea CFDI | Sistema de Facturación Electrónica",
+          "position": 1,
+          "url": "https://facturama.mx/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Facturación en línea, Programa para emitir cfdi",
+          "position": 2,
+          "url": "https://facturama.mx/facturacion?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Dec 24, 2022",
+          "description": "",
+          "footnote": false,
+          "label": "ᐅ Software Contable para PYMES Mexicanas |〖BIND ERP〗",
+          "position": 3,
+          "url": "https://bind.com.mx/erp/software-contable?utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "¿Bind ERP cuenta con una interfaz con el SAT para descargar facturas automáticamente?",
+          "position": 4,
+          "url": "https://ayuda.bind.com.mx/hc/es/articles/115004180647-bind-cuenta-con-alguna-interfaz-con-el-sat-para-que-este-descargue-las-facturas-y-se-carguen-dentro-del-mismo-?utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Consulta los proveedores de facturas. - Consultas de orientación - Portal de trámites y servicios - SAT",
+          "position": 5,
+          "url": "https://wwwmat.sat.gob.mx/consulta/30795/consulta-los-proveedores-de-facturas-electronicas?utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Servicio de facturación CFDI versión 4.0 - Factura electrónica - Portal de trámites y servicios - SAT",
+          "position": 6,
+          "url": "https://wwwmat.sat.gob.mx/aplicacion/75169/servicio-de-facturacion-cfdi-version-4.0-%28vigente-a-partir-del-1-de-enero-de-2022%29?utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Portal de Trámites y Servicios del SAT",
+          "position": 7,
+          "url": "https://www.sat.gob.mx/portal/public/tramites/lista-de-proveedores-autorizados-de-certificacion-de-cfdi?utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Proveedores autorizados de certificación - Factura electrónica - Portal de trámites y servicios - SAT",
+          "position": 8,
+          "url": "https://wwwmat.sat.gob.mx/aplicacion/30796/proveedor-de-certificacion-de-factura-electronica-?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "May 22, 2026",
+          "description": "FACTURACIÓN CFDI 4.0 EN SHOPIFY MÉXICO: LAS APPS QUE SÍ FUNCIONAN, COSTOS REALES Y EL FLUJO COMPLETO SAT → CLIENTE  CFDI 4.0 en Shopify México: comparativa real de las 4 apps que dominan el mercado (...",
+          "footnote": true,
+          "label": "CFDI 4.0 en Shopify México: apps y flujo completo · Panamerik",
+          "position": 9,
+          "url": "https://www.panamerik.com/cfdi-shopify-mexico?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Mar 13, 2026",
+          "description": "*   * # CFDI 4.0 | Documentos relacionados  * Ultima actualización en 13 de marzo de 2026 a las 22:44  Para poder emitir una factura o complemento con documentos relacionados, se debe agregar el nodo...",
+          "footnote": true,
+          "label": "CFDI 4.0 | Documentos relacionados | Soporte",
+          "position": 10,
+          "url": "https://soporte.facturama.mx/es/articles/153-cfdi-4-0-documentos-relacionados?utm_source=chatgpt.com"
+        },
+        {
+          "description": "> Factura electrónica > Proveedores autorizados de certificación  PROVEEDORES AUTORIZADOS DE CERTIFICACIÓN  < Volver    Lista de proveedores de certificación de factura autorizados por el SAT, para a...",
+          "footnote": true,
+          "label": "Proveedores autorizados de certificación - Factura electrónica - Portal de trámites y servicios - SAT",
+          "position": 11,
+          "url": "https://wwwmat.sat.gob.mx/aplicacion/30796/proveedor-de-certificacion-de-factura-electronica-?utm_source=chatgpt.com"
+        },
+        {
+          "description": "> Factura electrónica  UTILIZA LOS SERVICIOS DE FACTURA ELECTRÓNICA  Ver todos Restablecer  LOS MÁS CONSULTADOS  Image Image Servicio de facturación CFDI versión 4.0  Ver detalle Agregar a favoritos...",
+          "footnote": true,
+          "label": "Factura electrónica - Portal de trámites y servicios - SAT",
+          "position": 12,
+          "url": "https://wwwmat.sat.gob.mx/empresas/factura-electronica?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Trámites y servicios Régimen de Incorporación Fiscal  Durante el sÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¡bado...",
+          "footnote": true,
+          "label": "Factura electrónica - Portal de trámites y servicios - SAT",
+          "position": 13,
+          "url": "https://wwwmat.sat.gob.mx/personas/incorporacion-fiscal/factura-electronica?utm_source=chatgpt.com"
+        },
+        {
+          "description": "> Consultas de orientación > Proveedores Autorizados de Certificación (PAC´S)  ORIENTACIÓN    < Volver  PROVEEDORES AUTORIZADOS DE CERTIFICACIÓN (PAC´S)  Image  Conoce los requisitos para tener la au...",
+          "footnote": true,
+          "label": "Proveedores Autorizados de Certificación (PAC´S) - Consultas de orientación - Portal de trámites y servicios - SAT",
+          "position": 14,
+          "url": "https://wwwmat.sat.gob.mx/consulta/76969/proveedores-autorizados-de-certificacion-%28pac%C2%B4s%29-?utm_source=chatgpt.com"
+        },
+        {
+          "description": "> Factura electrónica  UTILIZA LOS SERVICIOS DE FACTURA ELECTRÓNICA  Ver todos Restablecer  LOS MÁS CONSULTADOS  Image Image Minisitio de Factura  Ver detalle Agregar a favoritos Compartir  Image Ima...",
+          "footnote": true,
+          "label": "Factura electrónica - Portal de trámites y servicios - SAT",
+          "position": 15,
+          "url": "https://wwwmatnp.sat.gob.mx/empresas/factura-electronica?utm_source=chatgpt.com"
+        },
+        {
+          "description": "CAMBIOS EN LOS COMPROBANTES  Compartir  Image Image Complemento de pagos  Ejecutar Agregar a favoritos Compartir  Image Image Factura de comercio exterior  Ejecutar Agregar a favoritos Compartir  Imag...",
+          "footnote": true,
+          "label": "Factura electrónica - Portal de trámites y servicios - SAT",
+          "position": 16,
+          "url": "https://wwwmat.sat.gob.mx/nuevos-contribuyentes/factura-electronica?utm_source=chatgpt.com"
+        },
+        {
+          "description": "> Factura electrónica  UTILIZA LOS SERVICIOS DE FACTURA ELECTRÓNICA  Ver todos Restablecer  LOS MÁS CONSULTADOS  Image Image Servicio de facturación CFDI versión 4.0  Ver detalle Agregar a favoritos...",
+          "footnote": true,
+          "label": "Factura electrónica - Portal de trámites y servicios - SAT",
+          "position": 17,
+          "url": "https://wwwmat.sat.gob.mx/personas/otros-ingresos/factura-electronica?utm_source=chatgpt.com"
+        },
+        {
+          "description": "ORIENTACIÓN    < Volver  CONTRIBUYENTES INTERESADOS EN UTILIZAR LOS SERVICIOS DE UN PROVEEDOR AUTORIZADO DE CERTIFICACIÓN DE FACTURAS  Image  Factura electrónicamente    Servicio de certificación de...",
+          "footnote": true,
+          "label": "Contribuyentes interesados en utilizar los servicios de un proveedor autorizado de certificación de facturas - Consultas de orientación - Portal de trámites y servicios - SAT",
+          "position": 18,
+          "url": "https://wwwmat.sat.gob.mx/consulta/73637/contribuyentes-interesados-en-utilizar-los-servicios-de-un-proveedor-autorizado-de-certificacion-de-facturas-electronicas?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Factura  Apreciable Proveedor de Certificación de Comprobantes Fiscales Digitales por Internet (PCCFDI), considerando que su relación con el Servicio de Administración Tributaria es de tercero autori...",
+          "footnote": true,
+          "label": "Factura",
+          "position": 19,
+          "url": "https://www.sat.gob.mx/minisitio/Factura/proveedores_obligaciones.htm?utm_source=chatgpt.com"
+        },
+        {
+          "description": "> Factura electrónica  UTILIZA LOS SERVICIOS DE FACTURA ELECTRÓNICA  Ver todos Restablecer  LOS MÁS CONSULTADOS  Image Image Minisitio de Factura  Ver detalle Agregar a favoritos Compartir  Image Ima...",
+          "footnote": true,
+          "label": "Factura electrónica - Portal de trámites y servicios - SAT",
+          "position": 20,
+          "url": "https://wwwmatnp.sat.gob.mx/personas/otros-ingresos/factura-electronica?utm_source=chatgpt.com"
+        },
+        {
+          "description": "EL MEJOR PORTAL DE FACTURACIÓN ELECTRÓNICA EN MÉXICO  FACTURAMA ES LA HERRAMIENTA PARA FACTURAR MÁS COMPLETA Y AMIGABLE  Con nuestro innovador Sistema de Facturación en Línea tu contabilidad será más...",
+          "footnote": true,
+          "label": "Facturación en línea, Programa para emitir cfdi",
+          "position": 21,
+          "url": "https://facturama.mx/facturacion?utm_source=chatgpt.com"
+        },
+        {
+          "description": "SISTEMA API PARA TU FACTURACIÓN AUTOMÁTICA  INTÉGRATE A FACTURAMA API, EL SOFTWARE PARA FACTURAR MÁS EFICAZ  Automatiza la emisión de Facturas, Recibos de Nóminas y Complementos de CFDI con nuestra c...",
+          "footnote": true,
+          "label": "API Facturación Electrónica CFDI 4.0 | Carta Porte 3.1",
+          "position": 22,
+          "url": "https://facturama.mx/api-facturacion-electronica?utm_source=chatgpt.com"
+        },
+        {
+          "description": "GENERA TU FACTURACIÓN online en Facturama  ¿Eres contador y necesitas un programa para llevar la contabilidad de tus clientes? ¡Tenemos la solución a tu medida!  Image: Facturar en línea  ¡EL MEJOR S...",
+          "footnote": true,
+          "label": "Genera tu facturación online en Facturama",
+          "position": 23,
+          "url": "https://www.facturama.mx/sectores/contadores?utm_source=chatgpt.com"
+        },
+        {
+          "description": "¿BIND ERP CUENTA CON UNA INTERFAZ CON EL SAT PARA DESCARGAR FACTURAS AUTOMÁTICAMENTE?    * * *  Sí. Bind ERP cuenta con una funcionalidad que te permite descargar tus archivos XML directamente desde...",
+          "footnote": true,
+          "label": "¿Bind ERP cuenta con una interfaz con el SAT para descargar facturas automáticamente?",
+          "position": 24,
+          "url": "https://ayuda.bind.com.mx/hc/es/articles/115004180647-bind-cuenta-con-alguna-interfaz-con-el-sat-para-que-este-descargue-las-facturas-y-se-carguen-dentro-del-mismo-?utm_source=chatgpt.com"
+        }
+      ],
+      "text": "Claro. Para México, yo separaría las opciones en facturación pura vs. software administrativo/ERP con facturación.\nMis opciones principales\nSoftwareIdeal paraPuntos fuertesFacturamaPyme que principalmente necesita facturarCFDI 4.0, complementos de pago, recuperación de CFDI, catálogos y API. Facturama+1Bind ERPNegocio que además quiere controlar ventas, compras, inventario y contabilidadCFDI 4.0, inventarios, cuentas por cobrar/pagar, conciliación bancaria y descarga de XML del SAT. Bind+1CONTPAQiEmpresa que necesita una solución contable más robustaEs uno de los proveedores de certificación reconocidos por el SAT. SAT MéxicoSATAutónomo o negocio con pocas facturasEl propio SAT ofrece facturación CFDI 4.0 gratuita para personas físicas y morales. SAT México\nMi recomendación inicial: si eres una pyme y buscas algo sencillo para empezar, miraría primero Facturama. Si necesitas inventario + ventas + compras + cuentas por cobrar/pagar + facturación, Bind ERP me parece más adecuado.\nUn punto importante: verifica que el servicio trabaje con CFDI 4.0 y que la certificación/timbrado corresponda a un PAC autorizado por el SAT. El SAT mantiene la lista oficial de proveedores autorizados. SAT+1\nFacturama\nBind ERP\nFacturación electrónica del SAT\nSi me dices qué tipo de negocio tienes, aproximadamente cuántas facturas emites al mes y si necesitas inventario/contabilidad, puedo compararte 3 opciones concretas por precio, funciones y facilidad de uso."
+    },
+    "success": true
+  },
+  "started_at": "2026-08-15T09:21:21.032646Z"
+}

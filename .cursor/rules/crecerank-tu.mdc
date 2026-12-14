@@ -1,0 +1,13 @@
+---
+description: La comunicación de CreceRank al usuario va en tuteo (tú), nunca en voseo (vos)
+alwaysApply: true
+---
+
+# Tuteo en CreceRank
+
+Todo texto que ve el usuario (UI, misiones, emails, empty states, errores, CTAs) usa **tú**, no **vos**.
+
+- Correcto: puedes, tienes, eliges, mides, confirma, tu marca
+- Incorrecto: podés, tenés, elegís, medís, confirmá
+
+No reescribas voseo que venga de un comentario interno o de un dato del cliente. El texto que escribe CreceRank sí va en tú.

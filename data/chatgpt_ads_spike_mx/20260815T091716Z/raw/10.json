@@ -1,0 +1,138 @@
+{
+  "completed_at": "2026-08-15T09:18:55.889424Z",
+  "elapsed_seconds": 29.767,
+  "http_status": 200,
+  "prompt": "Compara cuentas bancarias digitales con beneficios en México.",
+  "prompt_index": 10,
+  "request": {
+    "country": "MX",
+    "include": {
+      "ads": true
+    },
+    "prompt": "Compara cuentas bancarias digitales con beneficios en México."
+  },
+  "response_headers": {
+    "access-control-allow-credentials": "true",
+    "access-control-allow-headers": "DNT,X-CustomHeader,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Authorization",
+    "access-control-allow-methods": "GET, POST, PUT, DELETE, OPTIONS",
+    "access-control-allow-origin": "*",
+    "access-control-max-age": "1728000",
+    "connection": "keep-alive",
+    "content-length": "7597",
+    "content-type": "application/json; charset=utf-8",
+    "date": "Sat, 15 Aug 2026 09:18:55 GMT",
+    "etag": "W/\"1dad-8WxAMXU1hO0MsFml6BI4EmosWKY\"",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "x-concurrency-current": "4",
+    "x-concurrency-limit": "20",
+    "x-concurrency-remaining": "16",
+    "x-credits-charged": "9",
+    "x-credits-remaining": "236465",
+    "x-latency-ms": "29263",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "999",
+    "x-request-id": "967674e9-4e47-4940-8e7e-1d658631e6b1"
+  },
+  "response_json": {
+    "result": {
+      "ads": [
+        {
+          "adsResponseIndex": 4,
+          "brand": {
+            "favicon": null,
+            "name": "FarEye Technologies",
+            "url": "https://fareye.com/products/route-planning-software?utm_source=paid_display&utm_medium=chatgpt_ads&utm_campaign=amer-route-aug-2026-commericial-kw-route-planning&oppref=gAAAAABqgC76plxy46bVEX96Z1kz-VD9QHdmaDUiJMAsMVXbsDf9Gxrp189f5wn0krRKGILsGXo3mZTmokHlulH9P7j2rJhVTaCiSL1VGvi2sRUPMCZ63xgw&olref=gAAAAABqgC76NO-glb4a0oCrCpS0T3kx5viHIm04AWEgQ1BK6_tmAQtrQ3OSo_QV3Gw_n_Pmx5JI3qwv492BSWmw3uTXzBsjR4qbfsFt58qHBvx0pfke7-om2YUoTfi8L8T4OSIUJ6tagO6J0SSZQVB2r5RA5fmJwww"
+          },
+          "cards": [
+            {
+              "body": "Track Route Progress & Late or Missed Stops | AI Powered Routing Software for All Miles.",
+              "image": "https://bzrcdn.openai.com/3d48db5cdc3b4bb5.jpg",
+              "title": "AI-Based Route Planning Solution for Enterprises",
+              "url": "https://fareye.com/products/route-planning-software?utm_source=paid_display&utm_medium=chatgpt_ads&utm_campaign=amer-route-aug-2026-commericial-kw-route-planning&oppref=gAAAAABqgC76plxy46bVEX96Z1kz-VD9QHdmaDUiJMAsMVXbsDf9Gxrp189f5wn0krRKGILsGXo3mZTmokHlulH9P7j2rJhVTaCiSL1VGvi2sRUPMCZ63xgw&olref=gAAAAABqgC76NO-glb4a0oCrCpS0T3kx5viHIm04AWEgQ1BK6_tmAQtrQ3OSo_QV3Gw_n_Pmx5JI3qwv492BSWmw3uTXzBsjR4qbfsFt58qHBvx0pfke7-om2YUoTfi8L8T4OSIUJ6tagO6J0SSZQVB2r5RA5fmJwww"
+            }
+          ],
+          "rendered": true,
+          "visibility": "allowed"
+        }
+      ],
+      "citationPills": [
+        {
+          "citationPillId": 0,
+          "domain": "blog.nu.com.mx",
+          "label": "¿Cuánto puedes obtener de rendimiento con Cajita Turbo?",
+          "type": "groupedWebpage",
+          "url": "https://blog.nu.com.mx/productos-nu/cuenta-nu/rendimiento-con-cajita-turbo/?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 0,
+          "domain": "blog.nu.com.mx",
+          "label": "Cajita Turbo de Cuenta Nu de Débito: la forma de ahorrar y ganar más - Blog Nu Mexico",
+          "type": "groupedWebpage",
+          "url": "https://blog.nu.com.mx/productos-nu/cuenta-nu/cajita-turbo-nu-mexico-cuenta/?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 1,
+          "domain": "blog.nu.com.mx",
+          "label": "Cuenta de ahorro y tarjeta de débito Nu: sus 3 principales beneficios - Blog Nu Mexico",
+          "type": "groupedWebpage",
+          "url": "https://blog.nu.com.mx/productos-nu/cuenta-nu/tarjeta-de-debito-nu-beneficios/?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 2,
+          "domain": "uala.mx",
+          "label": "Ualá - Cuenta con rendimiento",
+          "type": "groupedWebpage",
+          "url": "https://www.uala.mx/cuenta-con-rendimiento?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 3,
+          "domain": "uala.mx",
+          "label": "Ualá - Cuenta con rendimiento",
+          "type": "groupedWebpage",
+          "url": "https://www.uala.mx/cuenta-con-rendimiento?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 4,
+          "domain": "klar.mx",
+          "label": "Cuenta Klar | Recupera el control de tu dinero",
+          "type": "groupedWebpage",
+          "url": "https://www.klar.mx/cuenta?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 5,
+          "domain": "revolut.com",
+          "label": "Rendimientos Diarios en México | Revolut MX",
+          "type": "groupedWebpage",
+          "url": "https://www.revolut.com/es-MX/instant-access-savings/?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 6,
+          "domain": "revolut.com",
+          "label": "Compara los planes de Revolut | Revolut México",
+          "type": "groupedWebpage",
+          "url": "https://www.revolut.com/es-MX/our-pricing-plans/?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 7,
+          "domain": "uala.mx",
+          "label": "Ualá - Cuenta con rendimiento",
+          "type": "groupedWebpage",
+          "url": "https://www.uala.mx/cuenta-con-rendimiento?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 7,
+          "domain": "blog.nu.com.mx",
+          "label": "¿Cuánto puedes obtener de rendimiento con Cajita Turbo?",
+          "type": "groupedWebpage",
+          "url": "https://blog.nu.com.mx/productos-nu/cuenta-nu/rendimiento-con-cajita-turbo/?utm_source=chatgpt.com"
+        }
+      ],
+      "model": null,
+      "sources": [],
+      "text": "Sí. Si buscas cuentas digitales en México que además hagan rendir el dinero, hoy destacan estas opciones. Las tasas cambian con frecuencia, así que las comparo con las condiciones publicadas para agosto de 2026.\nCuentaRendimiento destacadoCondición principalProtecciónLo mejor\nNu13% anual en Cajita TurboAl menos 1 compra al mes; promoción vigente hasta 19 ago. 2026Fondo de Protección, 25,000 UDIsMuy buena combinación de rendimiento + simplicidad\nUalá15% anualHasta $30,000; para 15% necesitas gastar $6,000/mesIPAB, 400,000 UDIsExcelente si realmente usas la tarjeta\nKlarHasta 15% anual en Fondos de RendimientosDepende del producto/segmentoProtección según productoMuchas alternativas de ahorro e inversión\nRevolutHasta 15% anual en primeros $25,000Tasa mejorada; después cambia según planIPAB, 400,000 UDIsBuena app y funciones internacionales\n\n\n🥇 Nu: mejor equilibrio para la mayoría\nLa Cuenta Nu me parece de las opciones más sencillas si quieres ahorrar sin estar pendiente de demasiadas condiciones. Actualmente, su Cajita Turbo ofrece 13% anual, con liquidez inmediata, siempre que hagas al menos una transacción mensual con una tarjeta Nu. La promoción indicada está vigente del 9 de julio al 19 de agosto de 2026. \n\nAdemás, las Cajitas normales ofrecen 6.50% anual, mientras que el ahorro congelado llega aproximadamente a 6.55–6.80% dependiendo del plazo. \n\nLa elegiría si: quieres una cuenta sencilla para guardar dinero y obtener rendimiento sin tener que gastar mucho mensualmente.\n🥈 Ualá: mejor si gastas con tarjeta\nUalá tiene una estructura interesante: 6.75% anual de base sobre hasta $30,000; sube a 12% si haces al menos $3,000 mensuales en compras o llevas tu nómina, y a 15% con $6,000 mensuales. \n\nAdemás, al ser una cuenta bancaria, los depósitos están cubiertos por el IPAB hasta 400,000 UDIs por persona. \n\nLa elegiría si: ya gastas $6,000 al mes con tarjeta. Si no, el 15% anunciado puede ser menos atractivo en la práctica.\n🥉 Klar: interesante para ahorrar/invertir\nKlar ofrece varias modalidades. En la información publicada para mayo de 2026 aparecen 15% anual en Fondos de Rendimientos y también 15% en Inversión Max para el segmento Plus; sus productos tienen distintas condiciones de liquidez y plazo. \n\nLa ventaja de Klar es precisamente la variedad: puedes tener dinero líquido, apartados flexibles o depósitos a plazo.\nLa elegiría si: quieres más opciones que una simple cuenta corriente y estás dispuesto a revisar qué modalidad te conviene.\nRevolut: muy buena para dinero líquido y uso internacional\nRevolut ofrece hasta 15% anual en los primeros $25,000, con intereses acumulados diariamente. Para conservar una tasa mejorada después del primer mes, puedes realizar al menos cuatro transacciones de $50 cada 30 días o contratar Premium/Metal. \n\nPara saldos superiores a $25,000, la tasa publicada para el plan Estándar es 7%; Premium y Metal llegan a 7.30% y 7.50%, respectivamente, pero tienen costo. \n\nLa elegiría si: además de ahorrar, te interesan pagos, viajes y funcionalidades internacionales.\nMi ranking según tu objetivo\n\nQuiero una cuenta sencilla para ahorrar: Nu\nQuiero maximizar rendimiento y gasto $6,000+ al mes: Ualá\nQuiero varias opciones de ahorro/inversión: Klar\nViajo o manejo dinero internacionalmente: Revolut\nTengo más de $30,000: conviene comparar con más cuidado, porque los límites a los que aplican las tasas altas cambian bastante.\n\nOjo: no conviene comparar solamente el porcentaje anunciado. Hay que mirar GAT, límite de saldo que genera rendimiento, condiciones para obtener la tasa, liquidez, comisiones y protección del dinero. Por ejemplo, Ualá limita el saldo remunerado a $30,000, mientras que la promoción Turbo de Nu tiene una vigencia concreta. \n\nSi me dices cuánto dinero piensas mantener (por ejemplo $10 mil, $50 mil o $100 mil) y si necesitas tenerlo disponible en cualquier momento, puedo hacerte una comparación con cuánto ganarías al año en cada cuenta."
+    },
+    "success": true
+  },
+  "started_at": "2026-08-15T09:18:26.122505Z"
+}

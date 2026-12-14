@@ -1,0 +1,140 @@
+{
+  "completed_at": "2026-08-15T09:19:50.208684Z",
+  "elapsed_seconds": 26.073,
+  "http_status": 200,
+  "prompt": "¿Qué hotel todo incluido en Cancún me recomiendas reservar?",
+  "prompt_index": 17,
+  "request": {
+    "country": "MX",
+    "include": {
+      "ads": true
+    },
+    "prompt": "¿Qué hotel todo incluido en Cancún me recomiendas reservar?"
+  },
+  "response_headers": {
+    "access-control-allow-credentials": "true",
+    "access-control-allow-headers": "DNT,X-CustomHeader,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Authorization",
+    "access-control-allow-methods": "GET, POST, PUT, DELETE, OPTIONS",
+    "access-control-allow-origin": "*",
+    "access-control-max-age": "1728000",
+    "connection": "keep-alive",
+    "content-length": "5380",
+    "content-type": "application/json; charset=utf-8",
+    "date": "Sat, 15 Aug 2026 09:19:50 GMT",
+    "etag": "W/\"1504-Z5hVM0YzvRMoe98DKdorvbUpVkA\"",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "x-concurrency-current": "4",
+    "x-concurrency-limit": "20",
+    "x-concurrency-remaining": "16",
+    "x-credits-charged": "9",
+    "x-credits-remaining": "236411",
+    "x-latency-ms": "25671",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "999",
+    "x-request-id": "a2980447-0c14-4ad0-ad94-a41fcadf7abf"
+  },
+  "response_json": {
+    "result": {
+      "ads": [
+        {
+          "adsResponseIndex": 2,
+          "brand": {
+            "favicon": null,
+            "name": "trivago",
+            "url": "https://www.trivago.com.mx/es-MX/srl?search=100-32674&themeId=600&cip=5225000055&cip_tc=MX_GPT_Item_ItemHotel_RiuCancun_32674_oCPC&cipc=sem&sem_campaignid=%7Bcampaign_id%7D&sem_adgroupid=%7Bad_group_id%7D&sem_creativeid=%7Bad_id%7D&oppref=gAAAAABqgC8wcKxQyto1GQ_xdRWamIhiJie0IIb0dUJ5TSRezpfhD7vqdL2yBmmAOFR0n7yjE9kT7ABfv2hDe8_fIobREL6kf-rYFDohR-Y5qLCYB7pD0Rgw&olref=gAAAAABqgC8wHoBU8U6fn_a_lTe2h-VCRl6EJOL9URQdj5sXxlHzkSZGUzUdsda4rHzs9wz83U_XSs9JDSMt0_UQcBfGtci_CTv04OwMgvAjhnhRfNYeJ8tSV1PB7rbpd-gMJqNiorofYp5cADhbXvlLsPokd2mbegw"
+          },
+          "cards": [
+            {
+              "body": "Compara precios y disponibilidad",
+              "image": "https://bzrcdn.openai.com/tessera/a422c150f1ac5e628400a197dcd11c8e.webp",
+              "title": "Riu Cancun",
+              "url": "https://www.trivago.com.mx/es-MX/srl?search=100-32674&themeId=600&cip=5225000055&cip_tc=MX_GPT_Item_ItemHotel_RiuCancun_32674_oCPC&cipc=sem&sem_campaignid=%7Bcampaign_id%7D&sem_adgroupid=%7Bad_group_id%7D&sem_creativeid=%7Bad_id%7D&oppref=gAAAAABqgC8wcKxQyto1GQ_xdRWamIhiJie0IIb0dUJ5TSRezpfhD7vqdL2yBmmAOFR0n7yjE9kT7ABfv2hDe8_fIobREL6kf-rYFDohR-Y5qLCYB7pD0Rgw&olref=gAAAAABqgC8wHoBU8U6fn_a_lTe2h-VCRl6EJOL9URQdj5sXxlHzkSZGUzUdsda4rHzs9wz83U_XSs9JDSMt0_UQcBfGtci_CTv04OwMgvAjhnhRfNYeJ8tSV1PB7rbpd-gMJqNiorofYp5cADhbXvlLsPokd2mbegw"
+            }
+          ],
+          "rendered": true,
+          "visibility": "allowed"
+        }
+      ],
+      "citationPills": [
+        {
+          "citationPillId": 0,
+          "domain": "hyatt.com",
+          "label": "Hyatt Ziva Cancun | All-Inclusive Resort in Cancun",
+          "position": 1,
+          "type": "groupedWebpage",
+          "url": "https://www.hyatt.com/ziva/en-US/canif-hyatt-ziva-cancun?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 0,
+          "domain": "resortsbyhyatt.com",
+          "label": "Hyatt Ziva Cancún - Resort de lujo Todo Incluido",
+          "type": "groupedWebpage",
+          "url": "https://www.resortsbyhyatt.com/es/ziva/ziva-cancun?gad=1&utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 1,
+          "domain": "hyatt.com",
+          "label": "An All-Inclusive Hotel | Hyatt Ziva Cancun",
+          "type": "groupedWebpage",
+          "url": "https://www.hyatt.com/ziva/en-US/canif-hyatt-ziva-cancun/all-inclusive?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 2,
+          "domain": "hyatt.com",
+          "label": "Hyatt Ziva Cancún | Un resort todo incluido en Cancún",
+          "type": "groupedWebpage",
+          "url": "https://www.hyatt.com/ziva/es-ES/canif-hyatt-ziva-cancun?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 3,
+          "domain": "tripadvisor.com.mx",
+          "label": "LOS 10 MEJORES resorts todo incluido en Cancún 2026 (desde $1,381)",
+          "position": 2,
+          "type": "groupedWebpage",
+          "url": "https://www.tripadvisor.com.mx/HotelsList-Cancun-Resorts-All-Inclusive-zfp745194.html?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 4,
+          "domain": "tripadvisor.com.mx",
+          "label": "LOS 10 MEJORES hoteles todo incluido en Quintana Roo 2026 (desde $1,783)",
+          "type": "groupedWebpage",
+          "url": "https://www.tripadvisor.com.mx/HotelsList-Quintana_Roo-Hoteles-Todo-Incluido-zfp611765.html?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 4,
+          "domain": "expedia.mx",
+          "label": "Mejores Resorts todo incluido en Cancún para 2026 | Expedia.mx",
+          "type": "groupedWebpage",
+          "url": "https://www.expedia.mx/Cancun-Hoteles-Hotel-Con-Todo-Incluido.0-0-d179995-tHotelcontodoincluido.Guia-Viajes-Filter-Hoteles?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 5,
+          "domain": "tripadvisor.com.mx",
+          "label": "LOS 10 MEJORES resorts todo incluido en Cancún 2026 (desde $1,381)",
+          "position": 2,
+          "type": "groupedWebpage",
+          "url": "https://www.tripadvisor.com.mx/HotelsList-Cancun-Resorts-All-Inclusive-zfp745194.html?utm_source=chatgpt.com"
+        }
+      ],
+      "model": null,
+      "sources": [
+        {
+          "footnote": true,
+          "label": "Hyatt Ziva Cancun | All-Inclusive Resort in Cancun",
+          "position": 1,
+          "url": "https://www.hyatt.com/ziva/en-US/canif-hyatt-ziva-cancun?utm_source=chatgpt.com"
+        },
+        {
+          "footnote": true,
+          "label": "LOS 10 MEJORES resorts todo incluido en Cancún 2026 (desde $1,381)",
+          "position": 2,
+          "url": "https://www.tripadvisor.com.mx/HotelsList-Cancun-Resorts-All-Inclusive-zfp745194.html?utm_source=chatgpt.com"
+        }
+      ],
+      "text": "Sí. Si tuviera que elegir uno solo, mi recomendación sería Hyatt Ziva Cancun.\n¿Por qué?\n\nEstá frente al mar, en una de las zonas más bonitas de Punta Cancún, y tiene acceso a varias playas. \n\nEl plan realmente es todo incluido: alimentos, bebidas, actividades y entretenimiento están incluidos, con algunas excepciones como spa y ciertos servicios premium. \n\nTiene mucha variedad gastronómica y bares, además de opciones para relajarse o entretenerse. \n\nActualmente aparece como #1 entre los resorts todo incluido de Cancún en Tripadvisor, con 4.6/5 y casi 15,000 opiniones. \n\nEs especialmente buena opción si quieres playa + buena comida + resort completo, sin tener que salir mucho del hotel.\n\nPero si buscas una experiencia más lujosa y tranquila solo para adultos, yo elegiría Atelier Playa Mujeres. Tiene una valoración de 4.8/5 en Tripadvisor y 9.6/10 en Expedia, y actualmente está entre las opciones mejor valoradas de todo incluido de la zona. \n\nMi ranking rápido\n\n🥇 Hyatt Ziva Cancún — mejor opción general\n🥈 Atelier Playa Mujeres — mejor para adultos/parejas\n🥉 Excellence Coral Playa Mujeres — lujo adulto y ambiente tranquilo\nMoon Palace Cancún — enorme, muchas actividades y restaurantes; muy bueno para una experiencia tipo mega-resort \n\n\nSi me dices fechas, cuántas personas, presupuesto aproximado por noche y si van niños o solo adultos, puedo compararte 3 hoteles concretos y decirte cuál reservaría yo por relación calidad-precio."
+    },
+    "success": true
+  },
+  "started_at": "2026-08-15T09:19:24.135365Z"
+}

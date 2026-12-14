@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <title>CreceRank ads</title>
+    <style>
+      body {
+        font: 13px/1.4 system-ui, sans-serif;
+        margin: 0;
+        padding: 12px;
+        width: 360px;
+        color: #111;
+      }
+      h1 { font-size: 14px; margin: 0 0 8px; }
+      label { display: block; margin: 8px 0 4px; font-weight: 600; }
+      input, select { width: 100%; box-sizing: border-box; padding: 6px 8px; }
+      .row { display: flex; gap: 8px; margin-top: 10px; }
+      button { flex: 1; padding: 8px; font-weight: 600; cursor: pointer; }
+      #status { margin-top: 10px; color: #444; white-space: pre-wrap; }
+      .hint { color: #666; font-size: 12px; margin-top: 8px; }
+      #pendingBox { display: none; margin: 0 0 12px; padding: 10px; border: 1px solid #f3d19c; background: #fff8eb; border-radius: 8px; }
+      #pendingBox.is-open { display: block; }
+      #pendingBox h2 { font-size: 13px; margin: 0 0 6px; }
+      .pending-item { margin-top: 8px; padding-top: 8px; border-top: 1px solid #f0e0c0; }
+      .pending-item:first-of-type { border-top: 0; margin-top: 0; padding-top: 0; }
+      .pending-item p { margin: 0 0 6px; }
+      .pending-item button { width: 100%; margin-top: 6px; }
+    </style>
+  </head>
+  <body>
+    <h1>Captura ChatGPT → biblioteca <span id="extVersion" style="color:#666;font-weight:500"></span></h1>
+    <div id="pendingBox">
+      <h2>Falta el link</h2>
+      <p class="hint" style="margin:0">El anuncio ya está guardado. Tocá el card en ChatGPT, copiá la URL y pegala acá.</p>
+      <div id="pendingList"></div>
+    </div>
+    <label>API CreceRank</label>
+    <input id="apiBase" />
+    <label>Token admin</label>
+    <input id="token" type="password" placeholder="Testing → Chrome → copiar token" />
+    <label>País</label>
+    <select id="country">
+      <option value="ES">ES</option>
+      <option value="MX">MX</option>
+      <option value="AR">AR</option>
+      <option value="BO">BO</option>
+      <option value="CL">CL</option>
+      <option value="CO">CO</option>
+      <option value="CR">CR</option>
+      <option value="DO">DO</option>
+      <option value="EC">EC</option>
+      <option value="GT">GT</option>
+      <option value="PA">PA</option>
+      <option value="PE">PE</option>
+      <option value="PR">PR</option>
+      <option value="PY">PY</option>
+      <option value="SV">SV</option>
+      <option value="UY">UY</option>
+    </select>
+    <label>Cuántos prompts</label>
+    <input id="sampleSize" type="number" min="1" max="100" />
+    <label>Pausa entre prompts (s)</label>
+    <input id="delaySec" type="number" min="6" max="60" />
+    <div class="row">
+      <button id="save" type="button">Guardar</button>
+      <button id="start" type="button">Empezar</button>
+      <button id="stop" type="button">Parar</button>
+    </div>
+    <div class="row">
+      <button id="recover" type="button">Recuperar chats viejos</button>
+    </div>
+    <p id="status"></p>
+    <p class="hint">
+      Cinco prompts del mismo tema en un hilo, después chat nuevo. Perfil normal, no incógnito.
+      Cada corrida usa prompts que todavía no corrieron. Empezar y Recuperar no se pueden a la vez.
+      Recuperar solo vuelve a chats donde ya vio Anuncio (no recorre todo el historial).
+      Si un ad no trae URL (o solo el dominio), se guarda igual y este popup te pide el link.
+      API: https://crecerank.onrender.com.
+    </p>
+    <script src="popup.js"></script>
+  </body>
+</html>

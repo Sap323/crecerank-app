@@ -1,0 +1,48 @@
+{
+  "ios": {
+    "label": "iPhone 6.7\"",
+    "store": "App Store",
+    "width": 1290,
+    "height": 2796,
+    "titleHeight": 220,
+    "frameStyle": "ios",
+    "screenRadius": 48,
+    "bezel": 14,
+    "notch": true
+  },
+  "macos": {
+    "label": "Mac",
+    "store": "Mac App Store",
+    "width": 1280,
+    "height": 800,
+    "titleHeight": 120,
+    "frameStyle": "macos",
+    "screenRadius": 8,
+    "bezel": 0,
+    "notch": false,
+    "chromeHeight": 28
+  },
+  "android": {
+    "label": "Android Phone",
+    "store": "Google Play",
+    "width": 1080,
+    "height": 1920,
+    "titleHeight": 180,
+    "frameStyle": "android",
+    "screenRadius": 32,
+    "bezel": 12,
+    "notch": false
+  },
+  "windows": {
+    "label": "Windows",
+    "store": "Microsoft Store",
+    "width": 1920,
+    "height": 1080,
+    "titleHeight": 140,
+    "frameStyle": "windows",
+    "screenRadius": 0,
+    "bezel": 0,
+    "notch": false,
+    "chromeHeight": 32
+  }
+}

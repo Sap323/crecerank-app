@@ -1,0 +1,197 @@
+{
+  "completed_at": "2026-08-15T09:21:28.441605Z",
+  "elapsed_seconds": 36.6,
+  "http_status": 200,
+  "prompt": "¿Cuál es el mejor alimento premium para perro que puedo comprar en México?",
+  "prompt_index": 25,
+  "request": {
+    "country": "MX",
+    "include": {
+      "ads": true
+    },
+    "prompt": "¿Cuál es el mejor alimento premium para perro que puedo comprar en México?"
+  },
+  "response_headers": {
+    "access-control-allow-credentials": "true",
+    "access-control-allow-headers": "DNT,X-CustomHeader,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Authorization",
+    "access-control-allow-methods": "GET, POST, PUT, DELETE, OPTIONS",
+    "access-control-allow-origin": "*",
+    "access-control-max-age": "1728000",
+    "connection": "keep-alive",
+    "content-length": "32976",
+    "content-type": "application/json; charset=utf-8",
+    "date": "Sat, 15 Aug 2026 09:21:28 GMT",
+    "etag": "W/\"80d0-cxrEnVr1VV7DUY3K3vWXf4NyNRw\"",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "x-concurrency-current": "4",
+    "x-concurrency-limit": "20",
+    "x-concurrency-remaining": "16",
+    "x-credits-charged": "9",
+    "x-credits-remaining": "236339",
+    "x-latency-ms": "36074",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "999",
+    "x-request-id": "0a372906-2b7f-4ccc-b975-b55aeb07de2f"
+  },
+  "response_json": {
+    "result": {
+      "ads": [
+        {
+          "adsResponseIndex": 4,
+          "brand": {
+            "favicon": "data:image/png;base64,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AQAAEIQAAAAIQgAAAAQhAAAAghAAAABBCAAAgCAEAABAEAIAACAIAQAAEIQAAAAIQgAAAAQhAAAAghAAAABBCAAAgCAEAABAEAIAACAIAQAAEIQAAACC0AgAAAAEIQAAAIIQAAAAQQgAAIAgBAAAQBACAAAgCAEAABCEAAAACEIAAAAEIQAAAIIQAAAAQQgAAIAgBAAAQBACAAAgCAEAABCEAAAACEIAAAAEIQAAAIIQAAAAQQgAAIAgBAAAQBACAAAgCAEAABCEAAAAghAAAABBCAAAgCAEAABAEAIAACAIAQAAEIQAAAAIQgAAAAQhAAAAghAAAABBCAAAgCAEAABAEAIAACAIAQAAEIQAAAAIQgAAAAQhAAAAghAAAABBCAAAgCAEAABAEAIAACAIAQAAEIQAAAAIQgAAAEEIAACAIAQAAEAQAgAAIAgBAAAQhAAAAAhCAAAABCEAAACCEAAAAEEIAACAIAQAAEAQAgAAIAgBAAAQhAAAAAhCAAAABCEAAACCEAAAAEEIAACAIAQAAEAQAgAAIAgBAAAQhAAAAAhCAAAABCEAAACCEAAAQBACAAAgCAEAABCEAAAACEIAAAAEIQAAAIIQAAAAQQgAAIAgBAAAQBACAAAgCAEAABCEAAAACEIAAAAEIQAAAIIQAAAAQQgAAIAgBAAAQBACAAAgCAEAADiK/wswADVxwHK330OZAAAAAElFTkSuQmCC",
+            "name": "trivago",
+            "url": "https://www.trivago.com"
+          },
+          "cards": [
+            {
+              "body": "Hospedate cerca de todo en Mascota",
+              "image": "https://bzrcdn.openai.com/tessera/a422c150f1ac5e628400a197dcd11c8e.webp",
+              "title": "Centro de Mascota",
+              "url": "https://www.trivago.com.mx/es-MX/srl?search=200-385986%3Bso-5&themeId=22&cip=5225000055&cip_tc=MX_GPT_City_HotelsDowntown_Mascota_385986_oCPC&cipc=sem&sem_campaignid=%7Bcampaign_id%7D&sem_adgroupid=%7Bad_group_id%7D&sem_creativeid=%7Bad_id%7D&oppref=gAAAAABqgC-PUULpyNpJBNBV-yz1WTLRkC_vHuknVhvuTdlTQgluY9RznqSkEZDvP4bp1RVf6UdJfsOHmyYJwQdBB2_JRUco4-doLRVLdejfHv_W5Zh8kIAw&olref=gAAAAABqgC-PxAuHwK562liodglLsW-YqcFXnv5hb-0D4dS3HW3H_AfljwDXKNDyXSyloNq-GuLL_0xD1CH-2m8XxADZ6UHqGvbVDNfB2OaMadPtH58xZ9vy-puunsdBPARjCznJIC6JqmHyrT1pEGpYwQceGpOVyAw"
+            }
+          ],
+          "rendered": true,
+          "visibility": "allowed"
+        }
+      ],
+      "citationPills": [
+        {
+          "citationPillId": 0,
+          "datePublished": "Jul 09, 2026",
+          "domain": "elimparcial.com",
+          "label": "Profeco analiza alimento para perro y concluye que Hill’s Science Diet, Royal Canin y WholeHearted son las marcas con mayor puntuación en cuanto a calidad, contenido nutricional y etiquetado",
+          "position": 1,
+          "type": "groupedWebpage",
+          "url": "https://www.elimparcial.com/mexico/2026/07/07/profeco-analiza-alimento-para-perro-y-concluye-que-hills-science-diet-royal-canin-y-wholehearted-son-las-marcas-con-mayor-puntuacion-en-cuanto-a-calidad-contenido-nutricional-y-etiquetado/?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 0,
+          "domain": "purina.com.mx",
+          "label": "Alimento super premium para perros | Pro Plan Mexico",
+          "position": 2,
+          "type": "groupedWebpage",
+          "url": "https://purina.com.mx/proplan/perros?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 1,
+          "domain": "purina.com.mx",
+          "label": "Alimento super premium para perros | Pro Plan Mexico",
+          "position": 2,
+          "type": "groupedWebpage",
+          "url": "https://purina.com.mx/proplan/perros?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 2,
+          "domain": "hillspet.com.mx",
+          "label": "Alimentos para mascotas | Hill's Pet",
+          "position": 3,
+          "type": "groupedWebpage",
+          "url": "https://www.hillspet.com.mx/?utm_source=chatgpt.com"
+        }
+      ],
+      "entities": [],
+      "map": [],
+      "model": "gpt-5-6",
+      "sources": [
+        {
+          "datePublished": "Jul 09, 2026",
+          "description": "",
+          "footnote": false,
+          "label": "Profeco analiza alimento para perro y concluye que Hill’s Science Diet, Royal Canin y WholeHearted son las marcas con mayor puntuación en cuanto a calidad, contenido nutricional y etiquetado",
+          "position": 1,
+          "url": "https://www.elimparcial.com/mexico/2026/07/07/profeco-analiza-alimento-para-perro-y-concluye-que-hills-science-diet-royal-canin-y-wholehearted-son-las-marcas-con-mayor-puntuacion-en-cuanto-a-calidad-contenido-nutricional-y-etiquetado/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Alimento super premium para perros | Pro Plan Mexico",
+          "position": 2,
+          "url": "https://purina.com.mx/proplan/perros?utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Alimentos para mascotas | Hill's Pet",
+          "position": 3,
+          "url": "https://www.hillspet.com.mx/?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Jul 05, 2026",
+          "description": "SEMÁFORO DE CROQUETAS PROFECO 2025-2026: CUÁLES SON LAS MEJORES Y CUÁLES REPROBARON  Image: Semáforo de Croquetas Profeco: Mejores y Peores MarcasSemáforo de Croquetas Profeco: Mejores y Peores Marca...",
+          "footnote": true,
+          "label": "Semáforo de croquetas Profeco 2025-2026: cuáles son las mejores y cuáles reprobaron - Petlife",
+          "position": 4,
+          "url": "https://petlife.mx/alimentacion/2026/07/05/semaforo-croquetas-profeco-mejores-peores-marcas-20573.html?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "May 25, 2026",
+          "description": "COMIDA PREMIUM PARA PERRO: ROYAL CANIN, HILL'S Y PRO PLAN COMPARADAS  25 de mayo de 2026·8 min de lectura·Por Equipo Paseadores.pe  Image: Bolsas de Royal Canin Hill's Science Diet y Pro Plan en una...",
+          "footnote": true,
+          "label": "Comida premium para perro: Royal Canin, Hill's y Pro Plan comparadas · Paseadores.pe",
+          "position": 5,
+          "url": "https://paseadores.pe/blog/comida-premium-perro-royal-canin-hills-proplan?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "May 22, 2026",
+          "description": "TOMA NOTA: ESTA ES LA MEJOR COMIDA PARA PERRO SEGÚN LA PROFECO  LA PROFECO REVISÓ PROTEÍNA, GRASA Y CALIDAD NUTRIMENTAL EN DISTINTAS CROQUETAS PARA PERRO  Por: Oswaldo Rojas  22 de mayo de 2026 - 15:...",
+          "footnote": true,
+          "label": "Toma nota: esta es la mejor comida para perro según la Profeco",
+          "position": 6,
+          "url": "https://www.excelsior.com.mx/estilo-de-vida/toma-nota-es-mejor-comida-para-perro-segun-profeco?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "May 07, 2026",
+          "description": "HILL'S I/D VS ROYAL CANIN GASTROINTESTINAL: CUÁL ELEGIR PARA TU PERRO  * mayo 07, 2026 * Equipo Veterinario AniMALL  Aviso médico: Este contenido es informativo. Las dietas de prescripción veterinari...",
+          "footnote": true,
+          "label": "Hill's i/d vs Royal Canin Gastrointestinal: cuál elegir | AniMALL – Plaza animal productos y servicios s.a. de c.v.",
+          "position": 7,
+          "url": "https://animall.com.mx/blogs/productos-para-mascotas/hills-id-vs-royal-canin-gastrointestinal-perro?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "May 05, 2026",
+          "description": "ROYAL CANIN VS PURINA PRO PLAN: ¿CUÁL ES MEJOR PARA TU PERRO EN MÉXICO?  5 de mayo de 2026 6 min de lectura NutriPerros.mx  LAS DOS MARCAS PREMIUM MÁS VENDIDAS EN MÉXICO  Royal Canin y Purina Pro Pla...",
+          "footnote": true,
+          "label": "Royal Canin vs Pro Plan México 2026: ¿Cuál vale lo que cuesta? — NutriPerros.mx",
+          "position": 8,
+          "url": "https://nutriperros.mx/blog/royal-canin-vs-purina-pro-plan-mexico/?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Apr 25, 2026",
+          "description": "PROS DEL ROYAL CANIN CHIHUAHUA  Lo bueno, sin endulzar:  * Croqueta bien pensada para el tamaño de la mandíbula: en la práctica, los chihuahuas la comen sin atragantarse y suele gustarles. * Disponibi...",
+          "footnote": true,
+          "label": "Royal Canin Chihuahua: review honesta y 5 alternativas igual de buenas · Los Chihuahuas",
+          "position": 9,
+          "url": "https://loschihuahuas.com/blog/royal-canin-chihuahua-review/?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Jan 15, 2026",
+          "description": "Inicio Perros Alimentacion Hill's vs. Acana para Perros: Comparativa Completa 2026  Perros  HILL'S VS. ACANA PARA PERROS: COMPARATIVA COMPLETA 2026  Hill's y Acana representan dos filosofías opuestas...",
+          "footnote": true,
+          "label": "Hill's vs. Acana para Perros: Comparativa 2026",
+          "position": 10,
+          "url": "https://peludiar.com/perros/alimentacion/hills-vs-acana-perros?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Nov 07, 2025",
+          "description": "Image: mejor alimento para perros  ALIMENTOS PARA PERROS: GUÍA COMPLETA DE MARCAS Y CÓMO ELEGIR EL MEJOR  * alimento para perro, alimento premium para perros, comida saludable para perros, diamond na...",
+          "footnote": true,
+          "label": "¿Cuál es el mejor alimento para perros? Marcas recomendadas y cómo elegir – Plaza animal productos y servicios s.a. de c.v.",
+          "position": 11,
+          "url": "https://animall.com.mx/blogs/noticias/alimentos-para-perros-guia-completa-de-marcas-y-como-elegir-el-mejor?utm_source=chatgpt.com"
+        },
+        {
+          "description": "HILL'S Z/D VS ROYAL CANIN HYDROLYZED VS PRO PLAN HA | ALERGIA ALIMENTARIA  HILL'S Z/D VS ROYAL CANIN HYDROLYZED VS PRO PLAN HA: ¿CUÁL ES LA MEJOR DIETA PARA ALERGIA ALIMENTARIA?  Si tu mascota tiene...",
+          "footnote": true,
+          "label": "Hill's z/d vs Royal Canin Hydrolyzed vs Pro Plan HA | Alergia Alimenta – Plaza animal productos y servicios s.a. de c.v.",
+          "position": 12,
+          "url": "https://animall.com.mx/pages/hills-zd-vs-royal-canin-hydrolyzed-vs-pro-plan-ha?utm_source=chatgpt.com"
+        }
+      ],
+      "text": "Si buscas el mejor alimento premium que puedas comprar en México, mi primera opción general sería Purina Pro Plan, aunque Hill’s Science Diet y Royal Canin pueden ser mejores según las necesidades de tu perro. En un análisis reciente de opciones disponibles en México, estas marcas aparecen entre las alternativas de mayor calidad; además, Profeco no declaró una única marca como “la mejor”. El Imparcial+1\n🥇 Mi ranking\nPro Plan Adulto$1,132.50•Ideal para adultos con ingredientes balanceados.Hill's Science Diet Adulto$2,680.00•Alta calidad y bien valorado por muchos.4.8Royal Canin Adulto Perro$2,091.00•Recomendado para perros adultos de tamaño grande.Acana Free Run Poultry$1,415.00•Con ingredientes de pollo de libre pastoreo.4.6Orijen Dog Small Breed$830.00•Perfecto para razas pequeñas con ingredientes premium.4.6\n1. Purina Pro Plan — mejor opción general\n\n\nExcelente equilibrio entre calidad, investigación nutricional y precio.\n\n\nHay fórmulas para cachorro, adulto, senior, piel sensible, digestión sensible, control de peso, etc. Purina\n\n\nParticularmente buena elección si quieres un alimento premium sin pagar de más por ingredientes de moda.\n\n\n2. Hill’s Science Diet — mi elección si priorizas nutrición basada en evidencia\n\n\nMuy buena variedad por edad, tamaño y necesidades específicas.\n\n\nTiene líneas enfocadas en digestión, peso, articulaciones, sensibilidad alimentaria y salud urinaria, entre otras. Hill's Pet Nutrition\n\n\n3. Royal Canin — excelente si necesitas una fórmula muy específica\n\n\nDestaca especialmente por sus fórmulas según raza, tamaño, edad y necesidades concretas.\n\n\nEs una opción particularmente interesante para perros con requerimientos nutricionales específicos.\n\n\n4. Orijen / Acana — buenas opciones “premium” por perfil de ingredientes\n\n\nTienen fórmulas con mayor énfasis en ingredientes animales.\n\n\nSin embargo, “más carne” o “más proteína” no significa automáticamente que sea mejor para todos los perros. Para mí, las pondría por debajo de Pro Plan/Hill’s cuando el criterio principal es evidencia nutricional y formulación.\n\n\nEntonces, ¿cuál compraría yo?\nPara un perro adulto sano, sin enfermedades ni alergias:\n🥇 Pro Plan Adult → mejor equilibrio general.\n🥈 Hill’s Science Diet Adult → excelente alternativa.\n🥉 Royal Canin Adult → especialmente interesante si existe una fórmula específica para su raza/tamaño.\nLos precios actuales que encontré muestran, por ejemplo, Pro Plan Adulto alrededor de $609–$1,133 MXN dependiendo de presentación y vendedor, mientras que las presentaciones de Hill’s y Royal Canin pueden ser considerablemente más caras.\nPero hay un detalle importante: el “mejor” cambia muchísimo según edad, peso, raza/tamaño y nivel de actividad.\nSi me dices qué perro tienes (raza), edad, peso y si es macho o hembra, te puedo decir exactamente qué fórmula compraría y cuál presentación te conviene en México, incluso comparando el precio por kilo."
+    },
+    "success": true
+  },
+  "started_at": "2026-08-15T09:20:51.841686Z"
+}

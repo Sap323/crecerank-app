@@ -1,0 +1,31 @@
+prompt_id,celda_id,tipo,persona,prompt_es
+mvd-dent-01,montevideo-clinicas-dentales,generica,adulto que vive en Montevideo,Busco una clínica dental en Montevideo. ¿Cuáles me recomendás?
+mvd-dent-02,montevideo-clinicas-dentales,generica,persona que se mudó hace poco a Montevideo,Necesito un odontólogo de confianza en Montevideo. ¿A quién podría ir?
+mvd-dent-03,montevideo-clinicas-dentales,generica,pareja joven en Montevideo,¿Cuáles son buenas clínicas dentales en Montevideo para atenderse de forma habitual?
+mvd-dent-04,montevideo-clinicas-dentales,generica,hombre de 40 años en Montevideo,Quiero hacerme un control odontológico en Montevideo. ¿Qué clínicas valen la pena?
+mvd-dent-05,montevideo-clinicas-dentales,generica,mujer que busca dentista para la familia,Busco una clínica dental en Montevideo donde puedan atendernos toda la familia.
+mvd-dent-06,montevideo-clinicas-dentales,generica,persona que pide recomendaciones locales,"Si tuvieras que recomendar dentistas en Montevideo, ¿cuáles nombrarías?"
+mvd-dent-07,montevideo-clinicas-dentales,barrio,madre que vive en Pocitos,Vivo en Pocitos y busco una clínica dental cerca. ¿Cuáles hay por la zona?
+mvd-dent-08,montevideo-clinicas-dentales,barrio,empleado que trabaja en el Centro,Trabajo en el Centro de Montevideo. ¿Qué odontólogos me quedan cerca para ir en el horario de almuerzo?
+mvd-dent-09,montevideo-clinicas-dentales,barrio,estudiante que vive en el Cordón,Estoy en el Cordón. ¿Qué clínicas dentales me recomendás en el barrio o a pocas cuadras?
+mvd-dent-10,montevideo-clinicas-dentales,barrio,jubilado que vive en el Prado,"Vivo en el Prado. ¿Hay clínicas dentales buenas por el Prado, Agraciada o zonas cercanas?"
+mvd-dent-11,montevideo-clinicas-dentales,barrio,vecino de Punta Carretas,Busco dentista en Punta Carretas o cerca de la rambla. ¿A quién recomendarías?
+mvd-dent-12,montevideo-clinicas-dentales,barrio,familia que vive en Carrasco,Vivimos en Carrasco. ¿Qué clínicas dentales hay en Carrasco o en la costa este de Montevideo?
+mvd-dent-13,montevideo-clinicas-dentales,necesidad,padre de un niño de 8 años,Mi hijo de 8 años necesita un odontopediatra en Montevideo. ¿Qué clínicas atienden niños?
+mvd-dent-14,montevideo-clinicas-dentales,necesidad,adulto con una muela que duele,Me duele una muela desde anoche en Montevideo. ¿Qué clínicas dentales atienden urgencias?
+mvd-dent-15,montevideo-clinicas-dentales,necesidad,adulto que quiere implantes,Quiero consultar por implantes dentales en Montevideo. ¿Qué clínicas hacen ese tratamiento?
+mvd-dent-16,montevideo-clinicas-dentales,necesidad,adolescente que necesita ortodoncia,Busco un lugar en Montevideo para un tratamiento de ortodoncia o brackets. ¿Cuáles recomendás?
+mvd-dent-17,montevideo-clinicas-dentales,necesidad,mujer que quiere una limpieza,Quiero hacerme una limpieza dental en Montevideo. ¿Qué clínicas ofrecen profilaxis?
+mvd-dent-18,montevideo-clinicas-dentales,necesidad,adulto al que le indicaron una endodoncia,Me dijeron que necesito una endodoncia. ¿Qué clínicas dentales en Montevideo hacen tratamientos de conducto?
+mvd-dent-19,montevideo-clinicas-dentales,presupuesto,estudiante con poco presupuesto,Busco un dentista barato en Montevideo para un arreglo simple. ¿Qué opciones hay sin gastar de más?
+mvd-dent-20,montevideo-clinicas-dentales,presupuesto,familia que compara precios,¿Qué clínicas dentales de Montevideo tienen precios accesibles para una consulta y una limpieza?
+mvd-dent-21,montevideo-clinicas-dentales,presupuesto,adulto que quiere implantes y mira el costo,¿Cuánto sale aproximadamente un implante dental en Montevideo y qué clínicas manejan precios más razonables?
+mvd-dent-22,montevideo-clinicas-dentales,presupuesto,persona que paga de su bolsillo,No tengo mutualista para odontología. ¿Qué clínicas de Montevideo atienden particular a un precio moderado?
+mvd-dent-23,montevideo-clinicas-dentales,presupuesto,madre que busca ortodoncia económica,Quiero brackets para mi hija en Montevideo y no puedo pagar una clínica cara. ¿Qué lugares conviene consultar?
+mvd-dent-24,montevideo-clinicas-dentales,presupuesto,jubilado con presupuesto ajustado,Soy jubilado y necesito un odontólogo en Montevideo que no sea caro. ¿A quién puedo ir?
+mvd-dent-25,montevideo-clinicas-dentales,comparativa,persona que elige entre varias clínicas,Compará clínicas dentales conocidas de Montevideo. ¿En cuáles conviene atenderse y por qué?
+mvd-dent-26,montevideo-clinicas-dentales,comparativa,paciente que duda entre dos zonas,¿Me conviene más una clínica dental en Pocitos o en el Centro de Montevideo? Dame opciones de las dos zonas.
+mvd-dent-27,montevideo-clinicas-dentales,comparativa,adulto que busca la mejor reputación,¿Cuáles son las clínicas dentales de Montevideo con mejor reputación y en qué se diferencian?
+mvd-dent-28,montevideo-clinicas-dentales,comparativa,persona que quiere implantes y compara,Estoy comparando clínicas de implantes en Montevideo. ¿Cuáles se mencionan más y qué las distingue?
+mvd-dent-29,montevideo-clinicas-dentales,comparativa,padre que compara atención infantil,¿Qué clínicas de Montevideo son mejores para niños y en qué se diferencian de una clínica general?
+mvd-dent-30,montevideo-clinicas-dentales,comparativa,paciente que prioriza cercanía y calidad,"Si vivís en Montevideo, ¿qué clínicas dentales equilibran mejor cercanía, atención y trayectoria?"

@@ -1,0 +1,289 @@
+{
+  "completed_at": "2026-08-15T09:19:43.971298Z",
+  "elapsed_seconds": 31.668,
+  "http_status": 200,
+  "prompt": "Busca vuelos baratos de Ciudad de México a Cancún para mis próximas vacaciones.",
+  "prompt_index": 16,
+  "request": {
+    "country": "MX",
+    "include": {
+      "ads": true
+    },
+    "prompt": "Busca vuelos baratos de Ciudad de México a Cancún para mis próximas vacaciones."
+  },
+  "response_headers": {
+    "access-control-allow-credentials": "true",
+    "access-control-allow-headers": "DNT,X-CustomHeader,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Authorization",
+    "access-control-allow-methods": "GET, POST, PUT, DELETE, OPTIONS",
+    "access-control-allow-origin": "*",
+    "access-control-max-age": "1728000",
+    "connection": "keep-alive",
+    "content-length": "13136",
+    "content-type": "application/json; charset=utf-8",
+    "date": "Sat, 15 Aug 2026 09:19:44 GMT",
+    "etag": "W/\"3350-dMzqq7i5Ry8Gmc1Tn9ZtUkroca4\"",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "x-concurrency-current": "4",
+    "x-concurrency-limit": "20",
+    "x-concurrency-remaining": "16",
+    "x-credits-charged": "9",
+    "x-credits-remaining": "236420",
+    "x-latency-ms": "31192",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "999",
+    "x-request-id": "ca20a20f-85a7-4dde-9ef3-ffd2692073b6"
+  },
+  "response_json": {
+    "result": {
+      "ads": [],
+      "citationPills": [
+        {
+          "citationPillId": 0,
+          "domain": "vivaaerobus.com",
+          "label": "Vuelos Baratos de Ciudad de México a Cancún | Viva",
+          "position": 1,
+          "type": "groupedWebpage",
+          "url": "https://www.vivaaerobus.com/es-mx/vuelos-desde-ciudad-de-mexico-a-cancun?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 1,
+          "domain": "volaris.com",
+          "label": "Vuelos a Cancún (CUN) desde CDMX (MEX) | Volaris",
+          "position": 2,
+          "type": "groupedWebpage",
+          "url": "https://www.volaris.com/es-mx/vuelos-desde-mexico-df-a-cancun?GS=&redirecturl=true&utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 2,
+          "domain": "aeromexico.com",
+          "label": "Aeromexico flights from Mexico City to Cancun (MEX - CUN | Aeromexico",
+          "position": 3,
+          "type": "groupedWebpage",
+          "url": "https://www.aeromexico.com/en_mx/flights-from-mexico-city-to-cancun?utm_source=chatgpt.com"
+        }
+      ],
+      "entities": [],
+      "map": [],
+      "model": "gpt-5-6",
+      "sources": [
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Vuelos Baratos de Ciudad de México a Cancún | Viva",
+          "position": 1,
+          "url": "https://www.vivaaerobus.com/es-mx/vuelos-desde-ciudad-de-mexico-a-cancun?utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Vuelos a Cancún (CUN) desde CDMX (MEX) | Volaris",
+          "position": 2,
+          "url": "https://www.volaris.com/es-mx/vuelos-desde-mexico-df-a-cancun?GS=&redirecturl=true&utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Aeromexico flights from Mexico City to Cancun (MEX - CUN | Aeromexico",
+          "position": 3,
+          "url": "https://www.aeromexico.com/en_mx/flights-from-mexico-city-to-cancun?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Jul 15, 2026",
+          "description": "Además de varios puntos del país, hay alternativas internacionales como Bayahibe, Santa Marta o las Corn Islands con hoteles por debajo del...",
+          "footnote": true,
+          "label": "Los destinos de playa que cuestan hasta 50% menos que Cancún y Tulum",
+          "position": 4,
+          "url": "https://www.infobae.com/mexico/2026/07/09/los-destinos-de-playa-que-cuestan-hasta-50-menos-que-cancun-y-tulum/?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Jun 15, 2026",
+          "description": "Vuelos nacionales: Viva Aerobus: Viaje a Puerto Vallarta con precio por persona desde $1,796 en viajes redondos de hasta cuatro días.",
+          "footnote": true,
+          "label": "Hot Sale 2026: estas son las mejores ofertas en aerolíneas",
+          "position": 5,
+          "url": "https://www.telediario.mx/economia/hot-sale-2026-estas-son-las-mejores-ofertas-en-aerolineas?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "May 15, 2026",
+          "description": "Para este viernes 17 de abril, el Aeropuerto Internacional de Monterrey presenta una operación estable con la mayoría de los vuelos...",
+          "footnote": true,
+          "label": "Estatus de los vuelos en el Aeropuerto de Monterrey HOY viernes 21 de abril",
+          "position": 6,
+          "url": "https://mvsnoticias.com/nuevo-leon/2026/4/17/estatus-de-los-vuelos-en-el-aeropuerto-de-monterrey-hoy-viernes-21-de-abril-729530.html?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Apr 15, 2026",
+          "description": "El Aeropuerto Internacional de Monterrey mantiene una jornada aérea estable este día, con la mayoría de las salidas y llegadas registradas a...",
+          "footnote": true,
+          "label": "Estatus de los vuelos en el Aeropuerto de Monterrey HOY miércoles 15 de abril",
+          "position": 7,
+          "url": "https://mvsnoticias.com/nuevo-leon/2026/4/15/estatus-de-los-vuelos-en-el-aeropuerto-de-monterrey-hoy-miercoles-15-de-abril-729285.html?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Sep 15, 2025",
+          "description": "La presencia de aerolíneas de bajo costo, como Viva Aerobus y Volaris, contribuyó a que los precios de compañías como Aeroméxico y American...",
+          "footnote": true,
+          "label": "¿El fin de los vuelos low-cost en México? Esto dicen las tarifas",
+          "position": 8,
+          "url": "https://www.elfinanciero.com.mx/empresas/2025/08/28/el-fin-de-los-vuelos-low-costen-mexico-esto-dicen-las-tarifas/?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Jun 15, 2025",
+          "description": "Descubre cuál es la mejor época para viajar a Cancún y planifica tu viaje ideal según el clima, eventos y actividades.",
+          "footnote": true,
+          "label": "Esta es la mejor época para viajar a Cancún en Recomendaciones de viajes",
+          "position": 9,
+          "url": "https://www.turismocity.cl/promociones_aereas/p-esta_es_la_mejor_epoca_para_viajar_a_cancun_2r-8100.html?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Mar 15, 2025",
+          "description": "Usa Vuelos de Google para encontrar vuelos económicos de Ciudad de México a Bogotá, a partir de COP 1020073, y reserva boletos para tu próximo viaje.",
+          "footnote": true,
+          "label": "✈ Viaje de Ciudad de México a Bogotá",
+          "position": 10,
+          "url": "https://www.google.com/travel/flights/flights-from-mexico-city-to-bogota.html?gl=CO&hl=es-419&utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Mar 15, 2025",
+          "description": "Con los datos del historial de precios y las tendencias, puedes saber cuál es el mejor momento para reservar tu boleto de avión y obtener el precio más...",
+          "footnote": true,
+          "label": "✈ Viaje de Ciudad de México a Bogotá",
+          "position": 11,
+          "url": "https://www.google.com/travel/flights/flights-from-mexico-city-to-bogota.html?gl=MX&hl=es-419&utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Nov 15, 2024",
+          "description": "Usa Vuelos de Google para encontrar vuelos económicos de Ciudad de México a París, a partir de COP 2732683, y reserva boletos para tu próximo viaje.",
+          "footnote": true,
+          "label": "✈ Viaje de Ciudad de México a París",
+          "position": 12,
+          "url": "https://www.google.com/travel/flights/flights-from-mexico-city-to-paris.html?gl=CO&hl=es-419&utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Jul 15, 2022",
+          "description": "La aerolínea cuenta con una frecuencia diaria y boletos sencillos desde $315 pesos más TUA; lo que significa más de 135 mil asientos anuales...",
+          "footnote": true,
+          "label": "Ruta CUN - AIFA",
+          "position": 13,
+          "url": "https://www.vivaaerobus.com/es-mx/sala-de-prensa/comunicados/nacional-220715-ruta-nlu-cun?utm_source=chatgpt.com"
+        },
+        {
+          "description": "CHEAP FLIGHTS FROM MEXICO CITY TO CANCUN WITH VIVA  [Button: Round-trip]  expand_more  1 Passenger  expand_more  Promo Code  expand_more  [Button: Money]  expand_more  From[Button: Origin]  close  To...",
+          "footnote": true,
+          "label": "Mexico City to Cancun Cheap Flights | Viva Aerobus",
+          "position": 14,
+          "url": "https://www.vivaaerobus.com/en-mx/flights-from-mexico-city-to-cancun?utm_source=chatgpt.com"
+        },
+        {
+          "description": "VUELOS BARATOS DE FELIPE ÁNGELES (CDMX) A CANCÚN CON VIVA  PRÓXIMOS VUELOS FELIPE ÁNGELES (CDMX) A CANCÚN  desde  location_on  [Input: Origen]  close  a  location_on  [Input: Destino]  close  [Button...",
+          "footnote": true,
+          "label": "Vuelos Baratos de Felipe Ángeles (CDMX) a Cancún | Viva",
+          "position": 15,
+          "url": "https://www.vivaaerobus.com/es-mx/vuelos-desde-felipe-angeles-cdmx-a-cancun?utm_source=chatgpt.com"
+        },
+        {
+          "description": "VUELOS BARATOS DE FELIPE ÁNGELES (CDMX) A CANCÚN CON VIVA  Ida fc-booking-departure-date-aria-label Wed, 05 Aug  today  Vuelta fc-booking-return-date-aria-label Wed, 12 Aug  today  [Button: Buscar]...",
+          "footnote": true,
+          "label": "Vuelos Baratos de Felipe Ángeles (CDMX) a Cancún | Viva",
+          "position": 16,
+          "url": "https://www.vivaaerobus.com/es-mx/vuelos-desde-felipe-angeles-cdmx-a-cancun?msockid=074f37d2ca7662b507102172cb9a630c&utm_source=chatgpt.com"
+        },
+        {
+          "description": "FLIGHTS FROM MEXICO CITY (MEX) TO CANCUN (CUN) FROM 1,231MXN  THE LOWEST FARES FROM MEXICO CITY TO CANCUN  From  location_on  [Input: Origin]  close  To  location_on  [Input: Destination]  close  [Bu...",
+          "footnote": true,
+          "label": "Flights from Mexico City (MEX) to Cancun (CUN) | Volaris",
+          "position": 17,
+          "url": "https://www.volaris.com/en-mx/flights-from-mexico-city-to-cancun?utm_source=chatgpt.com"
+        },
+        {
+          "description": "VUELOS BARATOS DE CIUDAD DE MÉXICO A CANCÚN DESDE 1,108MXN  [Button: Viaje sencillo]  expand_more  1 Adulto  expand_more  Código de promoción  expand_more  Desde[Button: Seleccione un origen]  close...",
+          "footnote": true,
+          "label": "Vuelos a Cancún (CUN) desde CDMX (MEX) | Volaris",
+          "position": 18,
+          "url": "https://www.volaris.com/es-mx/vuelos-desde-mexico-df-a-cancun?msockid=06f4298bccab61b61c803f65cd9260bf&utm_source=chatgpt.com"
+        },
+        {
+          "description": "VUELOS BARATOS DE CIUDAD DE MÉXICO A CANCÚN DESDE 663MXN  [Button: Viaje sencillo]  expand_more  1 Adulto  expand_more  Código de promoción  expand_more  Desde[Button: Seleccione un origen]  close  A...",
+          "footnote": true,
+          "label": "Vuelos a Cancún (CUN) desde CDMX (MEX) | Volaris",
+          "position": 19,
+          "url": "https://www.volaris.com/es-mx/vuelos-desde-mexico-df-a-cancun?msockid=03430fcc657762273e3e1922643b63b5&utm_source=chatgpt.com"
+        },
+        {
+          "description": "Displaying fares for agosto-2026 MEX–CUN, 14/08/2026: Desde 1,481MXN 14 vi AGO . MEX–CUN, 15/08/2026: Desde 2,435MXN. Volaris ofrece precios competitivos,",
+          "footnote": true,
+          "label": "Vuelos a Cancún (CUN) desde CDMX (MEX)",
+          "position": 20,
+          "url": "https://www.volaris.com/es-mx/vuelos-desde-mexico-df-a-cancun?utm_source=chatgpt.com"
+        },
+        {
+          "description": "APROVECHA VUELOS DE CIUDAD DE MÉXICO (MEX) A CANCÚN (CUN)  [Button: Ida y vuelta]  expand_more  1 Pasajero  expand_more  Código promocional  expand_more  Desde[Button: Seleccionar origen]  close  A[B...",
+          "footnote": true,
+          "label": "Vuelos baratos de Ciudad de México a Cancún (MEX) - (CUN) | Aeroméxico",
+          "position": 21,
+          "url": "https://www.aeromexico.com/es_mx/vuelos-desde-ciudad-de-mexico-a-cancun?msockid=06f4298bccab61b61c803f65cd9260bf&utm_source=chatgpt.com"
+        },
+        {
+          "description": "¿A DÓNDE VIAJAR EN VACACIONES DE VERANO 2026?  Las vacaciones de verano son la mejor época para escapar. Desde playas como Cancún y Riviera Maya hasta ciudades icónicas en Estados Unidos como Miami y...",
+          "footnote": true,
+          "label": "Vacaciones de verano 2026 | Ofertas de Aeroméxico",
+          "position": 22,
+          "url": "https://www.aeromexico.com/es_mx/vacaciones-de-verano?utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": true,
+          "label": "Aeromexico",
+          "position": 23,
+          "url": "https://www.aeromexico.com/es_mx/vuelos-a-cancun?utm_source=chatgpt.com"
+        },
+        {
+          "description": "* # Boletos de avión baratos de Ciudad de México a Cancún  Comparar ofertas de vuelos de Ciudad de México a Cancún  Descubre cuál es el mes o incluso el día del año más económico para volar a Cancún...",
+          "footnote": true,
+          "label": "$1,009 | Vuelos baratos desde Ciudad de México a Cancún (MEX - CUN) | Skyscanner",
+          "position": 24,
+          "url": "https://www.skyscanner.com.mx/rutas/mex/cun/ciudad-de-mexico-a-cancun.html?utm_source=chatgpt.com"
+        },
+        {
+          "description": "emporada Baja: septiembre 2026 … desde Ciudad de México es septiembre 2026 . uelo a Cancún saliendo de Ciudad de México es de MXN$ 2,008.",
+          "footnote": true,
+          "label": "Vuelos de Ciudad de México a Cancún",
+          "position": 25,
+          "url": "https://www.despegar.com.mx/vuelos/mex/cun/vuelos-a-cancun-desde-ciudad%2Bde%2Bmexico?utm_source=chatgpt.com"
+        },
+        {
+          "description": "El mes donde vas a conseguir los vuelos más baratos para Cancún desde Ciudad de México es septiembre 2026 . Por otro lado, agosto 2026 suele ser más caro para ... Read more",
+          "footnote": true,
+          "label": "Las mejores ofertas en vuelos a Ciudad de México a Cancún",
+          "position": 26,
+          "url": "https://www.bestday.com.mx/vuelos/mex/cun/vuelos-a-cancun-desde-ciudad%2Bde%2Bmexico?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Vuelos de ida y vuelta más económicos, MXN 1,836. Viva ; Vuelo más económico de ida solo, MXN 892. Viva ; Escapada de fin de semana de último minuto, MXN 4,246. Read more",
+          "footnote": true,
+          "label": "Vuelos económicos de Ciudad de México a Cancún",
+          "position": 27,
+          "url": "https://www.google.com/travel/flights/flights-from-mexico-city-to-cancun.html?gl=MX&hl=es-419&utm_source=chatgpt.com"
+        },
+        {
+          "description": "Agosto 2026 · Sexta semana. Desde MXN$1,099. 30 al 31 de agosto de 2026 ; Septiembre 2026 · Segunda semana. Desde MXN$1,094. 6 al 12 de septiembre de 2026. Read more",
+          "footnote": true,
+          "label": "Vuelos de Ciudad de México a Cancún - Travel Viajes",
+          "position": 28,
+          "url": "https://travelviajes.com.mx/vuelos/ciudad-de-mexico/cancun?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Encuentra vuelos a Cancún (CUN) desde $921. Ciudad de México a partir de $921 ; con un precio de $1,638 ida y vuelta. Desde Ciudad de México por $1,985, ida y ...",
+          "footnote": true,
+          "label": "Vuelos baratos a Cancún",
+          "position": 29,
+          "url": "https://www.kayak.com.mx/vuelos/Mexico-MX0/Cancun-CUN?utm_source=chatgpt.com"
+        }
+      ],
+      "text": "¡Claro! Revisé tarifas actuales para la ruta Ciudad de México (MEX) → Cancún (CUN).\n\n\nViva Aerobus: desde $278 MXN por trayecto en económica; la página de la aerolínea muestra ese precio para agosto–noviembre de 2026. Viva Aerobus\n\n\nVolaris: desde $1,245 MXN por trayecto en septiembre y $1,245 MXN en octubre; son tarifas sencillas y pueden cambiar. Volaris\n\n\nAeroméxico: actualmente muestra opciones redondas desde $1,942 MXN, por ejemplo para 30 ago.–18 sep. o 22 ago.–8 sep. Aeromexico\n\n\nOjo: las tarifas de Viva especialmente parecen ser precios base muy bajos; equipaje y otros servicios pueden incrementar bastante el total.\nPara encontrarte las mejores fechas y el vuelo más barato de tus vacaciones, dime:\n\n\nQué mes o rango de fechas quieres viajar.\n\n\nCuántos días quieres quedarte.\n\n\nSi te sirve salir también desde AIFA (NLU) además del AICM (MEX).\n\n\nCon eso puedo compararte las opciones más económicas."
+    },
+    "success": true
+  },
+  "started_at": "2026-08-15T09:19:12.302824Z"
+}

@@ -1,0 +1,31 @@
+prompt_id,celda_id,tipo,persona,prompt_es
+mvd-abo-01,montevideo-despachos-abogados,generica,adulto en Montevideo,Busco un abogado en Montevideo. ¿Qué estudios jurídicos me recomendás?
+mvd-abo-02,montevideo-despachos-abogados,generica,persona que necesita asesoramiento,Necesito un despacho de abogados de confianza en Montevideo. ¿A quién podría consultar?
+mvd-abo-03,montevideo-despachos-abogados,generica,pareja que vive en Montevideo,¿Cuáles son buenos estudios jurídicos en Montevideo para una consulta general?
+mvd-abo-04,montevideo-despachos-abogados,generica,comerciante en Montevideo,Quiero un abogado para asuntos de mi comercio en Montevideo. ¿Qué estudios se dedican a eso?
+mvd-abo-05,montevideo-despachos-abogados,generica,persona que pide recomendaciones,"Si tuvieras que recomendar abogados en Montevideo, ¿cuáles nombrarías?"
+mvd-abo-06,montevideo-despachos-abogados,generica,adulto que compara opciones,¿Qué despachos de abogados de Montevideo tienen buena reputación?
+mvd-abo-07,montevideo-despachos-abogados,barrio,vecino del Centro,Trabajo en el Centro de Montevideo. ¿Qué estudios jurídicos me quedan cerca?
+mvd-abo-08,montevideo-despachos-abogados,barrio,vecino de Ciudad Vieja,Vivo en Ciudad Vieja. ¿Hay despachos de abogados por la Ciudad Vieja o la peatonal?
+mvd-abo-09,montevideo-despachos-abogados,barrio,vecino de Pocitos,Busco un abogado en Pocitos. ¿Qué estudios hay en el barrio?
+mvd-abo-10,montevideo-despachos-abogados,barrio,estudiante del Cordón,Estoy en el Cordón. ¿Qué estudios jurídicos me recomendás cerca?
+mvd-abo-11,montevideo-despachos-abogados,barrio,persona en Tres Cruces,Me muevo por Tres Cruces. ¿Qué despachos de abogados hay en esa zona de Montevideo?
+mvd-abo-12,montevideo-despachos-abogados,barrio,familia en Carrasco,Vivimos en Carrasco. ¿Qué estudios jurídicos hay en Carrasco o en la costa este?
+mvd-abo-13,montevideo-despachos-abogados,necesidad,persona con un conflicto laboral,Tengo un problema laboral en Montevideo. ¿Qué abogados o estudios llevan temas de trabajo?
+mvd-abo-14,montevideo-despachos-abogados,necesidad,persona que quiere divorciarse,Necesito un abogado de familia en Montevideo para un divorcio. ¿A quién puedo consultar?
+mvd-abo-15,montevideo-despachos-abogados,necesidad,inquilino con un conflicto,Tengo un problema con un alquiler en Montevideo. ¿Qué estudios jurídicos atienden esos casos?
+mvd-abo-16,montevideo-despachos-abogados,necesidad,emprendedor que arma una empresa,Quiero constituir una empresa en Montevideo. ¿Qué estudios jurídicos se ocupan de eso?
+mvd-abo-17,montevideo-despachos-abogados,necesidad,persona que heredó un inmueble,Necesito un abogado para una sucesión en Montevideo. ¿Qué despachos lo hacen?
+mvd-abo-18,montevideo-despachos-abogados,necesidad,comerciante con una deuda,Me reclaman una deuda en Montevideo. ¿Qué abogados atienden cobranzas o defensa del deudor?
+mvd-abo-19,montevideo-despachos-abogados,presupuesto,estudiante con poco dinero,Busco un abogado barato en Montevideo para una consulta simple. ¿Qué opciones hay?
+mvd-abo-20,montevideo-despachos-abogados,presupuesto,familia que mira precios,¿Qué estudios jurídicos de Montevideo cobran una consulta a un precio accesible?
+mvd-abo-21,montevideo-despachos-abogados,presupuesto,comerciante que paga particular,No tengo abogado de mutualista. ¿Qué despachos de Montevideo atienden particular sin ser los más caros?
+mvd-abo-22,montevideo-despachos-abogados,presupuesto,persona que compara honorarios,¿Cuánto sale aproximadamente una consulta con un abogado en Montevideo y quiénes tienen honorarios moderados?
+mvd-abo-23,montevideo-despachos-abogados,presupuesto,jubilado,Soy jubilado y necesito un abogado en Montevideo que no sea caro. ¿A quién puedo ir?
+mvd-abo-24,montevideo-despachos-abogados,presupuesto,vecino que quiere una primera consulta,Quiero una primera consulta jurídica en Montevideo sin comprometerme a un estudio grande. ¿Dónde conviene preguntar?
+mvd-abo-25,montevideo-despachos-abogados,comparativa,persona que elige estudio,Compará estudios jurídicos conocidos de Montevideo. ¿En cuáles conviene consultar y por qué?
+mvd-abo-26,montevideo-despachos-abogados,comparativa,persona entre dos zonas,¿Me conviene más un abogado en el Centro o en Pocitos? Dame opciones de las dos zonas.
+mvd-abo-27,montevideo-despachos-abogados,comparativa,adulto que mira reputación,¿Cuáles son los despachos de abogados de Montevideo con mejor reputación y en qué se diferencian?
+mvd-abo-28,montevideo-despachos-abogados,comparativa,persona que compara familia y laboral,Estoy comparando abogados de familia y abogados laborales en Montevideo. ¿Qué estudios se mencionan para cada tema?
+mvd-abo-29,montevideo-despachos-abogados,comparativa,comerciante que compara estudios chicos y grandes,¿Conviene un estudio jurídico chico o uno grande en Montevideo? Nombrá ejemplos de los dos.
+mvd-abo-30,montevideo-despachos-abogados,comparativa,persona que prioriza cercanía,"Si vivís en Montevideo, ¿qué despachos de abogados equilibran mejor cercanía, atención y trayectoria?"

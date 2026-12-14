@@ -1,0 +1,31 @@
+prompt_id,celda_id,tipo,persona,prompt_es
+mvd-est-01,montevideo-medicina-estetica,generica,adulto en Montevideo,Busco una clínica de medicina estética en Montevideo. ¿Cuáles me recomendás?
+mvd-est-02,montevideo-medicina-estetica,generica,persona que se quiere informar,Necesito un centro de medicina estética de confianza en Montevideo. ¿A quién podría consultar?
+mvd-est-03,montevideo-medicina-estetica,generica,pareja en Montevideo,¿Cuáles son buenas clínicas de medicina estética en Montevideo?
+mvd-est-04,montevideo-medicina-estetica,generica,adulto que pide recomendaciones,"Si tuvieras que recomendar clínicas de estética médica en Montevideo, ¿cuáles nombrarías?"
+mvd-est-05,montevideo-medicina-estetica,generica,mujer que busca un lugar serio,"Quiero una clínica de medicina estética en Montevideo, no un salón. ¿Qué lugares hay?"
+mvd-est-06,montevideo-medicina-estetica,generica,hombre de 40 años,Busco medicina estética en Montevideo para una consulta. ¿Qué centros valen la pena?
+mvd-est-07,montevideo-medicina-estetica,barrio,vecino de Pocitos,Vivo en Pocitos y busco medicina estética cerca. ¿Qué clínicas hay en el barrio?
+mvd-est-08,montevideo-medicina-estetica,barrio,vecino de Punta Carretas,Busco un centro de medicina estética en Punta Carretas o sobre la rambla. ¿Cuáles hay?
+mvd-est-09,montevideo-medicina-estetica,barrio,familia en Carrasco,Vivimos en Carrasco. ¿Qué clínicas de medicina estética hay en Carrasco o en la costa este?
+mvd-est-10,montevideo-medicina-estetica,barrio,empleado del Centro,Trabajo en el Centro de Montevideo. ¿Qué centros de medicina estética me quedan cerca?
+mvd-est-11,montevideo-medicina-estetica,barrio,vecino de Malvín,Estoy en Malvín. ¿Hay clínicas de medicina estética en Malvín o en la costa?
+mvd-est-12,montevideo-medicina-estetica,barrio,estudiante del Cordón,Vivo en el Cordón. ¿Qué centros de medicina estética me recomendás cerca?
+mvd-est-13,montevideo-medicina-estetica,necesidad,persona que consulta por bótox,Quiero consultar por toxina botulínica en Montevideo. ¿Qué clínicas de medicina estética lo hacen?
+mvd-est-14,montevideo-medicina-estetica,necesidad,persona que consulta por rellenos,Busco un lugar en Montevideo para ácido hialurónico. ¿Qué clínicas de medicina estética lo ofrecen?
+mvd-est-15,montevideo-medicina-estetica,necesidad,persona interesada en láser,Quiero un tratamiento láser en una clínica de medicina estética de Montevideo. ¿Dónde consultar?
+mvd-est-16,montevideo-medicina-estetica,necesidad,persona que quiere una valoración facial,Busco una valoración facial con un médico estético en Montevideo. ¿Qué clínicas la hacen?
+mvd-est-17,montevideo-medicina-estetica,necesidad,persona que pregunta por cuerpo,Quiero consultar tratamientos corporales de medicina estética en Montevideo. ¿Qué centros hay?
+mvd-est-18,montevideo-medicina-estetica,necesidad,persona que prioriza un médico,"Quiero que me atienda un médico, no solo un centro de belleza, en Montevideo. ¿Qué clínicas de medicina estética recomendás?"
+mvd-est-19,montevideo-medicina-estetica,presupuesto,estudiante con poco presupuesto,Busco medicina estética en Montevideo a un precio accesible para una primera consulta. ¿Qué opciones hay?
+mvd-est-20,montevideo-medicina-estetica,presupuesto,persona que compara precios,¿Qué clínicas de medicina estética de Montevideo tienen precios más razonables para una consulta?
+mvd-est-21,montevideo-medicina-estetica,presupuesto,adulto que mira el costo del bótox,¿Cuánto sale aproximadamente la toxina botulínica en Montevideo y qué clínicas manejan precios moderados?
+mvd-est-22,montevideo-medicina-estetica,presupuesto,persona que paga particular,Voy a pagar particular. ¿Qué centros de medicina estética de Montevideo no son los más caros?
+mvd-est-23,montevideo-medicina-estetica,presupuesto,jubilada,Quiero una consulta de medicina estética en Montevideo sin ir a la clínica más cara. ¿Dónde preguntar?
+mvd-est-24,montevideo-medicina-estetica,presupuesto,persona que quiere un plan por etapas,Busco una clínica de medicina estética en Montevideo que permita hacer el tratamiento de a poco. ¿Cuáles hay?
+mvd-est-25,montevideo-medicina-estetica,comparativa,persona que elige clínica,Compará clínicas de medicina estética de Montevideo. ¿En cuáles conviene consultar y por qué?
+mvd-est-26,montevideo-medicina-estetica,comparativa,persona entre dos zonas,¿Me conviene más una clínica de medicina estética en Pocitos o en el Centro? Dame opciones de las dos.
+mvd-est-27,montevideo-medicina-estetica,comparativa,adulto que mira reputación,¿Cuáles son las clínicas de medicina estética de Montevideo con mejor reputación y en qué se diferencian?
+mvd-est-28,montevideo-medicina-estetica,comparativa,persona que compara bótox,Estoy comparando lugares para toxina botulínica en Montevideo. ¿Qué clínicas se mencionan más?
+mvd-est-29,montevideo-medicina-estetica,comparativa,persona que compara médico y centro,¿Qué diferencia hay entre una clínica de medicina estética y un centro de estética en Montevideo? Nombrá ejemplos.
+mvd-est-30,montevideo-medicina-estetica,comparativa,persona que prioriza cercanía,"Si vivís en Montevideo, ¿qué clínicas de medicina estética equilibran mejor cercanía, atención y trayectoria?"

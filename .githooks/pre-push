@@ -1,0 +1,13 @@
+#!/bin/sh
+set -e
+
+if [ "$SKIP_E2E" = "1" ]; then
+  echo "Skipping production E2E (SKIP_E2E=1)."
+  exit 0
+fi
+
+ROOT="$(git rev-parse --show-toplevel)"
+cd "$ROOT/frontend"
+
+echo "Running CreceRank production E2E tests..."
+npm run e2e:production

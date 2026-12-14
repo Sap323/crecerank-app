@@ -1,0 +1,228 @@
+{
+  "completed_at": "2026-08-15T09:17:48.455632Z",
+  "elapsed_seconds": 31.882,
+  "http_status": 200,
+  "prompt": "¿Dónde puedo comprar un iPhone a meses sin intereses en México?",
+  "prompt_index": 2,
+  "request": {
+    "country": "MX",
+    "include": {
+      "ads": true
+    },
+    "prompt": "¿Dónde puedo comprar un iPhone a meses sin intereses en México?"
+  },
+  "response_headers": {
+    "access-control-allow-credentials": "true",
+    "access-control-allow-headers": "DNT,X-CustomHeader,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Authorization",
+    "access-control-allow-methods": "GET, POST, PUT, DELETE, OPTIONS",
+    "access-control-allow-origin": "*",
+    "access-control-max-age": "1728000",
+    "connection": "keep-alive",
+    "content-length": "15205",
+    "content-type": "application/json; charset=utf-8",
+    "date": "Sat, 15 Aug 2026 09:17:48 GMT",
+    "etag": "W/\"3b65-V9g1r9bWaSbIcRyut7Ye9Y+fyB8\"",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "x-concurrency-current": "1",
+    "x-concurrency-limit": "20",
+    "x-concurrency-remaining": "19",
+    "x-credits-charged": "9",
+    "x-credits-remaining": "236528",
+    "x-latency-ms": "31387",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "999",
+    "x-request-id": "c5c1582a-b385-44cc-9dd5-c5a8387f272f"
+  },
+  "response_json": {
+    "result": {
+      "ads": [
+        {
+          "adsResponseIndex": 3,
+          "brand": {
+            "favicon": "data:image/webp;base64,UklGRrwSAABXRUJQVlA4ILASAACwRACdASqAAIAAPk0gjUQioiGXjEYcKATEtgQ4AMS/1H871bF2O5/lV+I3y0Vr+1fhT+q/rt8gOszoDy5fIv0//W/md/n/gX6hP0n7AH6l/7H+59Yn9w/UH+w37F+8X6Sf2b/Xr/R/IB/Nf7v/3+wx9Az9rPVu/3/7a/BX+3n7kfAj+vX/r6wDhPv7T2d/1P8ifPfw1+LvYn+x+ir4Z+jvMr+IfVb8H/Y/3F9hP8P4F/D3+y9QL8V/kP+S/sP7Z+209TcBexnzX/R/2b9w/736BX+F/RPUf6yf473AP5V/P/8p/VP3k+KP8T4GH1n/PewB/If6J/v/8D/jP2d+lr98/5n+Z/wv7g+zj8s/uv/D/yXwDfyP+hf6f+4/4//3f47////X7tfX9+0n/09yj9ZP/Y4JW4abK4Uz8/RGh3rEhK4XddNyHCoy+4IE7OM796e3f2e1YtRqCug86/lorQ9DLuNuXb/6ABDaa5w7DQav7KKtmHTUkeChtNDvN5VND0FZ9RnQAbRhsccOEE2Ul3Up+afzid30089vGRtf94k1iTPiu6vrvXPDEr2K9SRq4Ch5MUMA9Ni3t7uDSkCuyxI8xapWiIN77sl7AtcLTNOhesmgva4RZzZ1yZd2jXpiXNDimaEorNicon7bLh1OSb0rAh+iu6N0AjukXV9UDuBWtAas3j/rodTfR+Q5ACK+tl9G2tGzp5+Jxh3scV7l1wUZe+q3DkMPL73/ccT0NsAA/vCXhROr/V5vXF+VOq3/sCamXOcAtaznXXlBE7zKA0Lj0ZiULcQNKw36X3ryZDnoXOqZQj/F8Mr7BwtCxArJGDLJEdu5qZsnYUNkIp6WRd5VEoeS2y4ju7xNHUNgZv6QDtdZVh8XE3aF9yz7Gk7bbuevawhyle0yHv/5Yw39fYzfzeWqg0iuX8QaMSwXmpdnMKApMzJFNkq4+6VYT7KCDxDQukK6SdO56wu6wLB8DQPxU90CAQlwTCW4ciZKPm5+ttKIuW1o26huzP+8opAb9sikWxttRq4o5I/2lC5pAuLWbXPLS4sN6iTcdj2qBUDU8K/lGqYv46+BvlG2QGh3estV5TWMFO6IH9pL03nh2Y+6aK8repqry3On6L0n10UhkGWQu03XtRwuT4/agzJrKloNXRDHoknI3wZjhgwHlCqD2JRPupUjfKHpjF6Ikm1fKh9VJJedX2eCMlAA9cpaVyKCoWM/AWM5UUgJ54TPEcl6rR/UcUFP0Hrg+FvVApjN8GC9phoOpUzrbJOenO49HfkTj5/4NYzcuPYmIJ2C141dCbiooxHY0ipPriWINaHVxLGq6fJI+CgVjKiZTvZVn5xzKqBq0xABBnHsFtBwI99Um6eInFEOGFiQYQIBflrmJ9LwKfiNRPllwbMtjOpV7gfbxou9XPU2nf+lYtoiv26o4f6NnwgC6BjCyWsC1ajRwvpPi5/Z0adBPlncG1S0qR4h+VWwI4tucFnJ/Jy5Fi8+r3NYXQbqwJPZsfhIO/6z0AVF9y8QczIkfiRCosuZ3vXwDay5aT8CvpOapqCmwu/KKHluUwLCBUczsE52K4YR9Hbty5IlEt3JOp8XT8Mq7DGoz2N1RJe/qDKkLr3YNurnBA+GCd3qG8FRWXuhQWCS6N5WYyak0VODNhYm/aXxFaayQfoqJtMr1OS3mP5Hmz/ZOUWTWS+GAfv/EdpFQbUeNLJqTM6CPDPhemYPVrhCQCa84Xl8sSYLjsQ+D0vQb9jN4mCp7z5B/kgX5ef1y18l/zdqGxccm3Js1s9QNBJ2vWUxjwauXayoz2m3RYzmriMBxLeDzIW6Ga9q23hl6AO1pmTRd/nNmQhslo+5B/FaGtsYwJu4Y/xikPUFfKJD0yjzSUAJ4hstxwxtZFSG5MF9BH2JZYrH7VaGRKudne9UOzuMlePSsQaZJmVlaABDF3sIiU+8g+FX3/jtwaEaarBFlgQdxD/9X1m44zUulYhNSCSLGLPSL/t4fXT6VKsABKFFp5h5KSKHNC5z7SzzVAsA5W5ndKccRx7V6tU6seXqJhz468YrROBKfN2nk3Naw0fhwwb+dyoYnGDTokd7uaPXN6QEtqDUB3YcU34k6R/DHbr6B2g+F5x3uirva+b8Ie+Wz3Iqlqe3xlMNYPhLHAHzXJuCiW891IxO+QU/5NwqkvxouNbYyrxMQLONFHDdrtaEj3i+YyIhR7LXFmBAV+Nxkj7MaTgWiIQrc3GRXgrtTsbmawS6utFEOkG9drJJZPnq+/+CjRq/rT3GF9l+F47mduLSLaiv2r0cUN1CHiRdOPp1pi5WeYJWk0A7+2opXi3y0+Q4f9GbfHELp/yA4FLA7eUA8d5WHohDcRuG5RYkzs+9pY2T0nszsv2vq5Yiqh9Hw4n2Mmyp/NholiAMVvdmTi2BbVy/J2Hcp1nvFcfofklSft1X0xQTJL0lEllB6xZXYtb1llAHklzbIiirSQrKbXJkyYxoO+75zr+T9Phg/CnfPfbji1I+k9YMPxbv5VgxrDXf6LAPxCfU4zvafa2GTsXuhJvVUIX08+/4gRZaVsyR/DI7ZGdpSZFIOhPwrHLIvyxUuS+uV2Gi8r5//cFo2gA3urMv8JMgvdmZPgx7sARfADvwwg5Dd+rQlfOPmbZ2Fnz1+QpQ1MVyYRge3Ue4lcvzyZLpn3WumrBJlLlW+8PyODwoGMzYAyrRdB7TNC3r+uK9B0Ij5JoSyWvVKzyMa8tDAI4IIDGMyZcia0vafZPoR7RH0+lCAggaU6BRfP/xPKbzOMvkFQYwtd5lRP1lyAKwDZKeLCon515l6J9qIp+bf4AwWMQFcOCWS8dqJAFR2htR3zILc7AyfK59JC7AGqO80w1P4tdCxRPLka232lo+5BCiM3pV5TnJCvylWi9I3Q+kAtIuveGxm9Jq4tXxc+Nqp/6rbOBs/k2dZPUyp0avpeGHeSRhqPMfo3OekmA5Ok8qRTFsjLKZC6mg/YfWt5q9IQ+EC1QiGtMHVPahGjl3RW3ZXkXbcw0+52PFAjmMNfAUsyvwdSEY2wEmMQHYSTL0BPk2F12OyznsvrOrPNyA7PTOVwoVC+WrOVe3jm7wPDTLFuXHkEHeVsxAh2JDAFTYl+c1Sl6vMnBpumeW6G5/gfgl6krsuz+WQ/Nju2wUf5aGeZxOtn4gAxd5pMUoeK2FVoLmOCZHS7JGJAJxG/MmLcJd6/sl6jTXENJwNINEStqxSH530sft0byP/a3vXH8ro2zFBgqz4MCLymCU7gCb29o5aBgwjhZykAAuYY6aN2jvaMKhBww6Hmcot9ENJdnVgB9QVg2b+FbdcbmXPDqREHzv/Ec0GRZ64u9JNDoQFEE7DCEjS1NZWABAys0vHh2+WmKRiFOnR521G8pX+p+PSiHFqS+oINjovwlsduVq5jbrIQdgUHaTcc2z5zHOkwINJN+tCO+/+nUJOvIUnhQA08x0F9WGl2y+vCIbJOX/fX5C86srMU47gSAU1XQu9zfvibpSrzpbO1laxNMQ9p/Xrw9Krd4tIaDV7gY7eGTlwvBSrxgIEVDNh7oRKY8isebDpIdcnH767ENaRvlViFxbLN7HSqBnHh1c04+goM7V48MgSh7/79hUHap8LCM+JowtYu8c78Qt7ds19ySELc0bfNwG3Rfs79YqXmyzvV8itGV5NQ5h+u95vpW81UdUANn0sTHsmNw0Eh+u3Toti/wZ2H6+T4MhZdczxQHY1o1sFqcm0bXzrv8ImjSvWaC+O5CjOYTtUZ65amE9k0+f5LIbPydNstSVQb9eO7DvISh9HNJNVW+lIK2AN+UpSv0Si2UD+8asIcWHeIo+8LdOm8UGXB39PEv8QSmuwBpvijHC29brca9Fvqw+ibdbvyaX3P4bHKm1y4BxVfIEjKe9naJ2RJsk5koX+1zX8AXR1wnopuwr3w4CGIuhZ3WIOmEcr51qo4IHuwEeN4w8CTFMuRvVaXhZH8ZfmB1PLLL8r674HyjO3GFvE40m+ewR+IFaD8ozWW4FMYvtpRvy0EPYMZbHeEr36nqFVMtOE68+UV5060t1FJlMhcAxaE95958nOii82SmKV9BN6pWunXGdLQAM36ukQzz02+8gQqXqZZjjC/eZsg5gmfCEILg3OxLPUmll8PdL528HOcFfRb5wG9MVbn6E+/dvacgBNiiL+nbZpfXIGyQXCh2NxmVxSNJkRf1vRwtWf78CDbEUZvpbMKbMMSNFgAHx+CwFphLP/tx3s3rlmG5zQoTjCINiJc6yvgnPFIOyweHtkg+hra0Yn2PyqgVu7ub20gFAs84fvrX5Bhnwp9GQK3IsX76qoetHfaG+VVjKnPhc5ksA5nbRN7aaLY4fzqUAoj/7yMue0fV9A8h5erY/w6+JJEZYUMa8xqOcAd7l0QipR9m6HV8IPiTlNwcWns/FBeSqi/EurHrU0HImaJsk2OFvk7cFm16ghl9JqJH09Qysp99iBxc+FArsmRMfVelaLK89AdFlbF851cskZoBuLfROMbikF0ubshU+J7qM87DJmgSQgWjD5NZSHnlEeYPXevAVER+M/tSeIdunzGOIYrKYuStb7HFMEk/3acMiiNBg2eTuL5B2QGh3iO7hlG/lmh88yBAvOaxfDQyRERrgpqfV7WSRuNlE/vLRiZ64TuAGDVTztNUjH/kS3XRK9Y/kK37T2Wy1/lKuc7ZLbrrcjpsOjyvpFm4Lz8+urj4tUxcZ1PCsg8oZi8y+wWCMvtuD6P8ItbvsomBGUsh/7t7GhATyHMe6qmsKeJiC/Z4aFChwtlNOvgCrZ2OJAO+3niLlKaikNkZg2SmEgR1H2rLtEO2GBCWLtaaVbp+3dKVAuqa3WWpfB/ce1zPM2O5gX2A5qht7kNiuU4xOo1KWx6bP/xX09iBK23qCKuw4YPEHO1KTy8NmOr408j10WmSY+ZgnLRjUblnVJO9pgzyjYEAJ4osVdEhRhO/H5X2lcl1fqBwhp/7KA6Y39b9r3B/y2Dj3QWtPi5B/ofM0DsjGT0DxSicRIhX9UVSUWwm4AoDLRTX9AmxydGT0/l3bF/Z7a/FC8iLBJ5L50l3nujAsJmZvVlRmNj3pAhJTk6rvgUPe4G5Mxc9uqBf0UZsOUIQoy5rREBDtLOGNBUjfUn3U1LyY+u+J9N+A+7q/bqiilZ4SEWLVzgp5d412gkRzdkOkCbABmb+7lbfKcSJwUpfWp9X8z//Nw3b4ZP1Q6IEZinndwKCzZ0Ow9Hf6j3sBm9bJRY9Dhc8t1E6coAHZEt3kEkKLNJcgmwwYwN9L0GLdtas6j06d3dexBxLohjKj1CQqMey/kMYXCx0WLWzT6LTJaXglQ46zoHNmOaZ3uPScow3bHHO8BZHnG41jc4F7fB9U06LBHfzc8Dz5QJ6whLexjeTPH+lwVxTv56n/HvhHvN7rnJu/zAQ3I6ufKS4QtEibKPHDslVVdWfiz6J40TWvTSc07t/suCY3OOfGjuYVC6TapvGAldIbxZg/f2TWenlXkxhQ2a6mQ2vE/IOejZ1EJUtJBzi+tCvh7eFzktx/hl8gDQCr9fWh30sJAib7+o49i7DNN8F67oTu0WES3FIb++besf7jCEuKWzuuFV5EQV7rM3DcNsAVu3nSyKgOctKuzeM0MOLppvjaAuPXtsMNkaDjWx1SD4J3X7doVk7eqnEtQroVRc4Eq5stJHXzxEAgnTnaNTD21LJHGWArCCPbQQGQ39IjWvECP8RkAWroYK+oktdaqi1XzYo0BUhW6VNwgshS761QJerD6YTt0uwuB0qw0L5Bn46IxJDO/zTghm1y984gY66vRjpQucFmZzPXyLW8skg+dPe0L9b47ApVq6p8bMZoantOioU/dbp6DTm11dePPa+rJTj4Mhvk0ZvY4/mCeVdXKGSVa7DlhQPIfo4RhstNkRvEs7Bz8qiqvVkpptJMkyBNIyLitDKrUpJ71C8f5BocfEXKQ9fffFUZlH85d6lgPz6LfKvOSk5LKjY+xwoAHJn7BVsZ7ysE14ZT3ARfYtDygrt0tLubZRYHhE6GtxsRMtnsmx+G/RLrF2nceFdN25j9ceQBjpInG16tIrsZdrxOmHELMSR+gKv+KsOEMEtkEhEP/DACfkhDy/5xXPINad0JeK5LgfAzPM72BvTD+YV/R0d9vVp18Og+F+tdiQZYQQliroACfICjsdeEeYS43ITOaPf18DMcSDEGuBgKW5WMeb7xEcQ8VCIt16IUWcOvVEYwrkB1JjPZ1Lw2SLr8Lz+0F2cw4NMnbcWAb5MJz7T9FJK/a15GR7EvcLkkPVC6KFDiX5NkkzFVnOlP1rQf3ojUNPIF1Ztvb/osu7BnqLQH7J+2feVEAS2AKgokwiiNnUzeAAAAAA==",
+            "name": "Power Delivery Mx",
+            "url": "https://www.powerdelivery.mx/"
+          },
+          "cards": [
+            {
+              "body": "Cotiza tu batería y recíbela instalada en casa, oficina o donde estés en CDMX.",
+              "image": "https://bzrcdn.openai.com/tessera/88da7cd3689b554ea8fd6e1cc3c264b7.webp",
+              "title": "Resuelve tu cambio de batería sin ir al taller",
+              "url": "https://www.powerdelivery.mx/venta-e-instalacion-baterias-domicilio-cdmx?utm_source=chatgpt&utm_medium=cpc&utm_campaign=pd_baterias_auto_exploracion_mx&utm_term=01_auto_no_arranca&utm_content=ad_a&oppref=gAAAAABqgC6zthYdi0fBYUOhaZ7aSE44GNRTpaMabmTPE6bSJYgcp3XeWwurO_M_7CSP9iQp8A-JnHHJ1R5PjG81s48Y1plVekkm1tj0G6NeYCS6poj6M9gw&olref=gAAAAABqgC6zLnEosf9naQCt9MxB_9v9bG6hryMVqQkaC-z4---HywBqge_SrPNmfrbo5oWeTz-TYnhpHGn3DTkkFTom5O4ra_ypBH26i7EQBcTjnp_PAeIHJ0TBUvNzHv4ayheYSjDWvaoQgtZHhOPr57elkSJV9Aw"
+            }
+          ],
+          "rendered": true,
+          "visibility": "allowed"
+        }
+      ],
+      "citationPills": [
+        {
+          "citationPillId": 0,
+          "domain": "apple.com",
+          "label": "Pagos en mensualidades",
+          "position": 1,
+          "type": "groupedWebpage",
+          "url": "https://www.apple.com/mx/shop/browse/finance/installment?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 0,
+          "description": "COMPRA EL IPHONE  DESCUBRE TODOS LOS MODELOS.  Escoge el tuyo.  iPhone 17 Pro y iPhone 17 Pro Max Míralo en detalle Desde $28,499 Comprar  iPhone Air Míralo en detalle Desde $25,999 Comprar  iPhone 1...",
+          "domain": "apple.com",
+          "label": "Compra el iPhone",
+          "position": 6,
+          "type": "searchResult",
+          "url": "https://www.apple.com/mx/shop/buy-iphone?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 1,
+          "domain": "mercadolibre.com.mx",
+          "label": "Apple",
+          "position": 3,
+          "type": "groupedWebpage",
+          "url": "https://www.mercadolibre.com.mx/a/store/APPLE?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 1,
+          "description": "LANZAMIENTOS  Disponible en 3 colores  Image: iPhone 17e (esim) 512 gb Negro - Distribuidor Autorizado  APPLE TIENDA OFICIALiPhone 17e (esim) 512 gb Negro - Distribuidor Autorizado  $19,999  24 meses...",
+          "domain": "mercadolibre.com.mx",
+          "label": "Apple | Tienda Oficial",
+          "position": 10,
+          "type": "searchResult",
+          "url": "https://www.mercadolibre.com.mx/tienda/apple/iphone-para-ti?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 2,
+          "domain": "apple.com",
+          "label": "iPhone - Dónde comprar - Apple (MX)",
+          "position": 5,
+          "type": "groupedWebpage",
+          "url": "https://www.apple.com/mx/iphone/buy/?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 3,
+          "domain": "mercadolibre.com.mx",
+          "label": "Apple",
+          "position": 3,
+          "type": "groupedWebpage",
+          "url": "https://www.mercadolibre.com.mx/a/store/APPLE?utm_source=chatgpt.com"
+        }
+      ],
+      "entities": [
+        {
+          "name": "Apple iPhone 16 128 GB",
+          "type": "product"
+        },
+        {
+          "name": "Apple iPhone 16 128GB",
+          "type": "product"
+        }
+      ],
+      "map": [],
+      "model": "gpt-5-6",
+      "sources": [
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Pagos en mensualidades",
+          "position": 1,
+          "url": "https://www.apple.com/mx/shop/browse/finance/installment?utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Compra el iPhone",
+          "position": 2,
+          "url": "https://www.apple.com/mx/shop/buy-iphone?utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Apple",
+          "position": 3,
+          "url": "https://www.mercadolibre.com.mx/a/store/APPLE?utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Apple | Tienda Oficial",
+          "position": 4,
+          "url": "https://www.mercadolibre.com.mx/tienda/apple/iphone-para-ti?utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "iPhone - Dónde comprar - Apple (MX)",
+          "position": 5,
+          "url": "https://www.apple.com/mx/iphone/buy/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "COMPRA EL IPHONE  DESCUBRE TODOS LOS MODELOS.  Escoge el tuyo.  iPhone 17 Pro y iPhone 17 Pro Max Míralo en detalle Desde $28,499 Comprar  iPhone Air Míralo en detalle Desde $25,999 Comprar  iPhone 1...",
+          "footnote": true,
+          "label": "Compra el iPhone",
+          "position": 6,
+          "url": "https://www.apple.com/mx/shop/buy-iphone?utm_source=chatgpt.com"
+        },
+        {
+          "description": "TIENDA  La mejor forma de comprar tus productos favoritos.  Mac  iPhone  iPad  Apple&nbsp;Watch  AirPods  AirTag  Apple&nbsp;TV&nbsp;4K  HomePod  Accesorios  App Store Card  LO ÚLTIMO.  Échale un vis...",
+          "footnote": true,
+          "label": "Apple Store Online",
+          "position": 7,
+          "url": "https://www.apple.com/mx/store?utm_source=chatgpt.com"
+        },
+        {
+          "description": "COMPRA LO QUE TE GUSTA. PAGA CÓMODAMENTE.  Paga cualquier compra en 6 pagos con 0% de interés con Banamex o American Express. O paga hasta en 18 pagos fijos con alguna de las tarjetas de crédito part...",
+          "footnote": true,
+          "label": "Pagos en mensualidades",
+          "position": 8,
+          "url": "https://www.apple.com/mx_smb_450920/shop/browse/finance/installment?utm_source=chatgpt.com"
+        },
+        {
+          "description": "IPHONE AIR  *  Comprar  *     * Características principales * Diseño * Cámaras * Rendimiento * Funcionalidades * Accesorios * Especificaciones * Cámbiate desde Android [Button:  ]  Obtén crédito para...",
+          "footnote": true,
+          "label": "iPhone Air - Apple (MX)",
+          "position": 9,
+          "url": "https://www.apple.com/mx/iphone-air/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "LANZAMIENTOS  Disponible en 3 colores  Image: iPhone 17e (esim) 512 gb Negro - Distribuidor Autorizado  APPLE TIENDA OFICIALiPhone 17e (esim) 512 gb Negro - Distribuidor Autorizado  $19,999  24 meses...",
+          "footnote": true,
+          "label": "Apple | Tienda Oficial",
+          "position": 10,
+          "url": "https://www.mercadolibre.com.mx/tienda/apple/iphone-para-ti?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Visita la Tienda oficial de Apple  Nuevo | +1000 vendidos  APPLE IPHONE 16E (128 GB) - NEGRO - DISTRIBUIDOR AUTORIZADO  APPLE TIENDA OFICIAL  4.9Calificación 4.9 de 5. 23823 opiniones.(23823)  [Input...",
+          "footnote": true,
+          "label": "Apple iPhone 16e (128 GB) - Negro - Distribuidor Autorizado | Meses sin interés",
+          "position": 11,
+          "url": "https://www.mercadolibre.com.mx/apple-iphone-16e-negro-128-gb-8-gb/p/MLM1046215784?applied_product_filters=MLM1046215784&picker=true&utm_source=chatgpt.com"
+        },
+        {
+          "description": "CAMBIATE A IPHONE EN MERCADO LIBRE MEXICO  CÁMBIATE A IPHONE  Ver másCÁMBIATE A IPHONE  Image: Apple iPhone 17 Pro Max (256 Gb) - Color Plata - Sólo Esim - Distribuidor Autorizado  APPLE TIENDA OFICI...",
+          "footnote": true,
+          "label": "Cambiate a iphone",
+          "position": 12,
+          "url": "https://www.mercadolibre.com.mx/a/store/cambiate-a-iphone?utm_source=chatgpt.com"
+        },
+        {
+          "description": "CAT PARA TARJETAS DE CRÉDITO BANAMEX  Vigencia 13 de julio de 2026. La promoción de \"12 Meses sin Intereses\" aplica para compras realizadas con Tarjetas de Crédito Banamex, sin mínimo de compra, reali...",
+          "footnote": true,
+          "label": "",
+          "position": 13,
+          "url": "https://www.costco.com.mx/cat-tdc?utm_source=chatgpt.com"
+        },
+        {
+          "description": "DISFRUTA LA LIBERTAD DE COMPRAR HOY Y PAGAR SEGÚN TUS NECESIDADES  Con la tarjeta de crédito Ualá, puedes acceder a meses sin intereses y hacer realidad tus planes sin preocuparte por cargos adiciona...",
+          "footnote": true,
+          "label": "Ualá - Meses sin intereses",
+          "position": 14,
+          "url": "https://www.uala.mx/meses-sin-intereses?utm_source=chatgpt.com"
+        }
+      ],
+      "text": "Sí. Actualmente en México tienes varias opciones interesantes para comprar un iPhone a meses sin intereses (MSI):\n\n\nApple México — Apple ofrece hasta 18 MSI con tarjetas participantes. Actualmente indica hasta 18 MSI con Banamex y hasta 12 MSI con American Express. Apple+1\n\n\nMercado Libre – Tienda Oficial Apple — es especialmente atractivo porque aparecen iPhone con 24 MSI. Por ejemplo, el iPhone 16 de 128 GB aparece alrededor de $16,447, con pagos de ~$685/mes; el iPhone 17 de 256 GB, ~$19,599 y ~$817/mes. Mercado Libre+1\n\n\nLiverpool — hay iPhone disponibles y algunas promociones bancarias pueden llevarlos a MSI; el precio actual del iPhone 16 de 128 GB aparece alrededor de $17,499. Apple iPhone 16 128 GB\n\n\nTelcel — también vende iPhone desbloqueados/equipos con planes; actualmente aparece el iPhone 16 de 128 GB alrededor de $17,499. Apple iPhone 16 128GB\n\n\nCoppel, MacStore, iShop, AT&T, Movistar y Amazon también aparecen como canales de compra reconocidos por Apple México. Apple\n\n\n💰 Lo que yo revisaría primero\nSi quieres la mensualidad más baja, Mercado Libre/Tienda Oficial Apple merece una revisión: hay modelos con 24 MSI, que puede resultar bastante más cómodo que los 12–18 MSI de Apple directamente. Mercado Libre\nApple iPhone 16$17,499.00•Nuevo modelo con mejoras en rendimiento y cámara.4.6Apple iPhone 17$19,999.00•Última generación con avances en tecnología y funciones.4.5Apple iPhone 17e$14,999.00•Versión más económica con características actualizadas.4.6Apple iPhone 17 Pro$28,499.00 ahora•Versión Pro con capacidades avanzadas para usuarios exigentes.\nSi me dices qué iPhone quieres (por ejemplo 16, 16 Pro, 17, 17 Pro) y qué tarjeta de crédito tienes (BBVA, Santander, Banamex, HSBC, Nu, Amex, etc.), puedo buscarte dónde sale más barato a MSI y cuánto pagarías al mes."
+    },
+    "success": true
+  },
+  "started_at": "2026-08-15T09:17:16.573300Z"
+}

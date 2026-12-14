@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Biblioteca de anuncios de ChatGPT</title>
+  <style>
+    :root {
+      --ink: #10261f;
+      --muted: #5b6b64;
+      --line: #e4ece8;
+      --bg: #f6f8f7;
+      --card: #fff;
+      --mint: #0f766e;
+      --mint-soft: #ecfdf5;
+    }
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    html, body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      overflow-x: hidden;
+    }
+    body.embed,
+    html.embed {
+      background: transparent;
+      overflow: hidden;
+    }
+    .wrap { position: relative; max-width: 1120px; margin: 0 auto; padding: 24px 16px 48px; }
+    body.embed .wrap { padding: 8px 0 24px; }
+    .hero { margin-bottom: 20px; }
+    body.embed .hero { display: none; }
+    h1 { margin: 0 0 8px; font-size: 28px; letter-spacing: -0.03em; }
+    .hero p { margin: 0; color: var(--muted); line-height: 1.5; }
+    .kpis, .filters, .grid { width: 100%; }
+    .kpis {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .kpi, .card, .filters, .modal {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+    }
+    .kpi { padding: 12px; }
+    .kpi span { display: block; color: var(--muted); font-size: 11px; font-weight: 600; }
+    .kpi strong { display: block; margin-top: 4px; font-size: 22px; }
+    .kpi small { display: none; }
+    .filters {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      padding: 12px;
+      margin-bottom: 16px;
+    }
+    input, select, button {
+      width: 100%;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 10px 12px;
+      font: inherit;
+      color: var(--ink);
+      background: #fff;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      background: transparent;
+      border: 0;
+      align-items: stretch;
+    }
+    .card {
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      min-height: 100%;
+      min-width: 0;
+      text-align: left;
+      cursor: pointer;
+      padding: 0;
+    }
+    .card:hover { border-color: #c5d7d0; }
+    .card.is-open { border-color: var(--mint); box-shadow: 0 0 0 2px rgba(15, 118, 110, .16); }
+    .thumb {
+      aspect-ratio: 1 / 1;
+      background: #fff;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--muted);
+      font-size: 12px;
+      flex: 0 0 auto;
+    }
+    .thumb img { width: 100%; height: 100%; object-fit: cover; object-position: center; transform: scale(1.14); transform-origin: center; }
+    .card-body { padding: 10px; display: flex; flex-direction: column; gap: 6px; flex: 1; min-width: 0; }
+    .clamp-2, .clamp-3 {
+      overflow: hidden;
+      display: -webkit-box;
+      -webkit-box-orient: vertical;
+    }
+    .card h2 {
+      margin: 0;
+      font-size: 13px;
+      line-height: 1.3;
+      min-height: 2.6em;
+      -webkit-line-clamp: 2;
+    }
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.4;
+      min-height: 0;
+      -webkit-line-clamp: 2;
+    }
+    .meta { font-size: 11px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .chip {
+      color: var(--mint);
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .card .chip {
+      align-self: stretch;
+      padding: 0;
+      background: transparent;
+      border-radius: 0;
+    }
+    .modal .chip {
+      display: inline-block;
+      background: var(--mint-soft);
+      border-radius: 999px;
+      padding: 3px 8px;
+    }
+    .pager {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .pager button { width: auto; min-width: 0; flex: 1; max-width: 140px; cursor: pointer; }
+    .pager button:disabled { opacity: .4; cursor: default; }
+    .status { padding: 28px 8px; text-align: center; color: var(--muted); }
+    .error { color: #b42318; }
+    .detail-panel {
+      display: none;
+      grid-column: 1 / -1;
+    }
+    .detail-panel.is-open { display: block; }
+    .modal {
+      width: 100%;
+      overflow: visible;
+      border-radius: 16px;
+      padding: 14px;
+      box-shadow: 0 10px 28px rgba(16, 38, 31, .12);
+    }
+    .modal-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 10px; }
+    .modal-head h2 { margin: 0; font-size: 16px; line-height: 1.3; }
+    .modal-head button { width: auto; border: 0; background: transparent; color: var(--muted); cursor: pointer; font-weight: 700; padding: 0; }
+    .modal-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+    .modal-grid .thumb { max-height: 9rem; }
+    .modal-copy p { margin: 0 0 8px; color: var(--muted); white-space: pre-wrap; font-size: 13px; }
+    .modal-copy a { color: var(--mint); word-break: break-all; }
+    .modal h3 { margin: 14px 0 6px; font-size: 13px; }
+    .prompt-box small { display: block; margin-top: 6px; color: var(--muted); }
+    .clamp-text {
+      overflow: hidden;
+      display: -webkit-box;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 5;
+      white-space: pre-wrap;
+    }
+    .clamp-text.is-expanded {
+      display: block;
+      -webkit-line-clamp: unset;
+      overflow: visible;
+    }
+    .more-btn {
+      width: auto;
+      margin-top: 4px;
+      border: 0;
+      background: transparent;
+      color: var(--mint);
+      padding: 0;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .seo-note { margin: 0 0 8px; color: var(--muted); font-size: 14px; }
+    .seo-note a { color: var(--mint); font-weight: 700; text-decoration: none; }
+    .seo-faq { margin-top: 16px; }
+    .seo-faq h2 { margin: 0 0 8px; font-size: 18px; }
+    .seo-faq details {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 10px 12px;
+      margin-bottom: 8px;
+    }
+    .seo-faq summary { cursor: pointer; font-weight: 700; }
+    .seo-faq p { margin: 8px 0 0; }
+    .country-index { margin-top: 20px; }
+    .country-index summary { cursor: pointer; font-weight: 700; }
+    .country-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+    .country-nav a, .country-nav span {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 6px 10px;
+      font-size: 13px;
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .country-nav span { background: var(--mint-soft); border-color: #b7e4d8; }
+    @media (min-width: 640px) {
+      .kpis { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+      .kpi { padding: 16px; }
+      .kpi span { font-size: 12px; }
+      .kpi strong { margin-top: 6px; font-size: 28px; }
+      .kpi small { display: block; margin-top: 4px; color: var(--muted); font-size: 11px; }
+      .filters { grid-template-columns: minmax(12rem, 2fr) repeat(2, minmax(8rem, 1fr)); }
+      .grid { gap: 14px; }
+      .card-body { padding: 14px; gap: 8px; }
+      .card h2 { font-size: 16px; }
+      .card p { font-size: 14px; line-height: 1.45; min-height: 2.8em; }
+      .modal-grid { grid-template-columns: 8rem 1fr; }
+    }
+    @media (min-width: 900px) {
+      .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+    @media (min-width: 1100px) {
+      .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap" id="wrap">
+    <header class="hero">
+      <h1>Anuncios de ChatGPT</h1>
+      <p>Creativos capturados en ChatGPT. Se actualizan solos a medida que Testing guarda anuncios nuevos.</p>
+    </header>
+    <section class="kpis" id="kpis"></section>
+    <form class="filters" id="filters">
+      <input name="q" type="search" placeholder="Buscar título, marca o dominio" autocomplete="off">
+      <select name="category"><option value="">Todas las categorías</option></select>
+      <select name="country"><option value="">Todos los países</option></select>
+    </form>
+    <div id="status" class="status">Cargando anuncios…</div>
+    <section class="grid" id="grid" hidden></section>
+    <div class="pager" id="pager" hidden>
+      <button type="button" id="prev">Anterior</button>
+      <span id="page-label"></span>
+      <button type="button" id="next">Siguiente</button>
+    </div>
+    <details class="country-index">
+      <summary id="country-index-label">Anuncios de ChatGPT por país</summary>
+      <!--country-nav-->
+    </details>
+  </div>
+  <aside class="detail-panel" id="modal" hidden>
+    <section class="modal" id="modal-sheet" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-head">
+        <h2 id="modal-title">Ficha del anuncio</h2>
+        <button type="button" id="modal-close">Cerrar</button>
+      </div>
+      <div id="modal-body"></div>
+    </section>
+  </aside>
+  <script>
+    const PAGE_SIZE = 24;
+    const params = new URLSearchParams(location.search);
+    const isEmbed = params.get("embed") === "1";
+    if (isEmbed) {
+      document.documentElement.classList.add("embed");
+      document.body.classList.add("embed");
+    }
+
+    const seoCountry = (document.body.dataset.country || "").trim().toUpperCase();
+    const initialCountry = seoCountry || (params.get("country") || "").trim().toUpperCase();
+    const state = { q: "", category: "", country: initialCountry, offset: 0, total: 0, countries: [] };
+    const els = {
+      wrap: document.getElementById("wrap"),
+      kpis: document.getElementById("kpis"),
+      grid: document.getElementById("grid"),
+      status: document.getElementById("status"),
+      pager: document.getElementById("pager"),
+      pageLabel: document.getElementById("page-label"),
+      prev: document.getElementById("prev"),
+      next: document.getElementById("next"),
+      filters: document.getElementById("filters"),
+      modal: document.getElementById("modal"),
+      modalSheet: document.getElementById("modal-sheet"),
+      modalTitle: document.getElementById("modal-title"),
+      modalBody: document.getElementById("modal-body"),
+      modalClose: document.getElementById("modal-close"),
+    };
+
+    function assetUrl(id) {
+      return "/public/chatgpt-ads/asset/" + encodeURIComponent(id);
+    }
+
+    function escapeHtml(value) {
+      return String(value || "").replace(/[&<>"']/g, (ch) => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+      }[ch]));
+    }
+
+    function formatDate(value, withTime) {
+      if (!value) return "—";
+      const date = new Date(value);
+      if (Number.isNaN(date.getTime())) return value;
+      return date.toLocaleString("es", withTime
+        ? { dateStyle: "medium", timeStyle: "short" }
+        : { dateStyle: "medium" });
+    }
+
+    function contentHeight() {
+      return Math.ceil(Math.max(
+        els.wrap.scrollHeight,
+        els.wrap.offsetHeight,
+        document.body.scrollHeight,
+        document.documentElement.scrollHeight
+      ));
+    }
+
+    let lastPostedHeight = 0;
+    function notifyParent() {
+      if (!isEmbed || window.parent === window) return;
+      const height = contentHeight();
+      if (height === lastPostedHeight) return;
+      lastPostedHeight = height;
+      window.parent.postMessage({ type: "crecerank-ads-height", height }, "*");
+    }
+
+    function notifyCountry() {
+      if (!isEmbed || window.parent === window) return;
+      window.parent.postMessage({ type: "crecerank-ads-country", country: state.country }, "*");
+    }
+
+    function countryLabel(code) {
+      const iso = String(code || "").trim().toUpperCase();
+      const item = (state.countries || []).find((row) => row.code === iso);
+      if (item && item.label) return item.label;
+      return iso || "—";
+    }
+
+    function optionValue(item) {
+      if (item && typeof item === "object") return item.id || item.code || "";
+      return String(item || "");
+    }
+
+    function optionLabel(item) {
+      if (item && typeof item === "object") return item.label || item.name || optionValue(item);
+      return String(item || "");
+    }
+
+    function gridColumnCount() {
+      if (window.matchMedia("(min-width: 1100px)").matches) return 4;
+      if (window.matchMedia("(min-width: 900px)").matches) return 3;
+      return 2;
+    }
+
+    function collapsibleHtml(text) {
+      const value = String(text || "").trim() || "Sin descripción";
+      const needsClamp = value.length > 180;
+      return `<p class="clamp-text${needsClamp ? "" : " is-expanded"}">${escapeHtml(value)}</p>${
+        needsClamp ? `<button type="button" class="more-btn" data-more>Ver más</button>` : ""
+      }`;
+    }
+
+    function attachPanel(card) {
+      const cards = [...els.grid.querySelectorAll(".card")];
+      const index = cards.indexOf(card);
+      const columns = gridColumnCount();
+      const rowEnd = Math.min(
+        cards.length - 1,
+        Math.floor(Math.max(index, 0) / columns) * columns + columns - 1
+      );
+      const target = cards[rowEnd] || card;
+      if (target) target.insertAdjacentElement("afterend", els.modal);
+    }
+
+    async function fetchJson(path) {
+      const response = await fetch(path, { credentials: "omit" });
+      if (!response.ok) throw new Error("No se pudieron cargar los anuncios");
+      return response.json();
+    }
+
+    function renderKpis(stats) {
+      const items = [
+        ["Anuncios", stats.ads || 0, "Creativos distintos"],
+        ["Marcas", stats.advertisers || 0, "Anunciantes distintos"],
+        ["Categorías", stats.categories || 0, "Categorías con anuncios"],
+        ["Búsquedas con anuncios", `${stats.fill_rate_pct ?? 0}%`, `${stats.searches_with_ads || 0} de ${stats.searches || 0} búsquedas`],
+      ];
+      els.kpis.innerHTML = items.map(([label, value, detail]) => (
+        `<article class="kpi"><span>${label}</span><strong>${value}</strong><small>${detail}</small></article>`
+      )).join("");
+    }
+
+    function fillSelect(select, values, current, allLabel) {
+      select.innerHTML = `<option value="">${allLabel}</option>` + values.map((item) => {
+        const value = optionValue(item);
+        const label = optionLabel(item);
+        return `<option value="${escapeHtml(value)}"${value === current ? " selected" : ""}>${escapeHtml(label)}</option>`;
+      }).join("");
+    }
+
+    function renderAds(ads) {
+      const withImage = ads.filter((ad) => ad.image_asset_id)
+      els.grid.innerHTML = withImage.map((ad) => {
+        const image = `<img src="${assetUrl(ad.image_asset_id)}" alt="" loading="lazy">`
+        return `<button type="button" class="card" data-ad-id="${escapeHtml(ad.id)}">
+          <div class="thumb">${image}</div>
+          <div class="card-body">
+            <h2 class="clamp-2">${escapeHtml(ad.title || "Sin título")}</h2>
+            <p class="clamp-3">${escapeHtml(ad.body || "Sin descripción")}</p>
+            <span class="chip">${escapeHtml(ad.category_label || ad.category || "Otros")}</span>
+            <div class="meta">${escapeHtml([ad.advertiser_name, ad.advertiser_domain].filter(Boolean).join(" · ") || "Anunciante")}</div>
+            ${ad.dest_url ? `<div class="meta">${escapeHtml(ad.dest_url)}</div>` : ""}
+          </div>
+        </button>`;
+      }).join("");
+    }
+
+    function closeModal() {
+      const selected = els.grid.querySelector(".card.is-open");
+      if (selected) selected.classList.remove("is-open");
+      els.modal.hidden = true;
+      els.modal.classList.remove("is-open");
+      els.modalBody.innerHTML = "";
+      els.modalTitle.textContent = "Ficha del anuncio";
+      if (els.modal.parentElement !== document.body) {
+        document.body.appendChild(els.modal);
+      }
+      notifyParent();
+    }
+
+    async function openAd(adId, card) {
+      if (card && card.classList.contains("is-open")) {
+        closeModal();
+        return;
+      }
+      closeModal();
+      if (card) {
+        card.classList.add("is-open");
+        attachPanel(card);
+      }
+      els.modal.hidden = false;
+      els.modal.classList.add("is-open");
+      els.modalTitle.textContent = "Ficha del anuncio";
+      els.modalBody.innerHTML = `<p class="status">Cargando…</p>`;
+      notifyParent();
+      try {
+        const ad = await fetchJson("/public/chatgpt-ads/ads/" + encodeURIComponent(adId));
+        els.modalTitle.textContent = ad.title || "Ficha del anuncio";
+        const image = ad.image_asset_id
+          ? `<img src="${assetUrl(ad.image_asset_id)}" alt="">`
+          : "";
+        const promptItems = (ad.prompts || []).slice(0, 4);
+        const prompts = promptItems.map((prompt) => `
+          <div class="prompt-box">
+            ${collapsibleHtml(prompt.prompt_text || "Sin prompt")}
+            ${(prompt.countries || []).length ? `<small>${(prompt.countries || []).map(countryLabel).map(escapeHtml).join(" · ")}</small>` : ""}
+          </div>
+        `).join("") || `<p class="status">Sin prompts registrados.</p>`;
+        const extraPrompts = (ad.prompts || []).length - promptItems.length;
+        els.modalBody.innerHTML = `
+          <div class="modal-grid">
+            <div class="thumb">${image}</div>
+            <div class="modal-copy">
+              <strong>${escapeHtml(ad.advertiser_name || "")}${ad.advertiser_domain ? " · " + escapeHtml(ad.advertiser_domain) : ""}</strong>
+              ${collapsibleHtml(ad.body || "Sin descripción")}
+              <span class="chip">${escapeHtml(ad.category_label || ad.category || "Otros")}</span>
+              ${ad.dest_url ? `<p><a href="${escapeHtml(ad.dest_url)}" target="_blank" rel="nofollow noopener">${escapeHtml(ad.dest_url)}</a></p>` : ""}
+              <small>${escapeHtml(formatDate(ad.first_seen_at))}–${escapeHtml(formatDate(ad.last_seen_at))}</small>
+            </div>
+          </div>
+          <h3>Prompts (${(ad.prompts || []).length})</h3>
+          ${prompts}
+          ${extraPrompts > 0 ? `<p class="status">${extraPrompts} más</p>` : ""}
+        `;
+      } catch (error) {
+        els.modalBody.innerHTML = `<p class="status error">${escapeHtml(error.message || "No se pudo cargar el anuncio")}</p>`;
+      }
+      notifyParent();
+    }
+
+    async function loadFacets() {
+      const data = await fetchJson("/public/chatgpt-ads/facets?country=" + encodeURIComponent(state.country));
+      renderKpis(data.stats || {});
+      state.countries = data.countries || [];
+      fillSelect(els.filters.category, data.categories || [], state.category, "Todas las categorías");
+      fillSelect(els.filters.country, state.countries, state.country, "Todos los países");
+    }
+
+    async function loadAds() {
+      closeModal();
+      els.status.hidden = false;
+      els.status.classList.remove("error");
+      els.status.textContent = "Cargando anuncios…";
+      const query = new URLSearchParams({
+        limit: String(PAGE_SIZE),
+        offset: String(state.offset),
+        search: state.q,
+        category: state.category,
+        country: state.country,
+      });
+      const data = await fetchJson("/public/chatgpt-ads/ads?" + query.toString());
+      state.total = data.total || 0;
+      const ads = data.ads || [];
+      if (!ads.length) {
+        els.grid.hidden = true;
+        els.pager.hidden = true;
+        els.status.textContent = "No hay anuncios para estos filtros.";
+        notifyParent();
+        return;
+      }
+      renderAds(ads);
+      els.status.hidden = true;
+      els.grid.hidden = false;
+      els.pager.hidden = false;
+      const page = Math.floor(state.offset / PAGE_SIZE) + 1;
+      const pages = Math.max(1, Math.ceil(state.total / PAGE_SIZE));
+      els.pageLabel.textContent = `Página ${page} de ${pages} · ${state.total} anuncios`;
+      els.prev.disabled = state.offset <= 0;
+      els.next.disabled = state.offset + PAGE_SIZE >= state.total;
+      notifyParent();
+    }
+
+    els.filters.addEventListener("submit", (event) => event.preventDefault());
+    els.filters.q.addEventListener("input", () => {
+      clearTimeout(els.filters._timer);
+      els.filters._timer = setTimeout(() => {
+        state.q = els.filters.q.value.trim();
+        state.offset = 0;
+        loadAds().catch(showError);
+      }, 250);
+    });
+    els.filters.category.addEventListener("change", () => {
+      state.category = els.filters.category.value;
+      state.offset = 0;
+      loadAds().catch(showError);
+    });
+    els.filters.country.addEventListener("change", () => {
+      const code = els.filters.country.value;
+      if (document.body.dataset.seo === "1") {
+        const path = (window.COUNTRY_PATHS || {})[code] || (code ? "" : (document.body.dataset.countriesPath || ""));
+        if (path) {
+          location.href = path;
+          return;
+        }
+      }
+      state.country = code;
+      state.offset = 0;
+      notifyCountry();
+      Promise.all([loadFacets(), loadAds()]).catch(showError);
+    });
+    els.prev.addEventListener("click", () => {
+      state.offset = Math.max(0, state.offset - PAGE_SIZE);
+      loadAds().catch(showError);
+    });
+    els.next.addEventListener("click", () => {
+      state.offset += PAGE_SIZE;
+      loadAds().catch(showError);
+    });
+    els.grid.addEventListener("click", (event) => {
+      if (event.target.closest(".detail-panel, .more-btn")) return;
+      const card = event.target.closest("[data-ad-id]");
+      if (card) openAd(card.getAttribute("data-ad-id"), card);
+    });
+    els.modal.addEventListener("click", (event) => {
+      const button = event.target.closest("[data-more]");
+      if (!button) return;
+      event.preventDefault();
+      event.stopPropagation();
+      const text = button.previousElementSibling;
+      if (!text) return;
+      const expanded = text.classList.toggle("is-expanded");
+      button.textContent = expanded ? "Ver menos" : "Ver más";
+      lastPostedHeight = 0;
+      requestAnimationFrame(notifyParent);
+    });
+    els.modalClose.addEventListener("click", (event) => {
+      event.preventDefault();
+      event.stopPropagation();
+      closeModal();
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && els.modal.classList.contains("is-open")) closeModal();
+    });
+    window.addEventListener("resize", notifyParent);
+
+    function showError(error) {
+      els.grid.hidden = true;
+      els.pager.hidden = true;
+      els.status.hidden = false;
+      els.status.classList.add("error");
+      els.status.textContent = error.message || "No se pudieron cargar los anuncios";
+      notifyParent();
+    }
+
+    Promise.all([loadFacets(), loadAds()]).catch(showError);
+    window.addEventListener("load", notifyParent);
+    if (window.ResizeObserver) {
+      new ResizeObserver(() => notifyParent()).observe(els.wrap);
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+default_platform(:android)
+
+platform :android do
+  PROJECT_ROOT = File.expand_path("../../native/android", __dir__)
+
+  desc "Build signed release AAB (requires android/keystore.properties)"
+  lane :build_release do
+    gradle(
+      project_dir: PROJECT_ROOT,
+      task: "bundle",
+      build_type: "Release"
+    )
+    UI.success("AAB: #{lane_context[SharedValues::GRADLE_AAB_OUTPUT_PATH]}")
+  end
+
+  desc "Upload AAB to Play Console internal track"
+  lane :upload_internal do |options|
+    aab = options[:aab] || lane_context[SharedValues::GRADLE_AAB_OUTPUT_PATH]
+    UI.user_error!("No AAB path. Run build_release first or pass aab:/path/to/app.aab") unless aab && File.exist?(aab)
+
+    upload_to_play_store(
+      aab: aab,
+      track: "internal",
+      skip_upload_metadata: true,
+      skip_upload_images: true,
+      skip_upload_screenshots: true,
+      skip_upload_changelogs: true
+    )
+  end
+
+  desc "Upload store listing text only (no binary, no screenshots)"
+  lane :upload_metadata do
+    upload_to_play_store(
+      skip_upload_apk: true,
+      skip_upload_aab: true,
+      skip_upload_images: true,
+      skip_upload_screenshots: true,
+      skip_upload_changelogs: false
+    )
+  end
+end

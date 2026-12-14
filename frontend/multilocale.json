@@ -1,0 +1,7 @@
+{
+  "projectId": "5df3ee4ffcb6a52199749316",
+  "format": "json",
+  "extension": "json",
+  "paths": ["src/i18n/locales/%lang%.json"],
+  "nested": true
+}

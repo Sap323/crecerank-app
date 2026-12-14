@@ -1,0 +1,8 @@
+{
+  "name": "crecerank",
+  "private": true,
+  "scripts": {
+    "coverage": "node scripts/run-coverage.mjs",
+    "prepare": "git config core.hooksPath .githooks"
+  }
+}

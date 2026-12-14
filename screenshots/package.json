@@ -1,0 +1,15 @@
+{
+  "name": "crecerank-screenshots",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Frame uploaded app screenshots for App Store listings with localized titles",
+  "scripts": {
+    "generate": "node scripts/generate.js",
+    "export:fastlane": "node scripts/export-fastlane.js",
+    "postinstall": "playwright install chromium"
+  },
+  "dependencies": {
+    "playwright": "^1.52.0"
+  }
+}

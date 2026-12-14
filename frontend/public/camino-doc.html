@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<title>Editor</title>
+<style>
+  body { margin: 0; background: #f4f5f3; color: #111; font-family: Georgia, "Iowan Old Style", Palatino, serif; }
+  header { position: sticky; top: 0; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 28px; background: #fff; border-bottom: 1px solid rgba(0,0,0,.08); font-family: Onest, Inter, ui-sans-serif, system-ui, sans-serif; }
+  h1 { margin: 0; font-size: 15px; font-weight: 700; min-width: 0; }
+  button { height: 40px; padding: 0 16px; border: 0; border-radius: 999px; background: #2afeb7; color: #023635; font: inherit; font-size: 14px; font-weight: 800; cursor: pointer; white-space: nowrap; flex: none; }
+  main { max-width: 760px; margin: 0 auto; padding: 36px 28px 80px; }
+  textarea { width: 100%; min-height: calc(100vh - 160px); border: 0; resize: none; background: transparent; font: inherit; font-size: 18px; line-height: 1.6; color: inherit; }
+  textarea:focus { outline: none; }
+</style>
+</head>
+<body>
+<header><h1 id="title">Artículo</h1><button type="button" id="save">Guardar y cerrar</button></header>
+<main><textarea id="body" aria-label="Artículo"></textarea></main>
+<script>
+  const key = new URLSearchParams(location.search).get('k') || ''
+  let data = { index: 0, title: 'Artículo', value: '' }
+  try { data = JSON.parse(localStorage.getItem(key) || '') || data } catch (e) {}
+  document.getElementById('title').textContent = data.title || 'Artículo'
+  document.title = data.title || 'Artículo'
+  const area = document.getElementById('body')
+  area.value = data.value || ''
+  document.getElementById('save').onclick = () => {
+    const msg = { type: 'camino-doc', index: data.index, value: area.value }
+    try { new BroadcastChannel('camino-doc').postMessage(msg) } catch (e) {}
+    if (window.opener) window.opener.postMessage(msg, location.origin)
+    localStorage.removeItem(key)
+    window.close()
+  }
+</script>
+</body>
+</html>

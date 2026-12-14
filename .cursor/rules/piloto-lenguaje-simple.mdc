@@ -1,0 +1,15 @@
+---
+description: Lenguaje simple en recomendaciones del piloto automático / GEO
+alwaysApply: true
+---
+
+# Lenguaje simple en el piloto
+
+Todo texto de recomendaciones del piloto automático, auditorías GEO y mails al cliente va **sin jerga técnica ni abreviaturas**.
+
+- Correcto: medir las visitas del sitio, registrar el sitio en el buscador de Microsoft, conectar las visitas a CreceRank
+- Incorrecto: GA4, GSC, Bing Webmaster Tools, msvalidate.01, BingSiteAuth.xml, DNS, schema, JSON-LD, TTFB, llms.txt (en copy al cliente)
+
+Si la acción la debe hacer el cliente (`owner_only`), el texto incluye **qué es**, **por qué importa** y **cómo hacerlo** en pasos claros, más la nota de que el piloto no puede aplicarlo.
+
+Usa **tú**, no **vos** (regla de tuteo de CreceRank).

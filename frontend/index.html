@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <script>
+      try {
+        if (localStorage.getItem('crecerank-theme') === 'dark') {
+          document.documentElement.classList.add('dark')
+        }
+      } catch (e) {}
+    </script>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/logo-mark.png" />
+    <link rel="apple-touch-icon" href="/logo-mark.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#2AFEB7" />
+    <meta
+      name="description"
+      content="Aumentá la visibilidad de tu marca en IA. Trackea cómo aparecés en ChatGPT, Google AI Overview y Gemini."
+    />
+    <title>Crecerank | Aumenta la visibilidad IA de tu marca</title>
+    <!-- Open Graph / WhatsApp / Facebook / LinkedIn (og:image debe ser URL absoluta) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="CreceRank" />
+    <meta property="og:title" content="Crecerank | Aumenta la visibilidad IA de tu marca" />
+    <meta
+      property="og:description"
+      content="Aumentá la visibilidad de tu marca en IA. Trackea cómo aparecés en ChatGPT, Google AI Overview y Gemini."
+    />
+    <meta property="og:url" content="https://app.crecerank.com/" />
+    <meta property="og:image" content="https://app.crecerank.com/og-image.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1024" />
+    <meta property="og:image:height" content="537" />
+    <meta property="og:image:alt" content="CreceRank — Aumentá la visibilidad de tu marca en IA" />
+    <meta property="og:locale" content="es_UY" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Crecerank | Aumenta la visibilidad IA de tu marca" />
+    <meta
+      name="twitter:description"
+      content="Aumentá la visibilidad de tu marca en IA. Trackea cómo aparecés en ChatGPT, Google AI Overview y Gemini."
+    />
+    <meta name="twitter:image" content="https://app.crecerank.com/og-image.jpg" />
+    <meta name="apple-itunes-app" content="app-id=6771900069" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "CreceRank",
+        "alternateName": "Crecerank | SEO para IA",
+        "operatingSystem": "iOS",
+        "applicationCategory": "BusinessApplication",
+        "description": "Monitorea la visibilidad de tu marca en motores de IA como ChatGPT, Google AI Overview y Gemini.",
+        "url": "https://crecerank.com",
+        "downloadUrl": "https://apps.apple.com/app/id6771900069",
+        "installUrl": "https://apps.apple.com/app/id6771900069",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "author": {
+          "@type": "Organization",
+          "name": "CreceRank",
+          "url": "https://crecerank.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "CreceRank",
+          "url": "https://crecerank.com"
+        }
+      }
+    </script>
+    <!-- WebMCP: parche antes de React para Model Context Tool Inspector -->
+    <script src="/webmcp-inspector-compat.js"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/webmcp/preload.js"></script>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

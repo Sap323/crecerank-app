@@ -1,0 +1,70 @@
+# Entorno local (no subir secretos; el patrón .env ignora el archivo en cualquier carpeta, p. ej. frontend/.env)
+.env
+.env.local
+.env.*.local
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Zips viejos de la extensión ChatGPT (el servidor los genera desde la carpeta fuente)
+frontend/public/chatgpt-ad-capture.zip
+chrome-extension/chatgpt-ad-capture.zip
+CreceRank-ChatGPT-ads-extension.zip
+
+# Frontend / Node
+node_modules/
+frontend/dist/
+frontend/coverage/
+frontend/playwright-report/
+frontend/test-results/
+frontend/e2e-gallery/
+screenshots/node_modules/
+
+# Previews locales (scripts/preview_scan_ready_email.py)
+tmp/
+
+# Admin testing: análisis bulk guardados en disco (no versionar corridas)
+data/admin_bulk_prompt_jobs/*.json
+data/admin_repeat_prompt_jobs/*.json
+data/admin_brand_overlap_jobs/*.json
+data/admin_es_en_experiment_jobs/*.json
+data/admin_es_en_experiment_jobs/**/*
+
+# fastlane (metadata + App Store screenshots sí se versionan)
+fastlane/**/report.xml
+fastlane/**/Preview.html
+fastlane/**/*.p8
+fastlane/**/AuthKey_*.json
+
+# React Native iOS / macOS / Android (artefactos locales)
+native/ios/Pods/
+native/ios/build/
+native/ios/.xcode.env.local
+native/ios/**/xcuserdata/
+native/ios/vendor/
+native/macos/build/
+native/macos/.xcode.env.local
+native/macos/**/xcuserdata/
+native/vendor/
+native/android/.gradle/
+native/android/build/
+native/android/app/build/
+native/android/app/.cxx/
+native/android/local.properties
+native/android/keystore.properties
+native/android/keystores/
+native/android/**/*.jks
+native/android/**/*.keystore
+!native/android/app/debug.keystore
+
+# OS / IDE
+.DS_Store
+.idea/
+*.swp
+native/android/app/debug.keystore

@@ -1,0 +1,313 @@
+{
+  "completed_at": "2026-08-15T09:18:52.674373Z",
+  "elapsed_seconds": 33.599,
+  "http_status": 200,
+  "prompt": "¿Qué tarjeta de crédito sin anualidad me conviene solicitar en México?",
+  "prompt_index": 9,
+  "request": {
+    "country": "MX",
+    "include": {
+      "ads": true
+    },
+    "prompt": "¿Qué tarjeta de crédito sin anualidad me conviene solicitar en México?"
+  },
+  "response_headers": {
+    "access-control-allow-credentials": "true",
+    "access-control-allow-headers": "DNT,X-CustomHeader,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Authorization",
+    "access-control-allow-methods": "GET, POST, PUT, DELETE, OPTIONS",
+    "access-control-allow-origin": "*",
+    "access-control-max-age": "1728000",
+    "connection": "keep-alive",
+    "content-length": "14819",
+    "content-type": "application/json; charset=utf-8",
+    "date": "Sat, 15 Aug 2026 09:18:52 GMT",
+    "etag": "W/\"39e3-u5XYy2ug+dMKVNSPbB6DV/ORqik\"",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "x-concurrency-current": "4",
+    "x-concurrency-limit": "20",
+    "x-concurrency-remaining": "16",
+    "x-credits-charged": "9",
+    "x-credits-remaining": "236474",
+    "x-latency-ms": "33143",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "999",
+    "x-request-id": "a5a369c7-866f-4cd0-8715-b2b1f2f22141"
+  },
+  "response_json": {
+    "result": {
+      "ads": [],
+      "citationPills": [
+        {
+          "citationPillId": 0,
+          "domain": "banregio.com",
+          "label": "Banregio",
+          "position": 1,
+          "type": "groupedWebpage",
+          "url": "https://www.banregio.com/personas/tarjetas/mas.php/clasica.php?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 1,
+          "domain": "santander.com.mx",
+          "label": "Solicita tu tarjeta de crédito LikeU sin anualidad | Santander",
+          "position": 2,
+          "type": "groupedWebpage",
+          "url": "https://www.santander.com.mx/personas/credito-y-financiamiento/tarjetas-de-credito/likeu?%243p=a_twitter&_branch_match_id=1476558293371985012&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXLy4tSC3KzS%2FLzNFLLCjQy8nMy9YvLS409nW3MDTJS7JXNTIxLrBNjC8pzywpSS1SqytKTUstKsrMS49PKsovL04tsnXOKMrPTQUAbyIGpFEAAAA%3D&utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 2,
+          "domain": "hsbc.com.mx",
+          "label": "Tarjeta de crédito sin anualidad | HSBC México",
+          "position": 3,
+          "type": "groupedWebpage",
+          "url": "https://www.hsbc.com.mx/tarjetas-de-credito/productos/zero/?cid=AFF_HBMX_CCC_ZRO_000&utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 2,
+          "description": "¡TE ALIVIAMOS! TRÁETE LA DEUDA DE TUS OTRAS TARJETAS DE CRÉDITO  Image  Paga tu deuda hasta en 48 meses, con una tasa de interés fija anual^{(4)}. Solicita tu tarjeta y transfiere tu deuda desde tu ce...",
+          "domain": "hsbc.com.mx",
+          "label": "Solicitar TDC en línea",
+          "position": 13,
+          "type": "searchResult",
+          "url": "https://www.hsbc.com.mx/tarjetas-de-credito/solicitar-tarjeta-de-credito/?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 3,
+          "domain": "hsbc.com.mx",
+          "label": "Comparador de Tarjetas de Crédito",
+          "position": 5,
+          "type": "groupedWebpage",
+          "url": "https://www.hsbc.com.mx/tarjetas-de-credito/comparador-de-tarjetas-de-credito/zero/?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 4,
+          "domain": "santander.com.mx",
+          "label": "Tarjeta de crédito básica - Sin anualidad de por vida | Santander",
+          "position": 6,
+          "type": "groupedWebpage",
+          "url": "https://www.santander.com.mx/personas/credito-y-financiamiento/tarjetas-de-credito/basica?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 5,
+          "domain": "banxico.org.mx",
+          "label": "Comparativos de Tarjetas de Crédito",
+          "position": 7,
+          "type": "groupedWebpage",
+          "url": "https://www.banxico.org.mx/tarjetascat/TarjetasEntrada.jsp?utm_source=chatgpt.com"
+        }
+      ],
+      "entities": [],
+      "map": [],
+      "model": "gpt-5-6",
+      "sources": [
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Banregio",
+          "position": 1,
+          "url": "https://www.banregio.com/personas/tarjetas/mas.php/clasica.php?utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Solicita tu tarjeta de crédito LikeU sin anualidad | Santander",
+          "position": 2,
+          "url": "https://www.santander.com.mx/personas/credito-y-financiamiento/tarjetas-de-credito/likeu?%243p=a_twitter&_branch_match_id=1476558293371985012&_branch_referrer=H4sIAAAAAAAAA8soKSkottLXLy4tSC3KzS%2FLzNFLLCjQy8nMy9YvLS409nW3MDTJS7JXNTIxLrBNjC8pzywpSS1SqytKTUstKsrMS49PKsovL04tsnXOKMrPTQUAbyIGpFEAAAA%3D&utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Tarjeta de crédito sin anualidad | HSBC México",
+          "position": 3,
+          "url": "https://www.hsbc.com.mx/tarjetas-de-credito/productos/zero/?cid=AFF_HBMX_CCC_ZRO_000&utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Solicitar TDC en línea",
+          "position": 4,
+          "url": "https://www.hsbc.com.mx/tarjetas-de-credito/solicitar-tarjeta-de-credito/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Comparador de Tarjetas de Crédito",
+          "position": 5,
+          "url": "https://www.hsbc.com.mx/tarjetas-de-credito/comparador-de-tarjetas-de-credito/zero/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Tarjeta de crédito básica - Sin anualidad de por vida | Santander",
+          "position": 6,
+          "url": "https://www.santander.com.mx/personas/credito-y-financiamiento/tarjetas-de-credito/basica?utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Comparativos de Tarjetas de Crédito",
+          "position": 7,
+          "url": "https://www.banxico.org.mx/tarjetascat/TarjetasEntrada.jsp?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Jul 20, 2026",
+          "description": "¿HAS RECHAZADO UNA TARJETA DE CRÉDITO POR LA ANUALIDAD? QUÉ OFRECEN BANCOS, SOFIPOS Y CÓMO ELEGIR  Las preguntas que te deberías hacer al contratar una tarjeta de crédito con anualidad es que benefic...",
+          "footnote": true,
+          "label": "¿Has rechazado una tarjeta de crédito por la anualidad? Qué ofrecen bancos, Sofipos y cómo elegir",
+          "position": 8,
+          "url": "https://www.eleconomista.com.mx/finanzaspersonales/conviene-pagar-anualidad-tarjeta-credito-20260720-824118.html?utm_source=chatgpt.com"
+        },
+        {
+          "description": "TARJETA Básica  TODAS TUS NECESIDADES BÁSICAS EN UNA TARJETA.  Aplica aquí  Image: tarjeta básica banregio  SIN ANUALIDAD  COMO TODAS NUESTRAS TARJETAS DE CRÉDITO.  REALIZA COMPRAS MÁS SEGURAS  Y AUT...",
+          "footnote": true,
+          "label": "Banregio",
+          "position": 9,
+          "url": "https://www.banregio.com/personas/tarjetas/mas.php/tarjetabasica.php?utm_source=chatgpt.com"
+        },
+        {
+          "description": "TARJETA Platinum  UNA TARJETA QUE TE DISTINGUE.  Aplica aquí  Image: tarjeta platinum banregio  Image: Tarjeta Platinum Banregio  SIN ANUALIDAD  COMO TODAS NUESTRAS TARJETAS DE CRÉDITO.  ¡TÚ DECIDES!...",
+          "footnote": true,
+          "label": "Banregio",
+          "position": 10,
+          "url": "https://www.banregio.com/personas/tarjetas/mas.php/platinum.php?utm_source=chatgpt.com"
+        },
+        {
+          "description": "DESCUBRE LA TARJETA PERFECTA PARA TI  COMPARA TASAS DE INTERÉS, BENEFICIOS Y RECOMPENSAS.  SOLICITA TU TARJETA EN LÍNEA.  Comparando productos (1, 2)  Agregar tarjeta  SELECCIONAR UNA TARJETA A COMPA...",
+          "footnote": true,
+          "label": "Comparador de Tarjetas de Crédito",
+          "position": 11,
+          "url": "https://www.hsbc.com.mx/tarjetas-de-credito/comparador-de-tarjetas-de-credito/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "DESCUBRE LA TARJETA PERFECTA PARA TI  COMPARA TASAS DE INTERÉS, BENEFICIOS Y RECOMPENSAS.  SOLICITA TU TARJETA EN LÍNEA.  Comparando productos (1, 2)  Quitar tarjeta  TARJETA DE CRÉDITO HSBC ZERO  Qu...",
+          "footnote": true,
+          "label": "Comparador de Tarjetas de Crédito",
+          "position": 12,
+          "url": "https://www.hsbc.com.mx/tarjetas-de-credito/comparador-de-tarjetas-de-credito.zero.air.2now/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "¡TE ALIVIAMOS! TRÁETE LA DEUDA DE TUS OTRAS TARJETAS DE CRÉDITO  Image  Paga tu deuda hasta en 48 meses, con una tasa de interés fija anual^{(4)}. Solicita tu tarjeta y transfiere tu deuda desde tu ce...",
+          "footnote": true,
+          "label": "Solicitar TDC en línea",
+          "position": 13,
+          "url": "https://www.hsbc.com.mx/tarjetas-de-credito/solicitar-tarjeta-de-credito/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "May 10, 2026 — En el rubro de las Tarjetas Clásicas, la que tiene el CAT más bajo es: Banorte Fácil de Banorte, con un CAT sin IVA de 18.1%; en tanto el CAT ...Read more",
+          "footnote": true,
+          "label": "Tarjetas de crédito, conoce el top 5 con el CAT más alto y ...",
+          "position": 14,
+          "url": "https://www.condusef.gob.mx/?idc=698&idcat=1&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "description": "Mar 1, 2018 — 1. Santander Zero (Santander) de anualidad al usarla. Programa de acumulación de puntos y recompensas. Características: CAT Promedio 10.8% ...",
+          "footnote": true,
+          "label": "Tarjetas para universitarios - Revista Proteja su Dinero",
+          "position": 15,
+          "url": "https://revista.condusef.gob.mx/usuario-inteligente/ponlo-en-la-balanza/2018/03/tarjetas-para-universitarios/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Feb 1, 2022 — Más allá de los beneficios adicionales de las tarjetas de crédito como: puntos por compras, millas de viaje en avión y cashback, incluye dentro ...",
+          "footnote": true,
+          "label": "¿Qué seguros incluye tu tarjeta de crédito?",
+          "position": 16,
+          "url": "https://revista.condusef.gob.mx/seguros/2022/02/que-seguros-incluye-tu-tarjeta-de-credito/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Asimismo, el Costo Anual Total (CAT) más alto sin IVA es para la tarjeta de crédito BanCoppel con 85.7%, seguida del producto Afirme Clásica con 66.4% y ...Read more",
+          "footnote": true,
+          "label": "Conoce las comisiones de la Tarjeta de Crédito Clásicas",
+          "position": 17,
+          "url": "https://www.condusef.gob.mx/?idc=642&idcat=1&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "description": "Respecto al sector de SOFOMES, E.R., Tarjetas Banamex obtuvo calificación de 10.0, Santander Consumo 9.4 y SOFOM Inbursa (Sociedad Financiera Inbursa) 7.7. Es ...Read more",
+          "footnote": true,
+          "label": "Resultados de la Evaluación del Producto Tarjeta de Crédito",
+          "position": 18,
+          "url": "https://www.condusef.gob.mx/?idc=426&idcat=1&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "description": "Por institución bancaria, del total de las cuentas de nómina el 40% corresponde a Banco Santander cuya calificación en Condusef fue de 9.48; le sigue en lo que ...Read more",
+          "footnote": true,
+          "label": "Cuentas de nómina, de los productos mejor evaluados ...",
+          "position": 19,
+          "url": "https://www.condusef.gob.mx/?idc=795&idcat=1&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "description": "Así, toda persona que necesita contratar un crédito debe ante todo buscar, analizar y seleccionar el CAT que resulte ser el más bajo, de acuerdo al tipo de ...Read more",
+          "footnote": true,
+          "label": "Al contratar un crédito te puedes ahorrar mucho dinero",
+          "position": 20,
+          "url": "https://www.condusef.gob.mx/?idc=921&idcat=1&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "description": "Antes de decidir, compara qué crédito es el que más te conviene. Verifica para ello el pago total, el costo anual total (CAT), la tasa de interés, las ...Read more",
+          "footnote": true,
+          "label": "Presenta Condusef simulador de Crédito Personal y de ...",
+          "position": 21,
+          "url": "https://www.condusef.gob.mx/?idc=673&idcat=1&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "description": "La Tarjeta Clásica que tiene el CAT más bajo es: Banorte Fácil de Banorte IXE, la cual tiene un CAT sin IVA de 18.1%; en tanto el CAT más alto lo tiene ...Read more",
+          "footnote": true,
+          "label": "En este Buen Fin, compara el CAT de tu tarjeta de crédito",
+          "position": 22,
+          "url": "https://www.condusef.gob.mx/?idc=773&idcat=1&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "description": "Simulador o Herramienta financiera desarrollada para que los usuarios conozcan los rendimientos otorgados en Pagar s con Rendimiento Liquidable al ...",
+          "footnote": true,
+          "label": ":::: CONDUSEF | Calculadora de Ahorro e Inversión ::::",
+          "position": 23,
+          "url": "https://simulador.condusef.gob.mx/condusefahorro/datos_ppa.php?o=p1&utm_source=chatgpt.com"
+        },
+        {
+          "description": "Tarjeta de Crédito, Otras instituciones tuvieron calificaciones reprobatorias en la primera revisión, como Afirme con 5.1, Banorte con 2.8, y Sofom Inbursa con ...",
+          "footnote": true,
+          "label": "10 de las 15 instituciones evaluadas obtuvieron ...",
+          "position": 24,
+          "url": "https://www.condusef.gob.mx/?idc=1868&idcat=1&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "description": "Aug 27, 2012 — Elegir el crédito que mejor se adecúe a tus necesidades no es tan complicado, la clave está en hacerse las preguntas adecuadas.Read more",
+          "footnote": true,
+          "label": "¿Cuál tarjeta me conviene? - Revista Proteja su Dinero",
+          "position": 25,
+          "url": "https://revista.condusef.gob.mx/credito/tarjeta/2012/08/cual-tarjeta-me-conviene/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "El Costo Anual Total Promedio sin IVA más alto, lo registran BBVA (106.6%) y Banco Famsa (101.8%). El más bajo es el de la tarjeta de Afirme (54.0%) y ...Read more",
+          "footnote": true,
+          "label": "Antes de contratar, conoce las comisiones de tu tarjeta ...",
+          "position": 26,
+          "url": "https://www.condusef.gob.mx/index.php?idc=1220&idcat=1&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "description": "Los cuadros comparativos se actualizan mensualmente a excepción de Crédito Hipotecario que se actualiza trimestralmente, Préstamos en cuentas de nómina que se ...Read more",
+          "footnote": true,
+          "label": "Comparativos de crédito hipotecario",
+          "position": 27,
+          "url": "https://www.condusef.gob.mx/comparativos/comparativos.php?h=1&idc=1&im=bancos.jpg&utm_source=chatgpt.com"
+        },
+        {
+          "description": "¿Cuál es el CAT más bajo? ¿Con quién pagas menos al final del crédito? ¿Cuál es el crédito más barato si financias el seguro? ¡Lo nuevo...! Conoce la ...Read more",
+          "footnote": true,
+          "label": "CONDUSEF | Simulador de Crédito Automotriz",
+          "position": 28,
+          "url": "https://phpapps.condusef.gob.mx/condusefautomotriz/index.php?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Si tienes una Micro, Pequeña o Mediana empresa, y por la situación económica requieres de un crédito, te recomendamos analizar los siguientes ...Read more",
+          "footnote": true,
+          "label": "¿Quieres un crédito para tu MIPyME?",
+          "position": 29,
+          "url": "https://www.condusef.gob.mx/index.php/index.php?idc=1996&idcat=&p=contenido&utm_source=chatgpt.com"
+        }
+      ],
+      "text": "Sí. Si buscas una tarjeta de crédito en México sin anualidad, yo pondría estas opciones en el radar actualmente:\nTarjetaAnualidadLo interesanteOjo conBanregio Clásica$00.75% de recompensas en compras; puedes mejorar la tasa por buen comportamientoEl CAT sigue siendo elevado si financias saldoSantander LikeU$0Cashback/recompensas y contratación digitalConviene especialmente si tus gastos encajan con sus categorías de cashbackHSBC Zero$0 si cumples condiciónSin anualidad, sin comisión por disposición de efectivo y beneficios/promociones HSBCDebes hacer al menos $300 de compras al mes para exentar la comisión de administraciónSantander Básica$0Requisito de ingreso relativamente bajo ($2,000 mensuales)Tiene pocos beneficios/recompensas\nLos datos vigentes de los bancos muestran, por ejemplo, que Banregio Clásica no cobra anualidad y ofrece 0.75% de recompensas; su CAT publicado es 68.2%. Banregio LikeU tampoco cobra anualidad y actualmente publica CAT de 89.1%. Santander MX HSBC Zero tiene CAT de 95.5% y requiere $300 mensuales para exentar la comisión de administración. HSBC México+1\nMi recomendación\nSi vas a pagar el total de tu tarjeta cada mes: me inclinaría por Banregio Clásica si quieres recompensas sencillas y no te interesa estar pendiente de categorías.\nSi quieres cashback: consideraría Santander LikeU.\nSi tienes nómina HSBC o ya eres cliente HSBC: HSBC Zero puede ser bastante atractiva, especialmente porque el requisito de ingreso baja a $5,000 mensuales para clientes de nómina HSBC. HSBC México\nSi es tu primera tarjeta y quieres algo sencillo: la Santander Básica tiene ingreso mínimo publicado de $2,000 mensuales y anualidad de $0. Santander MX\nUn punto importante: “sin anualidad” no significa necesariamente “barata”. Si acostumbras financiar compras, el CAT y la tasa de interés importan muchísimo más que ahorrar unos cientos de pesos de anualidad. Banco de México y CONDUSEF mantienen un comparador oficial de costos de tarjetas. banxico.org.mx\nSi me dices (1) cuánto ganas al mes, (2) cuánto gastas con tarjeta al mes y (3) en qué gastas más —supermercado, gasolina, restaurantes, viajes, compras en línea, etc.—, te puedo decir cuál de estas te conviene más y por qué, incluyendo cuánto podrías recuperar en recompensas."
+    },
+    "success": true
+  },
+  "started_at": "2026-08-15T09:18:19.075719Z"
+}

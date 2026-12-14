@@ -1,0 +1,200 @@
+{
+  "completed_at": "2026-08-15T09:21:21.030012Z",
+  "elapsed_seconds": 33.905,
+  "http_status": 200,
+  "prompt": "Quiero comprar muebles para sala en línea en México, ¿qué tiendas recomiendas?",
+  "prompt_index": 24,
+  "request": {
+    "country": "MX",
+    "include": {
+      "ads": true
+    },
+    "prompt": "Quiero comprar muebles para sala en línea en México, ¿qué tiendas recomiendas?"
+  },
+  "response_headers": {
+    "access-control-allow-credentials": "true",
+    "access-control-allow-headers": "DNT,X-CustomHeader,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Authorization",
+    "access-control-allow-methods": "GET, POST, PUT, DELETE, OPTIONS",
+    "access-control-allow-origin": "*",
+    "access-control-max-age": "1728000",
+    "connection": "keep-alive",
+    "content-length": "10985",
+    "content-type": "application/json; charset=utf-8",
+    "date": "Sat, 15 Aug 2026 09:21:21 GMT",
+    "etag": "W/\"2ae9-9KJ0E+is4WTh6p07qMjGcgg8zic\"",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "x-concurrency-current": "4",
+    "x-concurrency-limit": "20",
+    "x-concurrency-remaining": "16",
+    "x-credits-charged": "9",
+    "x-credits-remaining": "236348",
+    "x-latency-ms": "33491",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "999",
+    "x-request-id": "fe0a74fe-18cb-4563-b9c5-55578f50c616"
+  },
+  "response_json": {
+    "result": {
+      "ads": [
+        {
+          "adsResponseIndex": 3,
+          "brand": {
+            "favicon": "data:image/webp;base64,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",
+            "name": "Face Evidence I The Glow Gym",
+            "url": "https://face-evidence.com/"
+          },
+          "cards": [
+            {
+              "body": "Glow Workout facial: esculpe y drena. $950",
+              "image": "https://bzrcdn.openai.com/tessera/0b7128a9b5f652479b834eed16fbb544.webp",
+              "title": "Entrena tu rostro",
+              "url": "https://face-evidence.com/glow-workouts/the-sculpt-2/?utm_source=chatgpt&utm_medium=cpc&utm_campaign=fe_the_sculpt_aug26&utm_content=ad_6a7fbdf708a8819391cda980fcfcfb64&campaign_id=cmpn_6a7fbdf3eaec8199ad5eb60cb2766b37&ad_group_id=adgrp_58e3f77f9d108199a36c9ddc51427a58&oppref=gAAAAABqgC-LJEp0EwyGctY2GTShZZwfzeA5R8BBgjzEX_fAQCi1EkcYRazKBIIcfouV7oOl8y7NiHtulxJqSEJbkBOJt3UL1xRL8lVtZHGtQLAwZ-VwJtAw&olref=gAAAAABqgC-LhI2eHykowyOwjC6CVt1QtKOq88-9j2UPqQnFVcev6lmzYBFUCoFsM7iYEkj_tfFYfJZlwx53l42QmIqkW9cw-S7N_CS1px5zhB3qbubG4ZN3XgzV3bIc9WW9K-ggHmspOn6BES3Dmhxi2H__0imBcQw"
+            }
+          ],
+          "rendered": true,
+          "visibility": "allowed"
+        }
+      ],
+      "citationPills": [
+        {
+          "citationPillId": 0,
+          "domain": "ikea.com",
+          "label": "Salas de estar modernas: Muebles cómodos - IKEA México",
+          "position": 1,
+          "type": "groupedWebpage",
+          "url": "https://www.ikea.com/mx/es/rooms/living-room/?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 1,
+          "domain": "dico.com.mx",
+          "label": "Salas | Muebles Dico | Oriente",
+          "position": 2,
+          "type": "groupedWebpage",
+          "url": "https://www.dico.com.mx/oriente/salas.html?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 1,
+          "description": "* Dico * Todomuebles * Expo Colchones & Salas  * (55) 5899 7008 Ventas * Sucursales * Estatus de orden  Toggle Nav  *   * Buscar  Buscar  [Input: Busca aquí por toda la tienda...]  Buscar  * Comparar...",
+          "domain": "dico.com.mx",
+          "label": "Salas | Muebles Dico | Oriente",
+          "position": 9,
+          "type": "searchResult",
+          "url": "https://www.dico.com.mx/oriente/sala.html?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 2,
+          "domain": "dico.com.mx",
+          "label": "Salas | Muebles Dico | Oriente",
+          "position": 2,
+          "type": "groupedWebpage",
+          "url": "https://www.dico.com.mx/oriente/salas.html?utm_source=chatgpt.com"
+        }
+      ],
+      "entities": [],
+      "map": [],
+      "model": "gpt-5-6",
+      "sources": [
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Salas de estar modernas: Muebles cómodos - IKEA México",
+          "position": 1,
+          "url": "https://www.ikea.com/mx/es/rooms/living-room/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Salas | Muebles Dico | Oriente",
+          "position": 2,
+          "url": "https://www.dico.com.mx/oriente/salas.html?utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Salas | Muebles Dico | Oriente",
+          "position": 3,
+          "url": "https://www.dico.com.mx/oriente/sala.html?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "May 09, 2026",
+          "description": "LAS MEJORES TIENDAS DEPARTAMENTALES EN LÍNEA EN MÉXICO  9 mayo, 2026  Una tienda departamental es un establecimiento comercial que ofrece una amplia variedad de productos y servicios bajo un mismo te...",
+          "footnote": true,
+          "label": "Las mejores tiendas departamentales en línea en México - Rastrear Pedido",
+          "position": 4,
+          "url": "https://rastrearpedido.com.mx/blog/mejores-tiendas-departamentales-mexico/?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Nov 13, 2025",
+          "description": "Actualizado el 13 de Noviembre de 2025  20 TIENDAS DE MUEBLES EN MÉXICO: EN LÍNEA Y TIENDAS FÍSICAS CERCA DE TI  ÍNDICE DE CONTENIDOS  * 1. Resumen: tiendas de muebles en México * 2. Tipos de tiendas...",
+          "footnote": true,
+          "label": "20 tiendas de muebles en México: catálogos en línea y tiendas físicas cerca de ti",
+          "position": 5,
+          "url": "https://marketb2b.mx/Portal/ComoVender/522/20-tiendas-de-muebles-en-Mexico%3A-en-linea-y-tiendas-fisicas-cerca-de-ti?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Nov 13, 2025",
+          "description": "Image: Mujer joven en gran sañon de exhibición de una tienda de muebles  Actualizado el 13 de Noviembre de 2025  20 TIENDAS DE MUEBLES EN MÉXICO: EN LÍNEA Y TIENDAS FÍSICAS CERCA DE TI  ÍNDICE DE CON...",
+          "footnote": true,
+          "label": "20 tiendas de muebles en México: catálogos en línea y tiendas físicas cerca de ti",
+          "position": 6,
+          "url": "https://marketb2b.mx/Portal/ComoVender/522/20-tiendas-de-muebles-en-mexico?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Aug 13, 2025",
+          "description": "LAS 10 MEJORES TIENDAS DE MUEBLES EN CDMX  Contenidos  Toggle  * Las mejores tiendas de muebles en CDMX * 1- Grand Home San Antonio * 2- InCassa Muebles * 3- La Casa Gris * 4- El Mueble Perfecto * 5-...",
+          "footnote": true,
+          "label": "Las 10 mejores tiendas de muebles en CDMX - Mejor México",
+          "position": 7,
+          "url": "https://www.mejoresmexico.net/tiendas-muebles/?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Jan 25, 2024",
+          "description": "¿EN DÓNDE COMPRAR MUEBLES EN CDMX? 10 LUGARES PARA ENCONTRAR LOS MEJORES  Decora tu casa con estos muebles que te harán sentir en un hogar.  jueves 25 enero 2024  [Input]Share  Copy Link  Escrito por...",
+          "footnote": true,
+          "label": "¿En dónde comprar muebles en CDMX? 10 lugares para encontrar los mejores",
+          "position": 8,
+          "url": "https://www.timeoutmexico.mx/ciudad-de-mexico/shopping/lugares-para-comprar-muebles-decoracion-en-cdmx?utm_source=chatgpt.com"
+        },
+        {
+          "description": "* Dico * Todomuebles * Expo Colchones & Salas  * (55) 5899 7008 Ventas * Sucursales * Estatus de orden  Toggle Nav  *   * Buscar  Buscar  [Input: Busca aquí por toda la tienda...]  Buscar  * Comparar...",
+          "footnote": true,
+          "label": "Salas | Muebles Dico | Oriente",
+          "position": 9,
+          "url": "https://www.dico.com.mx/oriente/sala.html?utm_source=chatgpt.com"
+        },
+        {
+          "description": "* Dico * Todomuebles * Expo Colchones & Salas  * (55) 5899 7008 Ventas * Sucursales * Estatus de orden   Hacemos fácil comprar desde México: Todos los precios en pesos mexicanos, ya incluyen IVA, baj...",
+          "footnote": true,
+          "label": "Bienvenidos | Muebles Dico USA",
+          "position": 10,
+          "url": "https://www.dico.com.mx/usa?utm_source=chatgpt.com"
+        },
+        {
+          "description": "* Dico * SOFANNI  * (33) 3283 1682 Ventas * Sucursales * Estatus de orden  Toggle Nav  *   * Buscar   Buscar  * Comparar productos  Menú  * Casa Fútbol * Sala * Comedor * Recamara * Dicokids * Colcho...",
+          "footnote": true,
+          "label": "Salas | Muebles Dico | Bajio",
+          "position": 11,
+          "url": "https://bajio.dico.com.mx/bajio/sala.html?utm_source=chatgpt.com"
+        },
+        {
+          "description": "* Dico * Todomuebles * Expo Colchones & Salas  * (55) 5899 7008 Ventas * Sucursales * Estatus de orden  Toggle Nav  *   * Buscar  Buscar  [Input: Busca aquí por toda la tienda...]  Buscar  * Comparar...",
+          "footnote": true,
+          "label": "Muebles Dico",
+          "position": 12,
+          "url": "https://www.dico.com.mx/oriente/home-oriente?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Para comparar cada tienda hemos tenido en cuenta variedad de catálogo, facilidad de compra, relación calidad-precio, información de producto, opciones de entrega, montaje, devoluciones, presencia fís...",
+          "footnote": true,
+          "label": "Muebles - La Tienda Online",
+          "position": 13,
+          "url": "https://www.latiendaonline.net/muebles/?utm_source=chatgpt.com"
+        }
+      ],
+      "text": "Sí. Si buscas muebles para sala en línea en México, estas son las tiendas que yo compararía primero:\n\n\nIKEA México — Muy buena para diseño moderno, espacios pequeños y precios razonables. Tiene sofás, sillones, mesas de centro, muebles de TV y sistemas modulares; además ofrece entrega a domicilio. IKEA\n\n\nMuebles Dico — Gran variedad de salas completas, modulares, sofás cama y reclinables. Su catálogo actual tiene cientos de opciones y algunas con entrega inmediata. Muebles Dico+1\n\n\nTamarindo — La consideraría si buscas algo con una estética más contemporánea y menos de cadena tradicional.\n\n\nLiverpool — Buena opción si quieres comparar muchas marcas y gamas de precio en un solo sitio.\n\n\nWalmart México — Interesante para presupuestos ajustados; actualmente aparecen salas esquineras alrededor de $6,800–$10,000.\n\n\nAmazon México — Útil para comparar modelos económicos y sofás pequeños, aunque aquí revisaría especialmente las medidas, reseñas y política de devolución antes de comprar.\n\n\nMis favoritas según presupuesto\nPresupuesto aprox.Empezaría por$5,000–$10,000Walmart, Amazon, Dico$10,000–$20,000IKEA, Dico, Tamarindo$20,000–$40,000+Liverpool, IKEA, Tamarindo, Dico\nComo referencia, encontré actualmente una sala modular de Dico por unos $8,799, una esquinera de Walmart por $6,799 y un sofá de Tamarindo por $10,200. Muebles Dico\nSi me dices tu presupuesto (por ejemplo, hasta $10 mil, $15 mil o $25 mil), cuántas personas quieres sentar y si prefieres sala en L, sofá + loveseat o modular, puedo buscarte opciones concretas disponibles ahora mismo y compararlas por precio, medidas y estilo."
+    },
+    "success": true
+  },
+  "started_at": "2026-08-15T09:20:47.124657Z"
+}

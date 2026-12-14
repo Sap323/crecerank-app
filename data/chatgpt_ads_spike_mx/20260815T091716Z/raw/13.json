@@ -1,0 +1,574 @@
+{
+  "completed_at": "2026-08-15T09:19:24.133259Z",
+  "elapsed_seconds": 31.456,
+  "http_status": 200,
+  "prompt": "Quiero cotizar un auto nuevo económico en México, ¿qué modelos tienen promociones?",
+  "prompt_index": 13,
+  "request": {
+    "country": "MX",
+    "include": {
+      "ads": true
+    },
+    "prompt": "Quiero cotizar un auto nuevo económico en México, ¿qué modelos tienen promociones?"
+  },
+  "response_headers": {
+    "access-control-allow-credentials": "true",
+    "access-control-allow-headers": "DNT,X-CustomHeader,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Authorization",
+    "access-control-allow-methods": "GET, POST, PUT, DELETE, OPTIONS",
+    "access-control-allow-origin": "*",
+    "access-control-max-age": "1728000",
+    "connection": "keep-alive",
+    "content-length": "30219",
+    "content-type": "application/json; charset=utf-8",
+    "date": "Sat, 15 Aug 2026 09:19:24 GMT",
+    "etag": "W/\"760b-8UZygtjQlYLA1VvjLgwn32Wf8ro\"",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "x-concurrency-current": "4",
+    "x-concurrency-limit": "20",
+    "x-concurrency-remaining": "16",
+    "x-credits-charged": "9",
+    "x-credits-remaining": "236438",
+    "x-latency-ms": "30788",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "999",
+    "x-request-id": "947e3453-e5d7-43ad-98c7-526a4065814b"
+  },
+  "response_json": {
+    "result": {
+      "ads": [
+        {
+          "adsResponseIndex": 0,
+          "brand": {
+            "favicon": "data:image/webp;base64,UklGRj4DAABXRUJQVlA4IDIDAADQFQCdASqAAIAAPlEokUYjoqGhJJcY4HAKCWlu4XPhtFf9N7N/6NXLf678ePyO1g35d+EHzLuef5T2ABofEwlkf8nyifUPsE/yn+wekZ6v/3A9iX9lRkcZpQW9BLZpQW9BKl/DAbvBMSua1TxFdmNqBpC9EQoTtdds+3gi+FmbBYsbdt8Qj9RwpX2c/HybCjNDPcDuECxPHCP4oXCwX3QU91+GeJ9J+pmer6+u+OLKIvkDgVF/gQAA/v+2SwBXuX5oLzoLP0Nm2/CvienQ5X6aGJndYKWkVfdukjIK1sCnbOiZ/jsMBm2cUa0YvemtqH/KAnGk9mgGhpz/PhGr4h15yrx/IRFuSrhSX0PAnXOdbAZPcOvCH/xMD6j2CjRn/Hw6gDe3U5fO6b9l+Nfr9/F37LUP1I/xDQ/8wTsR4Gn44zMVlf5DwiwyJDBW7Akf6XW8rFpNznP+UszVzgNs86jpSgnBcF7zztKeGLc06nl9psfOl1Bp+q2QYWmEcUzLIGEUfWbssvJD9L93TkISNY47ytfIkD7EoZkFabtFM6FkIrknmbk95d44cu8jbNe/+guONTN5wYzCZI/yjSWcu/vKPMF21bjWz/sQlLntDjWNF2Nq58fL0/AKdpkyTafg8M9i6R/0R+d03IfiXL7xcnB4zjr9LU4pLvGnbRqqbfEx8swmz6pL32mTQSqsZq7pSlxeQ3/r6XVSlBqPP9rCvfoVldb7x8RlXfUSQuLRzl8zajNi0TEzsm0GrkcGI75MXirLGRH+c3Pd1TtKDoWm3rJ8p9wRwF10vJLSxCuBwYb8LORXTB//54A0OJ2/cwn4CnP7EBP9e/eay1iH/O+VGZADcQELwVbdodaXlo3gl43Rm1audkYiqtvXDXq+GpIQ+L7U0igSwzMF5zApoFmkb+6zGZ1oKT8QmvFEgBdwf5p4sk17BPE7zjrtwVkWI4KNM6p7NCvPb+T3P5cTvMyP2V+KBaMwhaMrMjKUPdvbV+LjPScsMrL8pUXAuCheH4bEzuoj2RCphbLAd/XaLla9u4GQJSJNqk6Eukd5/kV1AHA1MwYwqVLv7pzWW1xiWzVwAAAAAA==",
+            "name": "Jac Motors MX",
+            "url": "https://www.jac.mx/"
+          },
+          "cards": [
+            {
+              "body": "SUV híbrida conectable",
+              "image": "https://bzrcdn.openai.com/tessera/27c1e46eee8d506a988a716c53a3067c.webp",
+              "title": "JAC 6 PHEV",
+              "url": "https://cat.us.criteo.com/delivery/ckwcaoa.aspx?r=https://hubs.la/Q04jGJ8R0&rs=1-lYoyUM5yRFbkPqr43vE1bfex3vJ6x4bxDARM-Rr1-ac&r_he=-7884121968559608795&cto_oac=-6641661930250207572&cto_ad=3169706&cto_ca=719850&cto_b=12422467&cto_cc=1&cto_co=MX&cto_z=1834262&cat=1&oppref=gAAAAABqgC8Qsc1Bv-NOaVSN_bWeN_F7XvPmWhPjZzSCNn75fSIXV6B1pr_mrMyD3zOjpbPo5PRX7Vbv17DQ91CGSNwX3cnGEGsPREqOF46VaSdOe8xCji8w&olref=gAAAAABqgC8Qo3AwiYNIoLNM0IS_qpmvJFPWloarF4MKf1_KQj8H-AT4BLYpEsOAAW_VoxauDyqzkRtXASoiwWcpjSZq0mARXpSc0S8OQHPoyUVRlE64VaL4ll1ewrfO2GvjUgeUl0XTJGOKozGVX2WRKYP_MJGyNgw"
+            }
+          ],
+          "rendered": true,
+          "visibility": "allowed"
+        },
+        {
+          "adsResponseIndex": 1,
+          "brand": {
+            "favicon": "data:image/webp;base64,UklGRj4DAABXRUJQVlA4IDIDAADQFQCdASqAAIAAPlEokUYjoqGhJJcY4HAKCWlu4XPhtFf9N7N/6NXLf678ePyO1g35d+EHzLuef5T2ABofEwlkf8nyifUPsE/yn+wekZ6v/3A9iX9lRkcZpQW9BLZpQW9BKl/DAbvBMSua1TxFdmNqBpC9EQoTtdds+3gi+FmbBYsbdt8Qj9RwpX2c/HybCjNDPcDuECxPHCP4oXCwX3QU91+GeJ9J+pmer6+u+OLKIvkDgVF/gQAA/v+2SwBXuX5oLzoLP0Nm2/CvienQ5X6aGJndYKWkVfdukjIK1sCnbOiZ/jsMBm2cUa0YvemtqH/KAnGk9mgGhpz/PhGr4h15yrx/IRFuSrhSX0PAnXOdbAZPcOvCH/xMD6j2CjRn/Hw6gDe3U5fO6b9l+Nfr9/F37LUP1I/xDQ/8wTsR4Gn44zMVlf5DwiwyJDBW7Akf6XW8rFpNznP+UszVzgNs86jpSgnBcF7zztKeGLc06nl9psfOl1Bp+q2QYWmEcUzLIGEUfWbssvJD9L93TkISNY47ytfIkD7EoZkFabtFM6FkIrknmbk95d44cu8jbNe/+guONTN5wYzCZI/yjSWcu/vKPMF21bjWz/sQlLntDjWNF2Nq58fL0/AKdpkyTafg8M9i6R/0R+d03IfiXL7xcnB4zjr9LU4pLvGnbRqqbfEx8swmz6pL32mTQSqsZq7pSlxeQ3/r6XVSlBqPP9rCvfoVldb7x8RlXfUSQuLRzl8zajNi0TEzsm0GrkcGI75MXirLGRH+c3Pd1TtKDoWm3rJ8p9wRwF10vJLSxCuBwYb8LORXTB//54A0OJ2/cwn4CnP7EBP9e/eay1iH/O+VGZADcQELwVbdodaXlo3gl43Rm1audkYiqtvXDXq+GpIQ+L7U0igSwzMF5zApoFmkb+6zGZ1oKT8QmvFEgBdwf5p4sk17BPE7zjrtwVkWI4KNM6p7NCvPb+T3P5cTvMyP2V+KBaMwhaMrMjKUPdvbV+LjPScsMrL8pUXAuCheH4bEzuoj2RCphbLAd/XaLla9u4GQJSJNqk6Eukd5/kV1AHA1MwYwqVLv7pzWW1xiWzVwAAAAAA==",
+            "name": "Jac Motors MX",
+            "url": "https://www.jac.mx/"
+          },
+          "cards": [
+            {
+              "body": "SUV híbrida conectable",
+              "image": "https://bzrcdn.openai.com/tessera/27c1e46eee8d506a988a716c53a3067c.webp",
+              "title": "JAC 6 PHEV",
+              "url": "https://cat.us.criteo.com/delivery/ckwcaoa.aspx?r=https://hubs.la/Q04jGJ8R0&rs=1-lYoyUM5yRFbkPqr43vE1bfex3vJ6x4bxDARM-Rr1-ac&r_he=-7884121968559608795&cto_oac=-6641661930250207572&cto_ad=3169706&cto_ca=719850&cto_b=12422467&cto_cc=1&cto_co=MX&cto_z=1834262&cat=1&oppref=gAAAAABqgC8SLK49lbN6tY_NeAmdpC7jEPnwILHIDNUtHxweyfgNEUEg_kbsgoo1aCT_XZAVgKyuIHVqBkxxwjQYD3j5nLDO7O29Msiowje1RpUF0qNCQb0w&olref=gAAAAABqgC8SRPzORzB_E6u15vTjiVvisSlEViDo3BKG4Zk6X3Pr5mAFBnqiNTh5G8FqQf3lTfPbeYIf_DMFnNgkfKD-XnPNgF0bL0EQzSiOCM3FSpVpRlH6iHV6h_YFYOalIWbn3YP_JNsn2ehQVA0Z4X5T76D1bgw"
+            }
+          ],
+          "rendered": true,
+          "visibility": "allowed"
+        },
+        {
+          "adsResponseIndex": 2,
+          "brand": {
+            "favicon": "data:image/webp;base64,UklGRj4DAABXRUJQVlA4IDIDAADQFQCdASqAAIAAPlEokUYjoqGhJJcY4HAKCWlu4XPhtFf9N7N/6NXLf678ePyO1g35d+EHzLuef5T2ABofEwlkf8nyifUPsE/yn+wekZ6v/3A9iX9lRkcZpQW9BLZpQW9BKl/DAbvBMSua1TxFdmNqBpC9EQoTtdds+3gi+FmbBYsbdt8Qj9RwpX2c/HybCjNDPcDuECxPHCP4oXCwX3QU91+GeJ9J+pmer6+u+OLKIvkDgVF/gQAA/v+2SwBXuX5oLzoLP0Nm2/CvienQ5X6aGJndYKWkVfdukjIK1sCnbOiZ/jsMBm2cUa0YvemtqH/KAnGk9mgGhpz/PhGr4h15yrx/IRFuSrhSX0PAnXOdbAZPcOvCH/xMD6j2CjRn/Hw6gDe3U5fO6b9l+Nfr9/F37LUP1I/xDQ/8wTsR4Gn44zMVlf5DwiwyJDBW7Akf6XW8rFpNznP+UszVzgNs86jpSgnBcF7zztKeGLc06nl9psfOl1Bp+q2QYWmEcUzLIGEUfWbssvJD9L93TkISNY47ytfIkD7EoZkFabtFM6FkIrknmbk95d44cu8jbNe/+guONTN5wYzCZI/yjSWcu/vKPMF21bjWz/sQlLntDjWNF2Nq58fL0/AKdpkyTafg8M9i6R/0R+d03IfiXL7xcnB4zjr9LU4pLvGnbRqqbfEx8swmz6pL32mTQSqsZq7pSlxeQ3/r6XVSlBqPP9rCvfoVldb7x8RlXfUSQuLRzl8zajNi0TEzsm0GrkcGI75MXirLGRH+c3Pd1TtKDoWm3rJ8p9wRwF10vJLSxCuBwYb8LORXTB//54A0OJ2/cwn4CnP7EBP9e/eay1iH/O+VGZADcQELwVbdodaXlo3gl43Rm1audkYiqtvXDXq+GpIQ+L7U0igSwzMF5zApoFmkb+6zGZ1oKT8QmvFEgBdwf5p4sk17BPE7zjrtwVkWI4KNM6p7NCvPb+T3P5cTvMyP2V+KBaMwhaMrMjKUPdvbV+LjPScsMrL8pUXAuCheH4bEzuoj2RCphbLAd/XaLla9u4GQJSJNqk6Eukd5/kV1AHA1MwYwqVLv7pzWW1xiWzVwAAAAAA==",
+            "name": "Jac Motors MX",
+            "url": "https://www.jac.mx/"
+          },
+          "cards": [
+            {
+              "body": "SUV híbrida conectable",
+              "image": "https://bzrcdn.openai.com/tessera/27c1e46eee8d506a988a716c53a3067c.webp",
+              "title": "JAC 6 PHEV",
+              "url": "https://cat.us.criteo.com/delivery/ckwcaoa.aspx?r=https://hubs.la/Q04jGJ8R0&rs=1-lYoyUM5yRFbkPqr43vE1bfex3vJ6x4bxDARM-Rr1-ac&r_he=-7884121968559608795&cto_oac=-6641661930250207572&cto_ad=3169706&cto_ca=719850&cto_b=12422467&cto_cc=1&cto_co=MX&cto_z=1834262&cat=1&oppref=gAAAAABqgC8WquvN6pmAwrjNBXNdmWfhP91QhhWMnqTHVmIQnGRX2Rg7aMcMXr1NJ4F4Ia6G6nj2BEY1j2NofrEJT8vZeMbwzb97MUOTiN878i0ipw9ADdsw&olref=gAAAAABqgC8WFsuz1K2gPphKuskA1vJZRhWNwJYcKHajh_Xj7AkmO3gMiAPoG0_o6KO5B54oJBOTwdWj6FKjM-QMQLJZ1btbWexX9gg9ei_s6ccmKCqFrjwk66gbG2LqyeMMhgwrBFCqpJYb4Bn709Khw9ZeG90jkQw"
+            }
+          ],
+          "rendered": true,
+          "visibility": "allowed"
+        }
+      ],
+      "citationPills": [
+        {
+          "citationPillId": 0,
+          "description": "Estrena un KWID 2026 hasta 84 meses con precio desde $208,000 M.N.(1) + 1 año de Seguro Gratis(2) + 0% de CxA(3) solo con Renault Servicios Financieros. Crédito ...Read more",
+          "domain": "renault.com.mx",
+          "label": "Versiones disponibles y precios del Renault Kwid",
+          "position": 1,
+          "type": "groupedWebpage",
+          "url": "https://www.renault.com.mx/autos-particulares/kwid/prices-offers.html?gradeCode=ENS_MDL2P1SERIELIM1&utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 1,
+          "description": "Hecho en México para amplificar tus emociones ... Llévatelo con una mensualidad de $3,999.00 M.N. o un bono de $50,000.00 M.N.. PRECIO ESPECIAL DESDE: *. $245,990.Read more",
+          "domain": "nissan.com.mx",
+          "label": "Nissan March 2026",
+          "position": 2,
+          "type": "groupedWebpage",
+          "url": "https://www.nissan.com.mx/vehiculos/todos/march.html?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 1,
+          "domain": "nissan.com.mx",
+          "label": "Términos y condiciones CREDI NISSAN",
+          "position": 3,
+          "type": "groupedWebpage",
+          "url": "https://www.nissan.com.mx/legales/terminos-y-condiciones/terminos-y-condiciones-credinissan.html?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 2,
+          "description": "Precio especial desde $251,600* con mensualidades desde $2,799* o bono flexible de $35,000*. Vigencia del 01 al 31 de agosto de 2026. Conoce más.",
+          "domain": "hyundai.com.mx",
+          "label": "Promociones Grand i10 | Hyundai ...",
+          "position": 4,
+          "type": "groupedWebpage",
+          "url": "https://www.hyundai.com.mx/promociones/grand-i10?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 3,
+          "description": "Promoción Grand I10 SD con Hyundai Go agosto 2026. Hyundai GRAND i10 Sedán 2026. Desde $264,000 con Mensualidades desde $2,999 o Bono flexible de $40,000 ...",
+          "domain": "hyundai.com.mx",
+          "label": "Promociones Grand i10 Sedán",
+          "position": 5,
+          "type": "groupedWebpage",
+          "url": "https://www.hyundai.com.mx/promociones/grand-i10-sd?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 4,
+          "datePublished": "Jun 15, 2024",
+          "description": "Precio desde $249,000 + Mensualidad desde $2,999. Aplica para los modelos MG 3 2026 (1.5L STD COOL MT).CAT Promedio 32.1% sin IVA. Vig: 08-2026.",
+          "domain": "mgmotor.com.mx",
+          "label": "Redescubre el camino con la tecnología, estilo y potencia de MG",
+          "position": 6,
+          "type": "groupedWebpage",
+          "url": "https://www.mgmotor.com.mx/promociones/mg3?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 5,
+          "description": "Precios y promociones ; $332,800 Precio de Lista ; $332,800 Precio de Contado ; $262,800 Precio Financiado ; $262,800 Precio Leasing ...",
+          "domain": "chevrolet.com.mx",
+          "label": "Precios y ofertas | Auto tipo Sedán Aveo 2026",
+          "position": 7,
+          "type": "groupedWebpage",
+          "url": "https://www.chevrolet.com.mx/autos/aveo-auto-tipo-sedan/precios-y-promociones?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 6,
+          "description": "Estrena un KWID 2026 hasta 84 meses con precio desde $208,000 M.N.(1) + 1 año de Seguro Gratis(2) + 0% de CxA(3) solo con Renault Servicios Financieros. Crédito ...Read more",
+          "domain": "renault.com.mx",
+          "label": "Versiones disponibles y precios del Renault Kwid",
+          "position": 1,
+          "type": "groupedWebpage",
+          "url": "https://www.renault.com.mx/autos-particulares/kwid/prices-offers.html?gradeCode=ENS_MDL2P1SERIELIM1&utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 7,
+          "domain": "nissan.com.mx",
+          "label": "Términos y condiciones CREDI NISSAN",
+          "position": 3,
+          "type": "groupedWebpage",
+          "url": "https://www.nissan.com.mx/legales/terminos-y-condiciones/terminos-y-condiciones-credinissan.html?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 8,
+          "description": "Precio especial desde $251,600* con mensualidades desde $2,799* o bono flexible de $35,000*. Vigencia del 01 al 31 de agosto de 2026. Conoce más.",
+          "domain": "hyundai.com.mx",
+          "label": "Promociones Grand i10 | Hyundai ...",
+          "position": 4,
+          "type": "groupedWebpage",
+          "url": "https://www.hyundai.com.mx/promociones/grand-i10?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 8,
+          "description": "Promoción Grand I10 SD con Hyundai Go agosto 2026. Hyundai GRAND i10 Sedán 2026. Desde $264,000 con Mensualidades desde $2,999 o Bono flexible de $40,000 ...",
+          "domain": "hyundai.com.mx",
+          "label": "Promociones Grand i10 Sedán",
+          "position": 5,
+          "type": "groupedWebpage",
+          "url": "https://www.hyundai.com.mx/promociones/grand-i10-sd?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 9,
+          "description": "Precio especial desde $251,600* con mensualidades desde $2,799* o bono flexible de $35,000*. Vigencia del 01 al 31 de agosto de 2026. Conoce más.",
+          "domain": "hyundai.com.mx",
+          "label": "Promociones Grand i10 | Hyundai ...",
+          "position": 4,
+          "type": "groupedWebpage",
+          "url": "https://www.hyundai.com.mx/promociones/grand-i10?utm_source=chatgpt.com"
+        }
+      ],
+      "entities": [],
+      "map": [],
+      "model": "gpt-5-6",
+      "sources": [
+        {
+          "description": "Estrena un KWID 2026 hasta 84 meses con precio desde $208,000 M.N.(1) + 1 año de Seguro Gratis(2) + 0% de CxA(3) solo con Renault Servicios Financieros. Crédito ...Read more",
+          "footnote": false,
+          "label": "Versiones disponibles y precios del Renault Kwid",
+          "position": 1,
+          "url": "https://www.renault.com.mx/autos-particulares/kwid/prices-offers.html?gradeCode=ENS_MDL2P1SERIELIM1&utm_source=chatgpt.com"
+        },
+        {
+          "description": "Hecho en México para amplificar tus emociones ... Llévatelo con una mensualidad de $3,999.00 M.N. o un bono de $50,000.00 M.N.. PRECIO ESPECIAL DESDE: *. $245,990.Read more",
+          "footnote": false,
+          "label": "Nissan March 2026",
+          "position": 2,
+          "url": "https://www.nissan.com.mx/vehiculos/todos/march.html?utm_source=chatgpt.com"
+        },
+        {
+          "description": "MARCH 2026 en su versión SENSE TM '26, a un plazo de 72 meses y un 37% de enganche. El bono de $50,000.00 M.N. El bono de $60,000.00 M.N. + 0% CXA(3) + tasa de ...",
+          "footnote": false,
+          "label": "Términos y condiciones CREDI NISSAN",
+          "position": 3,
+          "url": "https://www.nissan.com.mx/legales/terminos-y-condiciones/terminos-y-condiciones-credinissan.html?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Precio especial desde $251,600* con mensualidades desde $2,799* o bono flexible de $35,000*. Vigencia del 01 al 31 de agosto de 2026. Conoce más.",
+          "footnote": false,
+          "label": "Promociones Grand i10 | Hyundai ...",
+          "position": 4,
+          "url": "https://www.hyundai.com.mx/promociones/grand-i10?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Promoción Grand I10 SD con Hyundai Go agosto 2026. Hyundai GRAND i10 Sedán 2026. Desde $264,000 con Mensualidades desde $2,999 o Bono flexible de $40,000 ...",
+          "footnote": false,
+          "label": "Promociones Grand i10 Sedán",
+          "position": 5,
+          "url": "https://www.hyundai.com.mx/promociones/grand-i10-sd?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Jun 15, 2024",
+          "description": "Precio desde $249,000 + Mensualidad desde $2,999. Aplica para los modelos MG 3 2026 (1.5L STD COOL MT).CAT Promedio 32.1% sin IVA. Vig: 08-2026.",
+          "footnote": false,
+          "label": "Redescubre el camino con la tecnología, estilo y potencia de MG",
+          "position": 6,
+          "url": "https://www.mgmotor.com.mx/promociones/mg3?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Precios y promociones ; $332,800 Precio de Lista ; $332,800 Precio de Contado ; $262,800 Precio Financiado ; $262,800 Precio Leasing ...",
+          "footnote": false,
+          "label": "Precios y ofertas | Auto tipo Sedán Aveo 2026",
+          "position": 7,
+          "url": "https://www.chevrolet.com.mx/autos/aveo-auto-tipo-sedan/precios-y-promociones?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Jul 15, 2026",
+          "description": "Aunque en este año la venta de autos nuevos está alcanzando cifras récord, no cualquier persona puede darse el lujo de estrenar.",
+          "footnote": true,
+          "label": "Los 12 autos más baratos que puedes comprar en México este 2026",
+          "position": 8,
+          "url": "https://www.motorpasion.com.mx/industria/12-autos-baratos-que-puedes-comprar-mexico-este-2026?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Jul 15, 2026",
+          "description": "Atrévete a cambiar tu forma de manejar. Conoce la gama de vehículos MG en México y conquista las calles con estilo y tecnología de vanguardia.",
+          "footnote": true,
+          "label": "Tecnología y seguridad",
+          "position": 9,
+          "url": "https://www.mgmotor.com.mx/vehiculos/nuevazs?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Jul 15, 2026",
+          "description": "Atrévete a cambiar tu forma de manejar. Conoce la gama de vehículos MG en México y conquista las calles con estilo y tecnología de vanguardia.",
+          "footnote": true,
+          "label": "Redescubre el camino con la tecnología, estilo y potencia de MG",
+          "position": 10,
+          "url": "https://www.mgmotor.com.mx/vehiculos/hsnueva?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "May 15, 2026",
+          "description": "Precio desde $249,000 + Mensualidad desde $2,999. Aplica para los modelos MG 3 2026 (1.5L STD COOL MT).CAT Promedio 32.1% sin IVA. Vig: 08-2026.",
+          "footnote": true,
+          "label": "Redescubre el camino con la tecnología, estilo y potencia de MG | MG Motor México",
+          "position": 11,
+          "url": "https://tlaxcala.mgmotor.com.mx/promociones/mg3?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Aug 15, 2025",
+          "description": "Consulta los precios del Renault Kwid y explora todos los detalles de las versiones disponibles, incluidas funciones, especificaciones y opciones.",
+          "footnote": true,
+          "label": "precios y versiones",
+          "position": 12,
+          "url": "https://www.renault.com.mx/autos-particulares/kwid/prices-offers.html?gradeCode=ENS_MDL2P1SERIELIM4&utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Jun 15, 2025",
+          "description": "Descubre y compara las versiones del Renault Koleos full hybrid E-Tech: precio, tren de potencia, equipos, personalización, accesorios y más.",
+          "footnote": true,
+          "label": "precios y versiones",
+          "position": 13,
+          "url": "https://www.renault.com.mx/hybrids-cars/koleos/prices-offers.html?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Jun 15, 2025",
+          "description": "Conoce el nuevo Renault Koleos full hybrid E-Tech: la nueva generación de SUV familiar con un interior espacioso y 29 sistemas avanzados de asistencia a la...",
+          "footnote": true,
+          "label": "Renault Koleos full hybrid E-Tech",
+          "position": 14,
+          "url": "https://www.renault.com.mx/hybrids-cars/koleos.html?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "May 15, 2025",
+          "description": "El precio especial aplica en todas las versiones de Magnite 2026 exclusivamente en crédito tradicional (El precio especial no aplica a otras promociones).",
+          "footnote": true,
+          "label": "Nissan Magnite 2026",
+          "position": 15,
+          "url": "https://www.nissan.com.mx/vehiculos/todos/magnite.html?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Apr 15, 2025",
+          "description": "Este vehículo cumple con la Norma Oficial Mexicana NOM-194-SE-2021 “Dispositivos de seguridad para vehículos ligeros nuevos. Requisitos y especificaciones”...",
+          "footnote": true,
+          "label": "MG3: Hatchback Compacto con Estilo y Asistencias ADAS",
+          "position": 16,
+          "url": "https://www.mgmotor.com.mx/vehiculos/mg3?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Apr 15, 2025",
+          "description": "Atrévete a cambiar tu forma de manejar. Conoce la gama de vehículos MG en México y conquista las calles con estilo y tecnología de vanguardia.",
+          "footnote": true,
+          "label": "Tecnología y seguridad",
+          "position": 17,
+          "url": "https://www.mgmotor.com.mx/vehiculos/mg5nuevo?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Apr 15, 2025",
+          "description": "Atrévete a cambiar tu forma de manejar. Conoce la gama de vehículos MG en México y conquista las calles con estilo y tecnología de vanguardia.",
+          "footnote": true,
+          "label": "Redescubre el camino con la tecnología, estilo y potencia de MG",
+          "position": 18,
+          "url": "https://www.mgmotor.com.mx/vehiculos/mg4?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Apr 15, 2025",
+          "description": "Atrévete a cambiar tu forma de manejar. Conoce la gama de vehículos MG en México y conquista las calles con estilo y tecnología de vanguardia.",
+          "footnote": true,
+          "label": "Redescubre el camino con la tecnología, estilo y potencia de MG",
+          "position": 19,
+          "url": "https://www.mgmotor.com.mx/vehiculos/mg3ev?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Jun 15, 2024",
+          "description": "Lleva tu KARDIAN 2026 con precio desde $320,000.00(<sup>1</sup>) + 1 año de Seguro ¡GRATIS!(<sup>2</sup>) + tasa preferencial desde 15.99%(<sup>3</sup>) solo con Renault Servicios...",
+          "footnote": true,
+          "label": "precios y versiones",
+          "position": 20,
+          "url": "https://www.renault.com.mx/autos-particulares/renault-kardian/prices-offers.html?gradeCode=ENS_MDL2P1SERIELIM2&utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Jul 15, 2022",
+          "description": "Compra una DUSTER 2026 con tasa desde 9.99%(1) + 1 año de Seguro Gratis(2) ó con precio especial desde $380,000.00 M.N.(3) solo con Renault Servicios...",
+          "footnote": true,
+          "label": "Precio Renault DUSTER México. ¡Estrena hoy mismo! | Renault",
+          "position": 21,
+          "url": "https://www.renault.com.mx/autos-particulares/duster/precios-y-versiones.html?gradeCode=ENS_MDL2P1SERIELIM1&utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Jul 15, 2022",
+          "description": "Compra una OROCH 2026 con precio especial desde $364,900.00 M.N.(1) + 1 año de Seguro ¡GRATIS!(2) ó con tasa 11.99%(3) + 1 año de Seguro ¡GRATIS!(2) solo...",
+          "footnote": true,
+          "label": "OROCH Renault precio | Promociones",
+          "position": 22,
+          "url": "https://www.renault.com.mx/autos-particulares/oroch/precios-y-versiones.html?gradeCode=ENS_MDL2P1SERIELIM1&utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Jul 15, 2022",
+          "description": "Renault KANGOO precio y promociones? Descubre nuestras últimas promociones y estrena tu Renault hoy mismo. ¡Ingresa aquí!",
+          "footnote": true,
+          "label": "Precios y versiones",
+          "position": 23,
+          "url": "https://www.renault.com.mx/vehiculos-utilitarios/kangoo/precios-y-versiones.html?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Dec 15, 2020",
+          "description": "Aprovecha las mejores promociones de MG: financiamiento, bonos y beneficios exclusivos. Descubre nuestras ofertas y estrena tu auto MG hoy mismo.",
+          "footnote": true,
+          "label": "Promociones MG: Bonos, Financiamiento y Ofertas",
+          "position": 24,
+          "url": "https://www.mgmotor.com.mx/promociones?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Oct 15, 2020",
+          "description": "Descubre la gama MG: sedanes, SUVs, híbridos y eléctricos con diseño, potencia y tecnología ADAS. Cotiza y agenda tu prueba de manejo hoy.",
+          "footnote": true,
+          "label": "MG Motor: Autos, SUVs, Híbridos y Eléctricos con ADAS",
+          "position": 25,
+          "url": "https://www.mgmotor.com.mx/?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Nov 15, 2019",
+          "description": "El precio especial aplica en todas las versiones de Versa 2026 exclusivamente en crédito tradicional (El precio especial no aplica a otras promociones).",
+          "footnote": true,
+          "label": "Cotizador",
+          "position": 26,
+          "url": "https://www.nissan.com.mx/comprar-un-nissan/cotizador.html?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Nov 15, 2019",
+          "description": "Prepárate para retar lo establecido a bordo de Nissan Versa 2026, un auto que vuelve a elevar los estándares de seguridad y tecnología en su segmento.",
+          "footnote": true,
+          "label": "Nuevo Nissan Versa 2026",
+          "position": 27,
+          "url": "https://www.nissan.com.mx/vehiculos/todos/versa.html?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Nov 15, 2019",
+          "description": "Descubre el Nuevo Nissan X-Trail 2027, el SUV líder en diseño y tecnología. Experimenta un desempeño superior y conectividad avanzada. ¡Conócelo ahora!",
+          "footnote": true,
+          "label": "Nuevo Nissan X-Trail 2027",
+          "position": 28,
+          "url": "https://www.nissan.com.mx/vehiculos/todos/x-trail.html?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Nov 15, 2019",
+          "description": "Nissan Sentra 2026, el sedán que combina tecnología, diseño y seguridad para aquellos que quieren tomar el control total del camino.",
+          "footnote": true,
+          "label": "Nuevo Nissan Sentra 2026",
+          "position": 29,
+          "url": "https://www.nissan.com.mx/vehiculos/todos/sentra.html?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Nov 15, 2019",
+          "description": "Rines de acero con tapón de 15”. • Pantalla Touch 7” con Apple Carplay & Android Auto. • Sistema de Audio con 2 Bocinas. • Frenado Inteligente de Emergencia...",
+          "footnote": true,
+          "label": "Nuevo Nissan V-Drive 2026",
+          "position": 30,
+          "url": "https://www.nissan.com.mx/vehiculos/todos/v-drive.html?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Aprovecha la oportunidad de estrenar un Nissan hoy mismo, conoce las promociones vigentes para todos los vehículos de nuestra gama.",
+          "footnote": true,
+          "label": "Promociones",
+          "position": 31,
+          "url": "https://www.nissan.com.mx/promociones.html?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Promociones 14/8/2026. March 2026 Nissan March … solo $699 M.N. Y además recibe 10% de descuento. Nissan® vigencia al 30 de abril de 2026. Walmart de $500 MXN. ...",
+          "footnote": true,
+          "label": "Promociones",
+          "position": 32,
+          "url": "https://www.nissan.com.mx/duenos-nissan/cuida-tu-nissan/promociones.html?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Sitio oficial de Nissan México. Conoce la gama de modelos, planes de financiamiento, y la innovación detrás de nuestros autos.",
+          "footnote": true,
+          "label": "Nissan México",
+          "position": 33,
+          "url": "https://www.nissan.com.mx/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Nissan Urvan 2026, sus promociones y. Desde: $552,900 * Consulta los bonos para. Desde: $550,900 * Consulta los bonos para … $785,900 Precio de Contado: $670, ...",
+          "footnote": true,
+          "label": "Nissan Urvan 2026",
+          "position": 34,
+          "url": "https://www.nissan.com.mx/vehiculos/todos/urvan.html?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Y llévatelo con una mensualidad desde $3,899.00 M.N. (1) ó 2 años de seguro gratis (2) + 0% CXA (3) + Bono de $25,000.00 M.N. (4) sólo con CREDI NISSAN®.Read more",
+          "footnote": true,
+          "label": "Términos y condiciones CREDI NISSAN",
+          "position": 35,
+          "url": "https://www.nissan.com.mx/credi-nissan/terminos-y-condiciones-credi-nissan.html?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Nueva Nissan Frontier 2026 | Nissan México Avisos ・ sus promociones y ・ bono de hasta $110,000.00 ・ $501,990 Precio CrediNissan: $401,990* agosto de 2026 ・ ...",
+          "footnote": true,
+          "label": "Nueva Nissan Frontier 2026",
+          "position": 36,
+          "url": "https://www.nissan.com.mx/vehiculos/todos/frontier.html%20.html?dcp=sem-lnz_non-fron-goo-txt_na-h60-inmkt_in_nal-ene21_cpc_na_lnzfrontier&gclid=EAIaIQobChMI3bH3n4jX8AIV45JbCh0AxwXnEAAYASAAEgLd9vD_BwE&gclsrc=aw.ds&utm_source=chatgpt.com"
+        },
+        {
+          "description": "Conoce el precio del nuevo Nissan Kait 2027; compara las versiones y elige el mejor SUV para ti. ¡Encuentra el tuyo!",
+          "footnote": true,
+          "label": "Nissan Kait 2027 – Precios y versiones",
+          "position": 37,
+          "url": "https://www.nissan.com.mx/vehiculos/todos/kait/precios-y-versiones.html?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Jul 3, 2026 — El precio del Hyundai Grand i10 2026 en México comienza desde 286,600 pesos y está disponible tanto en carrocería sedán (con más cajuela) ...",
+          "footnote": true,
+          "label": "Pequeño auto con motor económico y 7 años de garantía ...",
+          "position": 38,
+          "url": "https://www.motorpasion.com.mx/industria/pequeno-auto-motor-economico-7-anos-garantia-mexico-calidad-para-competir-aveo-march?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Estrena un KWID 2026 hasta 84 meses con precio desde $208,000 M.N.(1) + 1 año de Seguro Gratis(2) + 0% de CxA(3) solo con Renault Servicios Financieros. Crédito ...Read more",
+          "footnote": true,
+          "label": "Ofertas y promociones de SUV, coches y furgonetas nuevos",
+          "position": 39,
+          "url": "https://www.renault.com.mx/ofertas.html?utm_source=chatgpt.com"
+        },
+        {
+          "description": "KWID. precio de lista desde $251,500 *. oferta: hasta 84 ... Promoción válida en México, con vigencia del 01 al 31 de agosto 2026 o hasta agotar existencias.Read more",
+          "footnote": true,
+          "label": "precios y versiones del Renault Boreal",
+          "position": 40,
+          "url": "https://www.renault.com.mx/autos-particulares/boreal/prices-offers.html?gradeCode=ENS_MDL2P1SERIELIM1&utm_source=chatgpt.com"
+        },
+        {
+          "description": "KWID. precio de lista desde $251,500 *. oferta: hasta 84 meses con precio desde $202,900 M.N. + 1 año seguro gratis + 0% de CxA. consulta términos y ...Read more",
+          "footnote": true,
+          "label": "Renault KARDIAN",
+          "position": 41,
+          "url": "https://www.renault.com.mx/autos-particulares/renault-kardian.html?utm_source=chatgpt.com"
+        },
+        {
+          "description": "KWID. precio de lista desde $251,500 *. oferta: hasta 84 meses con precio ... Si estás buscando tu próximo automóvil, te recomendamos que conozcas nuestros ...Read more",
+          "footnote": true,
+          "label": "Precios de Renault | Venta de vehículos",
+          "position": 42,
+          "url": "https://www.renault.com.mx/vehiculos.html?utm_source=chatgpt.com"
+        },
+        {
+          "description": "KWID. precio de lista desde $251,500 *. oferta: hasta 84 meses con precio ... Promoción válida en México, con vigencia del 01 al 31 de agosto del 2026 o ...Read more",
+          "footnote": true,
+          "label": "Renault MASTER DIÉSEL | Precios y versiones",
+          "position": 43,
+          "url": "https://www.renault.com.mx/vehiculos-utilitarios/master-diesel/prices-offers.html?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Hyundai GRAND i10 2026 Precio especial desde $251,600* con mensualidades desde $2,799* o bono flexible de hasta $40,000** y tasas desde 9.99%***",
+          "footnote": true,
+          "label": "Promociones",
+          "position": 44,
+          "url": "https://www.hyundai.com.mx/promociones/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "GRAND i10 Hatchback 2026. Precio especial desde $251,600* o bono flexible de $35,000*. ; Hasta 22.90 km/L⁠⁠ ; Motor 1.2 L⁠⁠ ; Hasta 83 hp⁠⁠ ; Resaltar diferencias",
+          "footnote": true,
+          "label": "Grand i10 Hatchback 2026",
+          "position": 45,
+          "url": "https://www.hyundai.com.mx/modelos/grand-i10-hb-2026/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Chevrolet Aveo (40,568) y Kia K3 (34,444). 🥇 Renault Kwid 🥈 Hyundai Grand i10 🥉. Hyundai Grand i10 — equilibrio entre precio y equipamiento",
+          "footnote": true,
+          "label": "En este momento(y con sus promociones aplicadas), estos ...",
+          "position": 46,
+          "url": "https://www.instagram.com/p/DZfJBc5A7iG/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Chevrolet Aveo Hatchback 2026 ・ de $3,000 pesos! Teléfonos: 57 76 29 48 📱 WhatsApp: 55-19-94-02-10 ・ de $3,000 pesos! Km. 5, San Martín ...",
+          "footnote": true,
+          "label": "¡Estrena un Chevrolet Aveo Hatchback 2026 este mes de mayo ...",
+          "position": 47,
+          "url": "https://www.facebook.com/Tecamac.Chevrolet/videos/estrena-un-chevrolet-aveo-hatchback-2026-este-mes-de-mayo-aprovecha-estas-promoc/4300632726844912/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Compra CHEVROLET Aveo 2026 Precio, Versiones, Ficha Técnica y Financiamiento en México · Precio desde · $332,800.00 · Mensualidad · $4,844.10 · Garantía · 60,000 Km | ...",
+          "footnote": true,
+          "label": "Compra CHEVROLET Aveo 2026 Precio, Versiones, Ficha ...",
+          "position": 48,
+          "url": "https://my-car.mx/auto/chevrolet-aveo?utm_source=chatgpt.com"
+        }
+      ],
+      "text": "Sí. Revisé las promociones vigentes en México para agosto de 2026 y hay algunas ofertas bastante interesantes si buscas mantener el precio bajo.\nModeloOferta/promoción actualPrecio promocionalRenault Kwid 2026Precio desde $202,900 + 1 año de seguro gratis + 0% comisión por apertura, con financiamiento$202,900 Renault MéxicoNissan March 2026Mensualidad desde $3,999, 1 año de seguro gratis y 0% comisión de apertura o bono de $50,000$245,990 Nissan+1Hyundai Grand i10 HB 2026Precio especial o bono de hasta $35,000; tasa desde 9.99%$251,600 Hyundai MéxicoHyundai Grand i10 Sedán 2026Precio especial o bono de $40,000; mensualidad desde $2,999$264,000 Hyundai MéxicoMG3 2026Precio desde $249,000 y mensualidad desde $2,999$249,000 MG MotorChevrolet Aveo Sedán 2026Precio financiado publicado de $262,800 frente a $332,800 de lista$262,800 chevroletmexico\nMis 3 candidatos\n🥇 Renault Kwid — si tu prioridad absoluta es pagar lo menos posible. La promoción lo coloca muy por debajo de los demás, aunque hay que considerar que es un auto pequeño y de prestaciones modestas. Renault México\n🥈 Nissan March — probablemente mi opción más equilibrada si quieres un auto económico pero más convencional. El bono de $50,000 es particularmente atractivo, aunque está condicionado al financiamiento. Nissan\n🥉 Hyundai Grand i10 — interesante si valoras consumo, equipamiento y una marca con buena presencia. El precio promocional del hatchback baja a $251,600 y el sedán a $264,000. Hyundai México+1\nOjo: los precios promocionales no son directamente comparables: algunos requieren cierto enganche, plazo, financiamiento o seguro, así que el costo total del crédito puede cambiar mucho. Por ejemplo, el Grand i10 de $251,600 tiene condiciones específicas de financiamiento. Hyundai México\nSi me dices tu presupuesto máximo (por ejemplo $250 mil, $300 mil o $350 mil), cuánto darías de enganche y cuánto quieres pagar al mes, puedo compararte los 5 mejores autos nuevos y calcular qué promoción realmente te conviene."
+    },
+    "success": true
+  },
+  "started_at": "2026-08-15T09:18:52.677604Z"
+}

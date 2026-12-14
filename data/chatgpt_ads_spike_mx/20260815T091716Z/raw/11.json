@@ -1,0 +1,370 @@
+{
+  "completed_at": "2026-08-15T09:18:58.476741Z",
+  "elapsed_seconds": 28.304,
+  "http_status": 200,
+  "prompt": "Necesito un préstamo personal rápido y confiable en México, ¿qué opciones hay?",
+  "prompt_index": 11,
+  "request": {
+    "country": "MX",
+    "include": {
+      "ads": true
+    },
+    "prompt": "Necesito un préstamo personal rápido y confiable en México, ¿qué opciones hay?"
+  },
+  "response_headers": {
+    "access-control-allow-credentials": "true",
+    "access-control-allow-headers": "DNT,X-CustomHeader,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Authorization",
+    "access-control-allow-methods": "GET, POST, PUT, DELETE, OPTIONS",
+    "access-control-allow-origin": "*",
+    "access-control-max-age": "1728000",
+    "connection": "keep-alive",
+    "content-length": "18796",
+    "content-type": "application/json; charset=utf-8",
+    "date": "Sat, 15 Aug 2026 09:18:58 GMT",
+    "etag": "W/\"496c-rhIQZ13d2YXPfVRRWPJTxC9NqDs\"",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "x-concurrency-current": "4",
+    "x-concurrency-limit": "20",
+    "x-concurrency-remaining": "16",
+    "x-credits-charged": "9",
+    "x-credits-remaining": "236456",
+    "x-latency-ms": "27855",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "999",
+    "x-request-id": "3a25d9e3-145f-4179-9618-09c3e598174c"
+  },
+  "response_json": {
+    "result": {
+      "ads": [],
+      "citationPills": [
+        {
+          "citationPillId": 0,
+          "domain": "condusef.gob.mx",
+          "label": "Condusef contenido",
+          "position": 1,
+          "type": "groupedWebpage",
+          "url": "https://www.condusef.gob.mx/?idc=1295&idcat=1&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 0,
+          "datePublished": "Jul 28, 2026",
+          "description": "CARACTERÍSTICAS DEL PRODUCTO  [Button: Cerrar]  [Input]  MULTICOMPARADOR  | Cambiar datos  Ejemplo para un usuario con un monto de $10,000.00, a un plazo de 36 meses, una periodicidad mensual e ingre...",
+          "domain": "phpapps.condusef.gob.mx",
+          "label": "Simulador de Crédito Personal y de Nómina",
+          "position": 7,
+          "type": "searchResult",
+          "url": "https://phpapps.condusef.gob.mx/condusef_personalnomina/comparativo.php?a=8&entrada=1&ingresos=15%2C000&monto=50%2C000&mostrar=2&nomina_url=1&ordenar_por=2&periodicidad=mensual&personal_url=1&plazo=36&utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 1,
+          "domain": "condusef.gob.mx",
+          "label": "Condusef contenido",
+          "position": 3,
+          "type": "groupedWebpage",
+          "url": "https://www.condusef.gob.mx/?idc=1561&idcat=3&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 1,
+          "datePublished": "Apr 24, 2026",
+          "description": "LA CONDUSEF INFORMA A LA POBLACIÓN EN GENERAL SOBRE LA DETECCIÓN DE CASOS DE POSIBLE SUPLANTACIÓN DE IDENTIDAD  · DESCONFÍA DE CRÉDITOS INMEDIATOS QUE SOLICITAN PAGOS ANTICIPADOS BAJO CONCEPTOS COMO...",
+          "domain": "condusef.gob.mx",
+          "label": "Condusef contenido",
+          "position": 11,
+          "type": "searchResult",
+          "url": "https://www.condusef.gob.mx/?idc=2781&idcat=1&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 2,
+          "datePublished": "Jul 29, 2026",
+          "domain": "revista.condusef.gob.mx",
+          "label": "Créditos desde el celular – Revista Proteja su Dinero",
+          "position": 5,
+          "type": "groupedWebpage",
+          "url": "https://revista.condusef.gob.mx/destacados-del-mes/2026/07/creditos-desde-el-celular/?utm_source=chatgpt.com"
+        }
+      ],
+      "entities": [],
+      "map": [],
+      "model": "gpt-5-6",
+      "sources": [
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Condusef contenido",
+          "position": 1,
+          "url": "https://www.condusef.gob.mx/?idc=1295&idcat=1&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Simulador de Crédito Personal y de Nómina",
+          "position": 2,
+          "url": "https://phpapps.condusef.gob.mx/condusef_personalnomina/comparativo.php?a=8&entrada=1&ingresos=15%2C000&monto=50%2C000&mostrar=2&nomina_url=1&ordenar_por=2&periodicidad=mensual&personal_url=1&plazo=36&utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Condusef contenido",
+          "position": 3,
+          "url": "https://www.condusef.gob.mx/?idc=1561&idcat=3&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Condusef contenido",
+          "position": 4,
+          "url": "https://www.condusef.gob.mx/?idc=2781&idcat=1&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Jul 29, 2026",
+          "description": "",
+          "footnote": false,
+          "label": "Créditos desde el celular – Revista Proteja su Dinero",
+          "position": 5,
+          "url": "https://revista.condusef.gob.mx/destacados-del-mes/2026/07/creditos-desde-el-celular/?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Jul 28, 2026",
+          "description": "OBTÉN TU CRÉDITO  ¿NECESITAS DINERO?  Contrata tu crédito de nómina* y recíbelo en ¡automático!  Vigencia de la promoción:  Entra a tu app BBVA  Ingresa a www.bbva.mx  ¡OBTÉN TU CRÉDITO DE NÓMINA EN...",
+          "footnote": true,
+          "label": "Obtén tu crédito | BBVA México",
+          "position": 6,
+          "url": "https://www.bbva.mx/personas/landings/tu-credito-nomina.html?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Jul 28, 2026",
+          "description": "CARACTERÍSTICAS DEL PRODUCTO  [Button: Cerrar]  [Input]  MULTICOMPARADOR  | Cambiar datos  Ejemplo para un usuario con un monto de $10,000.00, a un plazo de 36 meses, una periodicidad mensual e ingre...",
+          "footnote": true,
+          "label": "Simulador de Crédito Personal y de Nómina",
+          "position": 7,
+          "url": "https://phpapps.condusef.gob.mx/condusef_personalnomina/comparativo.php?a=8&entrada=1&ingresos=15%2C000&monto=50%2C000&mostrar=2&nomina_url=1&ordenar_por=2&periodicidad=mensual&personal_url=1&plazo=36&utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Jul 27, 2026",
+          "description": "CARACTERÍSTICAS DEL PRODUCTO  [Button: Cerrar]  [Input]  CRÉDITO PERSONAL  | Cambiar datos  Abusado con ...  ABUSADO CON...  1. Consulta y denuncia las Cláusulas Abusivas 2. La comisión de apertura,...",
+          "footnote": true,
+          "label": "Simulador de Crédito Personal y de Nómina",
+          "position": 8,
+          "url": "https://phpapps.condusef.gob.mx/condusef_personalnomina/comparativo.php?a=4&idix=2&ingresos=25%2C000&monto=100%2C000&nomina_url=0&ordenar_por=4&periodicidad=mensual&personal_url=1&plazo=48&proviene=captura&utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Jul 24, 2026",
+          "description": "CARACTERÍSTICAS DEL PRODUCTO  [Button: Cerrar]  [Input]  MULTICOMPARADOR  | Cambiar datos  Abusado con ...  ABUSADO CON...  1. Consulta y denuncia las Cláusulas Abusivas 2. La comisión de apertura, a...",
+          "footnote": true,
+          "label": "Simulador de Crédito Personal y de Nómina",
+          "position": 9,
+          "url": "https://phpapps.condusef.gob.mx/condusef_personalnomina/comparativo.php?a=2&idix=&ingresos=15%2C000&monto=100%2C000&nomina_url=&nomina_url=0&ordenar_por=2&periodicidad=mensual&personal_url=&personal_url=1&plazo=36&proviene=captura&utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Jul 22, 2026",
+          "description": "CARACTERÍSTICAS DEL PRODUCTO  [Button: Cerrar]  [Input]  MULTICOMPARADOR  | Cambiar datos  Ejemplo para un usuario con un monto de $10,000.00, a un plazo de 36 meses, una periodicidad mensual e ingre...",
+          "footnote": true,
+          "label": "Simulador de Crédito Personal y de Nómina",
+          "position": 10,
+          "url": "https://phpapps.condusef.gob.mx/condusef_personalnomina/comparativo.php?a=8&entrada=1&ingresos=15%2C000&monto=50%2C000&mostrar=2&nomina_url=&ordenar_por=2&periodicidad=mensual&personal_url=&plazo=36&utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Apr 24, 2026",
+          "description": "LA CONDUSEF INFORMA A LA POBLACIÓN EN GENERAL SOBRE LA DETECCIÓN DE CASOS DE POSIBLE SUPLANTACIÓN DE IDENTIDAD  · DESCONFÍA DE CRÉDITOS INMEDIATOS QUE SOLICITAN PAGOS ANTICIPADOS BAJO CONCEPTOS COMO...",
+          "footnote": true,
+          "label": "Condusef contenido",
+          "position": 11,
+          "url": "https://www.condusef.gob.mx/?idc=2781&idcat=1&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "description": "CONDUSEF ALERTA SOBRE OFERTAS DE PRÉSTAMOS EXPRÉS Y FALSAS LLAMADAS DE BANCOS OFRECIENDO DIFERIMIENTOS EN EL PAGO DE TUS CRÉDITOS  ·SE ADVIERTE SOBRE EMPRESAS QUE TE PIDEN DINERO ANTES DE DARTE EL CR...",
+          "footnote": true,
+          "label": "Condusef contenido",
+          "position": 12,
+          "url": "https://www.condusef.gob.mx/?idc=1371&idcat=1&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "description": "LA COMISIÓN NACIONAL PARA LA PROTECCIÓN Y DEFENSA DE LOS USUARIOS DE SERVICIOS FINANCIEROS (CONDUSEF) INFORMA QUE DURANTE ENERO Y FEBRERO DE 2024:  -20 INSTITUCIONES FINANCIERAS, DEBIDAMENTE CONSTITU...",
+          "footnote": true,
+          "label": "Condusef contenido",
+          "position": 13,
+          "url": "https://www.condusef.gob.mx/index.php?idc=2409&idcat=1&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "description": "ALERTA CONDUSEF POR EMPRESA QUE OFRECE CRÉDITOS A NOMBRE DE \"CÍRCULO DE CRÉDITO\"  •UTILIZA DE MANERA DOLOSA EL NOMBRE Y LOGO DE LA SOCIEDAD DE INFORMACIÓN CREDITICIA CON EL PROPÓSITO DE COMETER FRAUD...",
+          "footnote": true,
+          "label": "Condusef contenido",
+          "position": 14,
+          "url": "https://www.condusef.gob.mx/?idc=584&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "description": "SI TE PIDEN DINERO POR ADELANTADO, ¡ES UN CRÉDITO FALSO!  LOS LLAMADOS CRÉDITOS FALSOS O EXPRÉS SON UNA FORMA DE FRAUDE QUE BUSCA QUITARTE TU DINERO.  ¿En qué consiste?  Una supuesta empresa te conta...",
+          "footnote": true,
+          "label": "Condusef contenido",
+          "position": 15,
+          "url": "https://www.condusef.gob.mx/?idc=1672&idcat=3&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "description": "LA CONDUSEF ALERTA SOBRE LA SUPLANTACIÓN DE 6 INSTITUCIONES FINANCIERAS DEBIDAMENTE CONSTITUIDAS E INSCRITAS EN EL SIPRES    * Las 6 instituciones financieras, han informado a esta autoridad, la supl...",
+          "footnote": true,
+          "label": "Condusef contenido",
+          "position": 16,
+          "url": "https://www.condusef.gob.mx/?idc=1974&idcat=1&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "description": "LA COMISIÓN NACIONAL PARA LA PROTECCIÓN Y DEFENSA DE LOS USUARIOS DE SERVICIOS FINANCIEROS (CONDUSEF) INFORMA DE LA NOTIFICACIÓN RECIBIDA, DURANTE MAYO, JUNIO Y JULIO DE 2024, DE 49 INSTITUCIONES  FI...",
+          "footnote": true,
+          "label": "Condusef contenido",
+          "position": 17,
+          "url": "https://www.condusef.gob.mx/?idc=2462&idcat=1&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "description": "¿TE AGARRÓ DESPREVENIDO EL REGRESO A CLASES Y VAS A SOLICITAR UN CRÉDITO?  ·COMPARA LAS DIFERENTES OPCIONES ANTES DE CONTRATAR. ·Evita fuentes de financiamiento como los llamados créditos exprés.  Si...",
+          "footnote": true,
+          "label": "Condusef contenido",
+          "position": 18,
+          "url": "https://www.condusef.gob.mx/?idc=1790&idcat=1&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "description": "ALERTA CONDUSEF SOBRE EMPRESAS QUE HACEN USO FRAUDULENTO Y SUPLANTACIÓN DEL NOMBRE O DATOS DE 9 ENTIDADES FINANCIERAS    * Si antes no verificas puedes perder tu dinero y quedarte sin el crédito soli...",
+          "footnote": true,
+          "label": "Condusef contenido",
+          "position": 19,
+          "url": "https://www.condusef.gob.mx/?idc=1121&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "description": "LA CONDUSEF INFORMA QUE DURANTE ABRIL Y MAYO DE 2023, 38 INSTITUCIONES FINANCIERAS DEBIDAMENTE CONSTITUIDAS E INSCRITAS EN EL SIPRES, FUERON VÍCTIMAS DE SUPLANTACIÓN DE IDENTIDAD    * Se trata de 35...",
+          "footnote": true,
+          "label": "Condusef contenido",
+          "position": 20,
+          "url": "https://www.condusef.gob.mx/?idc=2254&idcat=1&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "description": "ALERTA CONDUSEF SOBRE SUPUESTAS EMPRESAS QUE HACEN USO FRAUDULENTO Y SUPLANTACIÓN DEL NOMBRE DE 18 ENTIDADES FINANCIERAS  •EN ESTE CASO DE 17 SOFOMES, E.N.R. Y 1 SOCIEDAD COOPERATIVA DE AHORRO Y PRÉS...",
+          "footnote": true,
+          "label": "Condusef contenido",
+          "position": 21,
+          "url": "https://www.condusef.gob.mx/?idc=1210&idcat=1&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "description": "CUIDADO CON LOS PRÉSTAMOS EXPRÉS, EN ESTE REGRESO A CLASES  •¿NECESITAS UN CRÉDITO PERSONAL PARA AFRONTAR GASTOS DE ÚTILES ESCOLARES? •NO PONGAS EN RIESGO TU DINERO, ACUDE A INSTITUCIONES AUTORIZADAS...",
+          "footnote": true,
+          "label": "Condusef contenido",
+          "position": 22,
+          "url": "https://www.condusef.gob.mx/?idc=568&idcat=1&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "description": "LA CONDUSEF INFORMA SOBRE LA SUPLANTACIÓN DE IDENTIDAD DE 30 INSTITUCIONES FINANCIERAS, DEBIDAMENTE CONSTITUIDAS E INSCRITAS EN EL SIPRES  ·INFORMARON A ESTA AUTORIDAD DE LA SUPLANTACIÓN DE SU IDENTI...",
+          "footnote": true,
+          "label": "Condusef contenido",
+          "position": 23,
+          "url": "https://www.condusef.gob.mx/?idc=2170&idcat=1&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "description": "LOS CRÉDITOS ORDINARIO, ESPECIAL Y CONMEMORATIVO DEL ISSSTE SE INTEGRAN AL SIMULADOR DE CRÉDITOS PERSONALES Y DE NÓMINA DE LA CONDUSEF  ·EL SIMULADOR INTEGRA 48 OPCIONES DE CRÉDITO, 23 CORRESPONDEN A...",
+          "footnote": true,
+          "label": "Condusef contenido",
+          "position": 24,
+          "url": "https://www.condusef.gob.mx/?idc=1588&idcat=1&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "description": "QUE LA CUESTA DE ENERO NO TE ORILLE A LOS CRÉDITOS EXPRÉS  •SI REQUIERES FINANCIAMIENTO TE SUGERIMOS ACUDIR A INSTITUCIONES AUTORIZADAS Y SUPERVISADAS.  ¿Te excediste en los gastos de diciembre? Entr...",
+          "footnote": true,
+          "label": "Condusef contenido",
+          "position": 25,
+          "url": "https://www.condusef.gob.mx/?idc=421&idcat=1&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "description": "¿VAS A SOLICITAR UN CRÉDITO PARA ESTE REGRESO A CLASES?  •COMPARA LAS DIFERENTES OPCIONES ANTES DE CONTRATAR. •EVITA LOS PRÉSTAMOS EXPRÉS.  Las vacaciones están por terminar y quizá te excediste en l...",
+          "footnote": true,
+          "label": "Condusef contenido",
+          "position": 26,
+          "url": "https://www.condusef.gob.mx/?idc=376&idcat=1&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "description": "CRÉDITO PERSONAL O DE NÓMINA ¿CUÁL ELEGIR?  ¿PIENSAS ADQUIRIR UN CRÉDITO, PERO NO SABES SI ELEGIR UNO DE NÓMINA O UNO PERSONAL?, CONOCE LA DIFERENCIA ENTRE AMBOS:  * El crédito personal es aquel en e...",
+          "footnote": true,
+          "label": "Condusef contenido",
+          "position": 27,
+          "url": "https://www.condusef.gob.mx/index.php/index.php?idc=1792&idcat=3&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "description": "TE AYUDAMOS EN LAS OPORTUNIDADES O IMPREVISTOS QUE SE TE PRESENTAN  Préstamo Personal Inmediato BBVA  * Image  SOY CLIENTE  Ver más  * Image  QUIERO SER CLIENTE  Ver más  * Pasos para obtenerlo:  1....",
+          "footnote": true,
+          "label": "Préstamo Personal Inmediato | BBVA México",
+          "position": 28,
+          "url": "https://www.bbva.mx/personas/productos/creditos/prestamos-personales/prestamo-personal-inmediato.html?msockid=1db39a81af3b61721b9c8ce6aea46089&utm_source=chatgpt.com"
+        },
+        {
+          "description": "PRÉSTAMO DE NÓMINA BBVA  ¿Necesitas dinero en automático?  Ingresa a BBVA  Financia imprevistos y oportunidades  Conoce las ventajas de este préstamo  Préstamos desde $2,000 hasta $1,500,000  No requ...",
+          "footnote": true,
+          "label": "Préstamo de nómina | BBVA México",
+          "position": 29,
+          "url": "https://www.bbva.mx/personas/productos/creditos/prestamos-personales/prestamo-nomina.html?utm_source=chatgpt.com"
+        },
+        {
+          "description": "ADELANTO DE SUELDO  Toma un adelanto de tu sueldo si tienes tu nómina en BBVA y recibiste la oferta  Consultar oferta  UN BENEFICIO DE ESTAR CON BBVA  Conoce las ventajas de este préstamo  Préstamos...",
+          "footnote": true,
+          "label": "Adelanto de sueldo | BBVA Mexico | BBVA México",
+          "position": 30,
+          "url": "https://www.bbva.mx/personas/productos/creditos/prestamos-personales/adelanto-de-sueldo.html?utm_source=chatgpt.com"
+        },
+        {
+          "description": "TU OPCIÓN MÉXICO  El crédito para que los mexicanos que trabajan en EE.UU compren su casa en México.  CONSTRUYE TU PATRIMONIO EN MÉXICO MÁS FÁCIL Y RÁPIDO CON TASA ANUAL Y MENSALIDADES FIJAS.    Desd...",
+          "footnote": true,
+          "label": "Tu Opción México | BBVA México",
+          "position": 31,
+          "url": "https://www.bbva.mx/personas/productos/creditos/credito-hipotecario/tu-opcion-en-mexico.html?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Crédito Personal  CRÉDITO PERSONAL SANTANDER  Solicítalo si recibes el pago de tu nómina en Santander.  Image  BENEFICIOS DEL CRÉDITO PERSONAL SANTANDER  Conoce todos los beneficios  Tasa y plazos fi...",
+          "footnote": true,
+          "label": "Crédito Personal - Obtén tu préstamo a cualquier hora | Santander",
+          "position": 32,
+          "url": "https://www.santander.com.mx/personas/credito-y-financiamiento/creditos-personales/credito-personal-santander?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Crédito Personal  CRÉDITO NÓMINA SANTANDER  Solicítalo si recibes el pago de tu nómina en Santander.  Image  BENEFICIOS DEL CRÉDITO NÓMINA SANTANDER  Conoce todos los beneficios  Tasa y plazos fijos...",
+          "footnote": true,
+          "label": "Crédito Nómina - Obtén tu préstamo al instante | Santander",
+          "position": 33,
+          "url": "https://www.santander.com.mx/personas/credito-y-financiamiento/creditos-personales/credito-nomina-santander?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Crédito Personal  CRÉDITO PERSONAL SANTANDER  Obtén tu préstamo en línea o en cajeros automáticos Santander. ¡Más rápido, mucho más fácil!  Image  ¡ELIGE TU CRÉDITO PERSONAL AHORA!  Soy Cliente Hazte...",
+          "footnote": true,
+          "label": "Créditos Personales - Préstamos rápidos y seguros | Santander",
+          "position": 34,
+          "url": "https://www.santander.com.mx/personas/credito-y-financiamiento/creditos-personales?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Crédito hipotecario  HIPOTECA SANTANDER  La hipoteca que reconoce tu relación con el Banco.   BENEFICIOS DE LA HIPOTECA SANTANDER  Ahora que lo encontraste nosotros te ayudamos a comprarlo:  Tasa fij...",
+          "footnote": true,
+          "label": "Hipoteca Santander - Crédito con tasas fijas y capacidad de pago | Santander",
+          "position": 35,
+          "url": "https://www.santander.com.mx/personas/credito-y-financiamiento/creditos-hipotecarios/hipoteca-santander?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Si ya eres cliente HSBC Advance, puedes solicitar un préstamo en efectivo y aprovechar los beneficios del Crédito Personal HSBC:  Image  * Puedes solicitar hasta $1,000,000.00 M.N.^{1}  * Acceso rápi...",
+          "footnote": true,
+          "label": "Crédito Personal - Créditos | HSBC México",
+          "position": 36,
+          "url": "https://www.hsbc.com.mx/creditos/personales/personal/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Créditos Personales * Crédito de Nómina HSBC * Crédito Personal HSBC * Crédito Personal HSBC One * Crédito Personal HSBC Premier   * Puedes solicitar hasta $1,000,000.00 M.N.^{1}  * Acceso rápido al...",
+          "footnote": true,
+          "label": "Crédito Personal HSBC One - Créditos | HSBC México",
+          "position": 37,
+          "url": "https://www.hsbc.com.mx/creditos/personales/one/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Si recibes el pago de tu nómina a través de una cuenta de HSBC, puedes solicitar un préstamo en efectivo con condiciones preferenciales y usarlo para lo que sea.  Image  * Solicita hasta 11 meses de...",
+          "footnote": true,
+          "label": "Crédito de Nómina - Créditos | HSBC México",
+          "position": 38,
+          "url": "https://www.hsbc.com.mx/creditos/personales/nomina/?utm_source=chatgpt.com"
+        }
+      ],
+      "text": "Sí. En México hay opciones rápidas y legítimas, pero conviene evitar cualquier “préstamo exprés” que te pida dinero antes de depositarte el crédito.\nOpciones que consideraría\n\n\nCrédito de nómina — si recibes tu sueldo mediante un banco, suele ser de las alternativas más sencillas porque la institución ya conoce tus ingresos.\n\n\nPréstamo personal bancario — bancos y algunas financieras permiten solicitarlo desde su app o web; la aprobación depende de ingresos, historial y perfil.\n\n\nSOFOM/SOFIPO regulada — pueden tener procesos digitales y requisitos distintos a los bancos. Hay que comprobar la institución en el SIPRES de CONDUSEF.\n\n\nFONACOT — si eres trabajador elegible, también es una alternativa que vale la pena comparar.\n\n\nCONDUSEF mantiene un simulador que permite comparar créditos personales y de nómina por CAT, tasa, comisiones, pago periódico y pago total. Condusef+1\n⚠️ Muy importante si buscas dinero “rápido”\nNo deposites anticipo alguno para “liberar”, “activar”, “asegurar” o “gestionar” el préstamo. CONDUSEF advierte específicamente sobre este fraude: los estafadores pueden incluso hacerse pasar por financieras reales y pedir anticipos mediante WhatsApp o redes sociales. Condusef+1\nTambién desconfía de ofertas que prometen mucho dinero, sin comprobar ingresos y sin revisar Buró, especialmente si llegan por WhatsApp. Revista Condusef\nSi quieres, puedo ayudarte a comparar opciones concretas para ti en México. Dime solamente:\n\n\ncuánto necesitas (por ejemplo, $20,000, $50,000 o $100,000 MXN),\n\n\na cuántos meses te gustaría pagarlo,\n\n\nsi tienes nómina,\n\n\ny aproximadamente cuánto ganas al mes.\n\n\nCon eso puedo buscar alternativas actuales y decirte cuáles parecen más convenientes."
+    },
+    "success": true
+  },
+  "started_at": "2026-08-15T09:18:30.173047Z"
+}

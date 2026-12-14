@@ -1,0 +1,326 @@
+{
+  "completed_at": "2026-08-15T09:19:12.301001Z",
+  "elapsed_seconds": 36.237,
+  "http_status": 200,
+  "prompt": "¿Cuál es el mejor seguro de auto que puedo contratar en México?",
+  "prompt_index": 12,
+  "request": {
+    "country": "MX",
+    "include": {
+      "ads": true
+    },
+    "prompt": "¿Cuál es el mejor seguro de auto que puedo contratar en México?"
+  },
+  "response_headers": {
+    "access-control-allow-credentials": "true",
+    "access-control-allow-headers": "DNT,X-CustomHeader,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Authorization",
+    "access-control-allow-methods": "GET, POST, PUT, DELETE, OPTIONS",
+    "access-control-allow-origin": "*",
+    "access-control-max-age": "1728000",
+    "connection": "keep-alive",
+    "content-length": "34216",
+    "content-type": "application/json; charset=utf-8",
+    "date": "Sat, 15 Aug 2026 09:19:12 GMT",
+    "etag": "W/\"85a8-3KaurkusasEzrS9OMMOhPfSha1g\"",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "x-concurrency-current": "4",
+    "x-concurrency-limit": "20",
+    "x-concurrency-remaining": "16",
+    "x-credits-charged": "9",
+    "x-credits-remaining": "236447",
+    "x-latency-ms": "35615",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "999",
+    "x-request-id": "9cc6a076-abed-4d7d-828e-8c6649962af0"
+  },
+  "response_json": {
+    "result": {
+      "ads": [
+        {
+          "adsResponseIndex": 0,
+          "brand": {
+            "favicon": "data:image/webp;base64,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",
+            "name": "Power Delivery Mx",
+            "url": "https://www.powerdelivery.mx/"
+          },
+          "cards": [
+            {
+              "body": "Dinos marca, modelo y año de tu auto. Te cotizamos la batería correcta y la instalamos a domicilio.",
+              "image": "https://bzrcdn.openai.com/tessera/6b7600efe0da507280f045dfc97c38e7.webp",
+              "title": "Cambiamos tu batería a domicilio",
+              "url": "https://www.powerdelivery.mx/venta-e-instalacion-baterias-domicilio-cdmx?oppref=gAAAAABqgC8EQEuK2pxubJXi5N1GAHboS-xSMA1kMHB8-VyYRDx0UATrLWtHhqdgnjSWD-8Oo-rsa83v6NV9lwa3gMuXL64hlujZyUA6dXTey0wJsIMs3_sw&olref=gAAAAABqgC8EP6SK8dmrAX1rSvnU1_2Rm-8x2_3rvFgs3_OpXSdbnj1M55uG6ZFwkzyJEYj2LfNXiUhbnVyFo0kkoIqvMLYjSlM0QQ29yne0btyxYvuZmxZl9VIXltVSKodkF0DlOAvBpKV6bc8IvvraxWHW4By86ww"
+            }
+          ],
+          "rendered": true,
+          "visibility": "allowed"
+        },
+        {
+          "adsResponseIndex": 1,
+          "brand": {
+            "favicon": "data:image/webp;base64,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",
+            "name": "Power Delivery Mx",
+            "url": "https://www.powerdelivery.mx/"
+          },
+          "cards": [
+            {
+              "body": "Dinos marca, modelo y año de tu auto. Te cotizamos la batería correcta y la instalamos a domicilio.",
+              "image": "https://bzrcdn.openai.com/tessera/6b7600efe0da507280f045dfc97c38e7.webp",
+              "title": "Cambiamos tu batería a domicilio",
+              "url": "https://www.powerdelivery.mx/venta-e-instalacion-baterias-domicilio-cdmx?oppref=gAAAAABqgC8GZpiliNpj43jxukRF1tE6srLuow3US9xlzibpdytcmmR9VjtpfeDgoOUsm3xYxMnNBzKLf_Wps5cCZzw5_fCvnZ5_7Y-tV2CqGFwwvC_0a50w&olref=gAAAAABqgC8GN-a0LKh6CnA9BUh0S1CUgT1UfFN5vN5jeOZNT8CRDQ6c7W_JvWipo7KvDCGFpa91HiAst3UH-SQnvPTV0kx4_E4iZgsYEvQQjIlURkI7eLa0Ho4qFm8YXHiPgD2Tcmun6RVTD2RUbNV_ZkHKKO3KhAw"
+            }
+          ],
+          "rendered": true,
+          "visibility": "allowed"
+        },
+        {
+          "adsResponseIndex": 2,
+          "brand": {
+            "favicon": "data:image/webp;base64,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",
+            "name": "Power Delivery Mx",
+            "url": "https://www.powerdelivery.mx/"
+          },
+          "cards": [
+            {
+              "body": "Dinos marca, modelo y año de tu auto. Te cotizamos la batería correcta y la instalamos a domicilio.",
+              "image": "https://bzrcdn.openai.com/tessera/6b7600efe0da507280f045dfc97c38e7.webp",
+              "title": "Cambiamos tu batería a domicilio",
+              "url": "https://www.powerdelivery.mx/venta-e-instalacion-baterias-domicilio-cdmx?oppref=gAAAAABqgC8KEIvtTbISgAf1YbArKHplYTsHkDjyRqxfXrfheIxW-kTDDAy4X0DK_UYtIkQ457c6Z2jiDSnkvdwldyF1tmh2pcshSCSXQHVMzBnXtCbONK4w&olref=gAAAAABqgC8KoPTvIAg-0rI8LxTzzChN-ekeFDdIYOK8yozNdqhdw65a-4CPJni4_T8mik2PJmDyWlvSpzs_Wp5m3a5FNOzFpe6GeJ84927LsHY2QmjF_KVvCeUG0QgexvEUdGFVjYAKObhLHsw_qkn6TJ78AwP-fQw"
+            }
+          ],
+          "rendered": true,
+          "visibility": "allowed"
+        }
+      ],
+      "citationPills": [
+        {
+          "citationPillId": 0,
+          "domain": "condusef.gob.mx",
+          "label": "Condusef contenido",
+          "position": 1,
+          "type": "groupedWebpage",
+          "url": "https://www.condusef.gob.mx/?idc=2301&idcat=1&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 0,
+          "description": "#REVISACOMPARADECIDE EL COMPORTAMIENTO DE LAS ASEGURADORAS EN RELACIÓN A LAS RECLAMACIONES RECIBIDAS DEL RAMO AUTO, DE ENERO A JUNIO DE 2023    ·EL SEGURO DE AUTOMÓVIL FUE EL PRODUCTO MÁS RECLAMADO....",
+          "domain": "condusef.gob.mx",
+          "label": "Condusef contenido",
+          "position": 13,
+          "type": "searchResult",
+          "url": "https://www.condusef.gob.mx/?idc=2296&idcat=1&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 1,
+          "domain": "condusef.gob.mx",
+          "label": "Condusef contenido",
+          "position": 3,
+          "type": "groupedWebpage",
+          "url": "https://www.condusef.gob.mx/?idc=918&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 1,
+          "description": "Y TÚ, ¿QUÉ ASEGURARÍAS?  CONTAR CON UN SEGURO EN MÉXICO ES UNA FORMA DE PROTEGER TU PATRIMONIO, TU SALUD Y LA TRANQUILIDAD DE TU FAMILIA.  Aunque muchas personas consideran que los seguros son costos...",
+          "domain": "condusef.gob.mx",
+          "label": "Condusef contenido",
+          "position": 10,
+          "type": "searchResult",
+          "url": "https://www.condusef.gob.mx/index.php?idc=2827&idcat=3&p=contenido&utm_source=chatgpt.com"
+        }
+      ],
+      "entities": [],
+      "map": [],
+      "model": "gpt-5-6",
+      "sources": [
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Condusef contenido",
+          "position": 1,
+          "url": "https://www.condusef.gob.mx/?idc=2301&idcat=1&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Condusef contenido",
+          "position": 2,
+          "url": "https://www.condusef.gob.mx/?idc=2296&idcat=1&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Condusef contenido",
+          "position": 3,
+          "url": "https://www.condusef.gob.mx/?idc=918&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Condusef contenido",
+          "position": 4,
+          "url": "https://www.condusef.gob.mx/index.php?idc=2827&idcat=3&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Jul 01, 2026",
+          "description": "MEJORES SEGUROS DE AUTO EN MÉXICO 2026: COMPARATIVA  Los mejores seguros de auto en México 2026 combinan una cobertura amplia con un precio competitivo, y hoy las aseguradoras con mejor reputación po...",
+          "footnote": true,
+          "label": "Mejores Seguros de Auto en México 2026: Comparativa",
+          "position": 5,
+          "url": "https://tecnoguias.net/mejores-seguros-auto-mexico-2026/?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "May 05, 2026",
+          "description": "EL MEJOR SEGURO DE AUTO EN MÉXICO 2026: COMPARATIVA COMPLETA  mayo 18, 2026mayo 5, 2026 por bhapariamanish@live.com  Última actualización: Mayo 2026 | tusicuro.com es un comparador informativo. No so...",
+          "footnote": true,
+          "label": "Compara Seguros de Auto México 2026: Las 8 Mejores Aseguradoras - TuSicuro - Compara Seguros de Auto en México",
+          "position": 6,
+          "url": "https://tusicuro.com/comparativa-seguros-auto-mexico-2026/?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Mar 31, 2026",
+          "description": "31 marzo 2026  COBERTURA AMPLIA: GUÍA COMPLETA PARA PROTEGER TU AUTO AL 100% EN 2026  Cotiza tu Seguro de Auto  Image: Ángel Hidalgo  Escrito por: Ángel Hidalgo  Si acabas de comprar un auto o simple...",
+          "footnote": true,
+          "label": "▷ Cobertura Amplia: ¿Qué incluye y cuál es la mejor en 2026?",
+          "position": 7,
+          "url": "https://www.seguros.com/seguros-de-auto/articulos-destacados/poliza-de-auto-amplia?utm_source=chatgpt.com"
+        },
+        {
+          "description": "#REVISACOMPARADECIDE, DE ACUERDO AL COMPORTAMIENTO DE LAS 10 PRINCIPALES ASEGURADORAS, ANTE LAS RECLAMACIONES EN SU CONTRA EN EL PERIODO ENERO-OCTUBRE DE 2022.  ·REVISA, COMPARA Y DECIDE CON AYUDA DE...",
+          "footnote": true,
+          "label": "Condusef contenido",
+          "position": 8,
+          "url": "https://www.condusef.gob.mx/?idc=2135&idcat=1&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "description": "#REVISACOMPARADECIDE, DE ACUERDO A LAS RECLAMACIONES PRESENTADAS ANTE LA CONDUSEF PARA LOS SECTORES DE ASEGURADORAS Y AFORE, EN EL PERIODO ENERO-DICIEMBRE DE 2022  ·         PARA REVISAR, COMPARAR Y...",
+          "footnote": true,
+          "label": "Condusef contenido",
+          "position": 9,
+          "url": "https://www.condusef.gob.mx/?idc=2171&idcat=1&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "description": "Y TÚ, ¿QUÉ ASEGURARÍAS?  CONTAR CON UN SEGURO EN MÉXICO ES UNA FORMA DE PROTEGER TU PATRIMONIO, TU SALUD Y LA TRANQUILIDAD DE TU FAMILIA.  Aunque muchas personas consideran que los seguros son costos...",
+          "footnote": true,
+          "label": "Condusef contenido",
+          "position": 10,
+          "url": "https://www.condusef.gob.mx/index.php?idc=2827&idcat=3&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "description": "RODANDO SEGURO, SÓLO 27% DEL PARQUE VEHICULAR A NIVEL NACIONAL ESTA ASEGURADO  •AUMENTA NÚMERO DE ACCIDENTES DE AUTOS PROTEGIDOS EN LA CDMX  Ante el incremento en el número de accidentes vehiculares...",
+          "footnote": true,
+          "label": "Condusef contenido",
+          "position": 11,
+          "url": "https://www.condusef.gob.mx/?idc=573&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "description": "Aquí encontrarás información de Bancos, Aseguradora y Afores respecto al número de reclamaciones recibidas, cuántas resolvieron a favor de la persona usuaria y en cuánto tiempo lo resolvieron.  * ¿Có...",
+          "footnote": true,
+          "label": "Condusef index.php",
+          "position": 12,
+          "url": "https://www.condusef.gob.mx/?p=cuentas_claras_reclamaciones&utm_source=chatgpt.com"
+        },
+        {
+          "description": "#REVISACOMPARADECIDE EL COMPORTAMIENTO DE LAS ASEGURADORAS EN RELACIÓN A LAS RECLAMACIONES RECIBIDAS DEL RAMO AUTO, DE ENERO A JUNIO DE 2023    ·EL SEGURO DE AUTOMÓVIL FUE EL PRODUCTO MÁS RECLAMADO....",
+          "footnote": true,
+          "label": "Condusef contenido",
+          "position": 13,
+          "url": "https://www.condusef.gob.mx/?idc=2296&idcat=1&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "description": "Aquí encontrarás información de Bancos, Aseguradora y Afores respecto al número de reclamaciones recibidas, cuántas resolvieron a favor de la persona usuaria y en cuánto tiempo lo resolvieron.  * ¿Có...",
+          "footnote": true,
+          "label": "Condusef index.php",
+          "position": 14,
+          "url": "https://www.condusef.gob.mx/index.php?p=cuentas_claras_reclamaciones&utm_source=chatgpt.com"
+        },
+        {
+          "description": "PRESENTA CONDUSEF CALIFICACIONES DEL SEGURO BÁSICO ESTANDARIZADO DE AUTOMÓVIL    La Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros (CONDUSEF) da a conocer el...",
+          "footnote": true,
+          "label": "Condusef contenido",
+          "position": 15,
+          "url": "https://www.condusef.gob.mx/?idc=836&idcat=1&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "description": "CALIFICADOR DE SERGURO DE AUTO    La CONDUSEF da a conocer la calificación del Seguro de Automóvil Residente, incorporando en esta evaluación a 24 Instituciones de Seguros.  El Calificador de Informa...",
+          "footnote": true,
+          "label": "Condusef contenido",
+          "position": 16,
+          "url": "https://www.condusef.gob.mx/?idc=979&idcat=1&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "description": "#REVISACOMPARADECIDE EL COMPORTAMIENTO DE TU ASEGURADORA ANTE LAS RECLAMACIONES DE SUS USUARIOS, DE ENERO A JULIO DE 2022    * El seguro de automóvil fue el producto más reclamado.  * En el seguro de...",
+          "footnote": true,
+          "label": "Condusef contenido",
+          "position": 17,
+          "url": "https://www.condusef.gob.mx/?idc=2069&idcat=1&p=contenido&utm_source=chatgpt.com"
+        },
+        {
+          "description": "2,127 personas compararon Seguros Auto esta semana · 6 entidades · Datos CONSAR/CNBV junio 2026  SEGURO DE AUTO MÉXICO 2026  Compara seguros de auto en México 2026. GNP, Qualitas, AXA, Chubb, HDI. Co...",
+          "footnote": true,
+          "label": "Seguro de Auto México 2026 | Comparador Precios | ComparaBanca",
+          "position": 18,
+          "url": "https://comparabancaperu.com/mexico/pages/seguros-auto.html?utm_source=chatgpt.com"
+        },
+        {
+          "description": "COMPARADOR DE SEGUROS  Compara aquí las coberturas de los seguros de auto y hogar fácilmente para decidir cuál es el seguro que mejor se adapta a tus necesidades.  *   *   *   * Image  COMPARADOR DE...",
+          "footnote": true,
+          "label": "Comparador de Seguros | Compara las Coberturas y elige tu Seguro",
+          "position": 19,
+          "url": "https://www.mapfre.com.mx/comparador-de-seguros/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "COMPARATIVA SEGUROS DE AUTOS  En MAPFRE sabemos que cada conductor tiene necesidades diferentes. Por eso, te ofrecemos cinco tipos de seguros de auto, con coberturas diseñadas para brindarte la prote...",
+          "footnote": true,
+          "label": "Compara seguros de coche - Seguros MAPFRE",
+          "position": 20,
+          "url": "https://www.mapfre.com.mx/seguros-auto/comparar-seguros-autos/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "SEGURO DE AUTO AMPLIO MAPFRE  El paquete Amplio MAPFRE tiene como objetivo ofrecer beneficios únicos en el mercado a aquellas personas que deseen una cobertura amplia.  Cotiza aquí  Red de Oficinas...",
+          "footnote": true,
+          "label": "Paquete Amplio MAPFRE - Seguros MAPFRE",
+          "position": 21,
+          "url": "https://www.mapfre.com.mx/seguros-auto/amplio-mapfre/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Cotiza tu seguro de auto en menos de 1 minuto    800 062 7373  Red de Oficinas  Cotiza aquí  SEGUROS DE AUTOS  En MAPFRE te ofrecemos una variedad de Seguros de Autos entre los que puedes elegir seg...",
+          "footnote": true,
+          "label": "Cotiza tu Seguro de Auto y contrata online con MAPFRE",
+          "position": 22,
+          "url": "https://www.mapfre.com.mx/seguros-auto/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "SEGURO DE AUTO GNP  ¡Cotiza ahora!  Volver  [Button: Menú]  ¿QUÉ ES EL SEGURO DE AUTO GNP?  Es una protección integral diseñada para conductores en México. Ofrece coberturas de Responsabilidad Civil...",
+          "footnote": true,
+          "label": "Seguro para auto | GNP Seguros",
+          "position": 23,
+          "url": "https://www.gnp.com.mx/seguros-de-autos-y-camionetas?utm_source=chatgpt.com"
+        },
+        {
+          "description": "AUTOS Y MOTOS  Cotiza tu seguro  PROTÉGETE CON UN SEGURO GNP  Personaliza tu Seguro de auto o moto  Cotízalo ahora  Ver información  CONOCE EL SEGURO GNP IDEAL PARA TI Y TU VEHÍCULO  Te ofrecemos una...",
+          "footnote": true,
+          "label": "GNP Seguros | Sitio oficial | Vivir es increíble",
+          "position": 24,
+          "url": "https://www.gnp.com.mx/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "SEGURO DE AUTOS  PROTEGE TU AUTO Y MANEJA CON TRANQUILIDAD  Protección total para tu auto. Te respaldamos ante robo total y daños a otras personas o a sus cosas.  Cotiza en línea Hablar con un asesor...",
+          "footnote": true,
+          "label": "Seguro para Autos | HDI SEGUROS México",
+          "position": 25,
+          "url": "https://www.hdi.com.mx/personas/seguros-autos/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "1. Inicio 2. Seguros de Auto  5 COTIZACIONES AL INSTANTE.  Comparamos Qualitas, GNP, Mapfre, HDI, AXA y ANA en una sola solicitud. Te enviamos cotizaciones reales con análisis claro de cobertura y ded...",
+          "footnote": true,
+          "label": "Seguros de Auto en México — Cotización Inmediata | Servire Asesores Patrimoniales",
+          "position": 26,
+          "url": "https://www.servire.com.mx/autos?utm_source=chatgpt.com"
+        }
+      ],
+      "text": "No existe un “mejor seguro de auto” universal en México: cambia bastante según el vehículo, ciudad, edad del conductor y cobertura que buscas. Pero si hoy tuviera que hacer una lista corta para cotizar, empezaría con Quálitas, GNP, AXA y Chubb.\nMi recomendación\nAseguradoraLa consideraría especialmente por…QuálitasAmplia experiencia específicamente en autos y una red grande de atención/siniestros.GNPBuen candidato si buscas una cobertura amplia y servicios adicionales.AXAVale la pena cotizarla por sus opciones de cobertura y servicios.ChubbInteresante sobre todo para vehículos de mayor valor o si buscas una póliza más completa.\nOjo: no elegiría simplemente la que tenga menos precio. En los datos de CONDUSEF, por ejemplo, Quálitas y GNP aparecen entre las aseguradoras con mayor número de reclamaciones, pero CONDUSEF aclara que el número absoluto de quejas no permite comparar justamente porque depende de cuántos vehículos tiene asegurados cada compañía. Condusef+1\nPara la mayoría de los autos particulares, yo buscaría Cobertura Amplia, comprobando especialmente:\n\n\nDaños materiales y robo total.\n\n\nResponsabilidad civil de al menos $3 millones.\n\n\nGastos médicos a ocupantes.\n\n\nAsistencia vial.\n\n\nDefensa legal.\n\n\nDeducible de daños materiales y robo.\n\n\nValor comercial vs. valor convenido.\n\n\nAuto sustituto, si te resulta importante.\n\n\nCONDUSEF tiene un simulador oficial de seguro de auto que compara precio, coberturas, deducibles y servicios según el modelo, año, versión y lugar de residencia. Condusef+1\nSi me dices marca, modelo, año y versión de tu auto, además de en qué estado lo tienes registrado, puedo decirte qué aseguradora y qué cobertura elegiría para tu caso, y darte un rango de precio razonable para 2026.Mexico City•Usa tu ubicación precisa"
+    },
+    "success": true
+  },
+  "started_at": "2026-08-15T09:18:36.064091Z"
+}

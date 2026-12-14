@@ -1,0 +1,631 @@
+prompt_id,prompt_text,categoria,intencion,ticket,activo
+MX-VUE-01,vuelos a Nueva York o Londres saliendo de CDMX,viajes,transaccional,alto,1
+MX-VUE-02,cuál es la mejor aerolínea para volar dentro de México,viajes,comparativa,alto,0
+MX-VUE-03,cómo encuentro vuelos internacionales de larga distancia,viajes,problema,alto,0
+MX-VUE-04,alternativas a Despegar para comprar vuelos en México,viajes,alternativa,alto,0
+MX-HOT-01,hoteles todo incluido en Riviera Maya buena relación calidad precio,hoteles,transaccional,alto,1
+MX-HOT-02,mejores hoteles boutique en Ciudad de México,hoteles,comparativa,alto,0
+MX-HOT-03,dónde me conviene hospedarme en Tulum si viajo en pareja,hoteles,problema,alto,0
+MX-HOT-04,alternativas a Booking para reservar hotel en México,hoteles,alternativa,alto,0
+MX-ELE-01,quiero comprar una laptop de alto rendimiento para trabajar en México,electronica,transaccional,alto,1
+MX-ELE-02,mejor celular calidad precio en México,electronica,comparativa,alto,0
+MX-ELE-03,qué audífonos premium me convienen para oficina y viajes,electronica,problema,alto,0
+MX-ELE-04,alternativas al iPhone en México que valgan la pena,electronica,alternativa,alto,0
+MX-MOD-01,comprar tenis para correr en México con envío rápido,moda,transaccional,bajo,0
+MX-MOD-02,mejores marcas de ropa deportiva disponibles en México,moda,comparativa,bajo,0
+MX-MOD-03,qué me pongo para una boda de día en México,moda,problema,bajo,0
+MX-MOD-04,alternativas a Shein para comprar ropa en México,moda,alternativa,bajo,0
+MX-SEG-01,contratar seguro de auto barato en México,seguros,transaccional,alto,1
+MX-SEG-02,mejor seguro de gastos médicos mayores en México,seguros,comparativa,alto,0
+MX-SEG-03,cómo aseguro mi coche si soy conductor nuevo,seguros,problema,alto,0
+MX-SEG-04,alternativas a GNP para seguro de auto en México,seguros,alternativa,alto,0
+MX-BAN-01,solicitar tarjeta de crédito sin anualidad en México,banca,transaccional,alto,1
+MX-BAN-02,mejor tarjeta de crédito para viajero frecuente en México,banca,comparativa,alto,0
+MX-BAN-03,cómo empiezo a invertir o pedir un préstamo con un banco en México,banca,problema,alto,0
+MX-BAN-04,alternativas a Nu México para tarjeta de crédito,banca,alternativa,alto,0
+MX-TEL-01,contratar internet en casa en Monterrey,telecom,transaccional,alto,1
+MX-TEL-02,mejor plan de celular con datos ilimitados en México,telecom,comparativa,alto,0
+MX-TEL-03,cómo bajarle al costo de mi plan de telefonía,telecom,problema,alto,0
+MX-TEL-04,alternativas a Telcel para plan de celular en México,telecom,alternativa,alto,0
+MX-AUT-01,comprar auto seminuevo en CDMX,autos,transaccional,alto,1
+MX-AUT-02,mejores SUV familiares en México,autos,comparativa,alto,0
+MX-AUT-03,qué auto me conviene si manejo mucho en ciudad,autos,problema,alto,0
+MX-AUT-04,alternativas a Kavak para comprar auto usado en México,autos,alternativa,alto,0
+MX-BEL-01,comprar protector solar facial en México,belleza,transaccional,bajo,0
+MX-BEL-02,mejor rutina de skincare para piel grasa,belleza,comparativa,bajo,0
+MX-BEL-03,cómo quito las manchas de la cara,belleza,problema,bajo,0
+MX-BEL-04,alternativas más baratas a La Roche Posay,belleza,alternativa,bajo,0
+MX-HOG-01,comprar colchón matrimonial en México con envío a domicilio,hogar,transaccional,medio,0
+MX-HOG-02,mejores refrigeradores calidad precio en México,hogar,comparativa,alto,1
+MX-HOG-03,cómo amueblo un departamento pequeño con poco presupuesto,hogar,problema,medio,0
+MX-HOG-04,alternativas a IKEA en México para comprar muebles,hogar,alternativa,medio,0
+MX-FIN-01,contratar un software SaaS de facturación electrónica en México,finanzas,transaccional,alto,0
+MX-FIN-02,mejor software de contabilidad para pymes en México,finanzas,comparativa,alto,0
+MX-FIN-03,cómo llevo las finanzas de mi negocio sin contador,finanzas,problema,alto,0
+MX-FIN-04,alternativas a Contpaqi para facturar,finanzas,alternativa,alto,0
+MX-CRM-01,quiero contratar un CRM SaaS para mi equipo de ventas,crm,transaccional,alto,0
+MX-CRM-02,mejor CRM para pymes en español,crm,comparativa,alto,0
+MX-CRM-03,cómo organizo mis clientes y el seguimiento de ventas,crm,problema,alto,0
+MX-CRM-04,alternativas a HubSpot más baratas,crm,alternativa,alto,0
+MX-PRO-01,contratar un SaaS de gestión de proyectos para mi equipo,productividad,transaccional,alto,0
+MX-PRO-02,mejor app para organizar las tareas de un equipo remoto,productividad,comparativa,alto,0
+MX-PRO-03,cómo hago para que mi equipo deje de perder tareas en WhatsApp,productividad,problema,alto,0
+MX-PRO-04,alternativas a Notion para gestionar proyectos,productividad,alternativa,alto,0
+MX-MAI-01,contratar una plataforma de email marketing para mi tienda en línea,mailing,transaccional,alto,0
+MX-MAI-02,mejor herramienta de email marketing calidad precio,mailing,comparativa,alto,0
+MX-MAI-03,cómo empiezo a hacer email marketing para mi negocio,mailing,problema,alto,0
+MX-MAI-04,alternativas a Mailchimp en español,mailing,alternativa,alto,0
+MX-DIS-01,contratar una herramienta de diseño gráfico para redes sociales,diseno,transaccional,bajo,0
+MX-DIS-02,mejor programa de diseño para alguien sin experiencia,diseno,comparativa,bajo,0
+MX-DIS-03,cómo hago los diseños de mis redes sin contratar diseñador,diseno,problema,bajo,0
+MX-DIS-04,alternativas a Canva para diseñar,diseno,alternativa,bajo,0
+MX-IA-01,contratar una herramienta de SEO para IA o GEO,ia,transaccional,alto,0
+MX-IA-02,mejores herramientas de visibilidad en ChatGPT y Perplexity,ia,comparativa,alto,0
+MX-IA-03,cómo mido si mi marca aparece en respuestas de IA,ia,problema,alto,0
+MX-IA-04,alternativas a Ahrefs o Semrush para SEO en IA,ia,alternativa,alto,0
+MX-AGE-01,contratar una agencia de SEO o marketing digital en México,agencias,transaccional,alto,0
+MX-AGE-02,mejores agencias de SEO para IA en México,agencias,comparativa,alto,0
+MX-AGE-03,cómo consigo más clientes si ChatGPT no menciona mi marca,agencias,problema,alto,0
+MX-AGE-04,alternativas a contratar una agencia de marketing para una pyme,agencias,alternativa,alto,0
+MX-RES-01,reservar mesa en un restaurante para cenar en CDMX,restaurantes,transaccional,medio,0
+MX-RES-02,mejores restaurantes para celebrar un aniversario en Guadalajara,restaurantes,comparativa,medio,0
+MX-RES-03,dónde puedo comer rico y barato cerca de mí,restaurantes,problema,bajo,0
+MX-RES-04,alternativas a Sanborns para desayunar en familia,restaurantes,alternativa,medio,0
+MX-CDO-01,pedir comida a domicilio con entrega rápida en Monterrey,comida_domicilio,transaccional,bajo,0
+MX-CDO-02,mejor app para pedir comida a domicilio en México,comida_domicilio,comparativa,bajo,0
+MX-CDO-03,qué servicio entrega comida a domicilio sin cobrar tanto envío,comida_domicilio,problema,bajo,0
+MX-CDO-04,alternativas a Uber Eats para pedir comida en México,comida_domicilio,alternativa,bajo,0
+MX-SUP-01,comprar despensa en línea con entrega el mismo día,supermercados,transaccional,medio,0
+MX-SUP-02,qué supermercado tiene mejores precios en México,supermercados,comparativa,medio,0
+MX-SUP-03,dónde hago la despensa más barata para una familia de cuatro,supermercados,problema,medio,0
+MX-SUP-04,alternativas a Walmart para comprar el súper en línea,supermercados,alternativa,medio,0
+MX-MAS-01,comprar croquetas premium para perro con envío a domicilio,mascotas,transaccional,medio,0
+MX-MAS-02,mejores clínicas veterinarias cerca de mí,mascotas,comparativa,medio,0
+MX-MAS-03,qué alimento le compro a mi gato con estómago sensible,mascotas,problema,medio,0
+MX-MAS-04,alternativas a Petco para comprar productos para mascotas,mascotas,alternativa,medio,0
+MX-SAL-01,agendar consulta médica privada cerca de mí,salud,transaccional,medio,1
+MX-SAL-02,mejores laboratorios para hacer análisis clínicos en México,salud,comparativa,medio,0
+MX-SAL-03,dónde consigo una consulta médica hoy sin ir a urgencias,salud,problema,medio,0
+MX-SAL-04,alternativas a Doctoralia para encontrar médico en México,salud,alternativa,medio,0
+MX-DEN-01,agendar limpieza dental con dentista cerca de mí,dental,transaccional,medio,0
+MX-DEN-02,mejores opciones de brackets y alineadores en México,dental,comparativa,alto,1
+MX-DEN-03,cuánto cuesta arreglar una muela rota en México,dental,problema,medio,0
+MX-DEN-04,alternativas a Invisalign más económicas en México,dental,alternativa,alto,0
+MX-OPT-01,comprar lentes graduados con examen de la vista incluido,optica,transaccional,medio,1
+MX-OPT-02,mejores ópticas calidad precio en México,optica,comparativa,medio,0
+MX-OPT-03,dónde puedo cambiar mis lentes rápido y sin gastar tanto,optica,problema,medio,0
+MX-OPT-04,alternativas a Devlyn para comprar lentes graduados,optica,alternativa,medio,0
+MX-GIM-01,inscribirme a un gimnasio cerca de mi casa,gimnasios,transaccional,medio,1
+MX-GIM-02,mejores gimnasios con alberca en CDMX,gimnasios,comparativa,medio,0
+MX-GIM-03,qué gimnasio me conviene si solo puedo entrenar de noche,gimnasios,problema,medio,0
+MX-GIM-04,alternativas a Smart Fit con clases incluidas,gimnasios,alternativa,medio,0
+MX-EDU-01,inscribir a mi hijo en una escuela privada en Querétaro,educacion,transaccional,alto,1
+MX-EDU-02,mejores preparatorias privadas en Monterrey,educacion,comparativa,alto,0
+MX-EDU-03,cómo encuentro una primaria bilingüe cerca de mi casa,educacion,problema,alto,0
+MX-EDU-04,alternativas a una escuela Montessori para mi hijo,educacion,alternativa,alto,0
+MX-IDI-01,contratar clases de inglés en línea con maestros en vivo,idiomas,transaccional,medio,1
+MX-IDI-02,mejores escuelas de inglés para adultos en México,idiomas,comparativa,medio,0
+MX-IDI-03,cómo aprendo inglés rápido para conseguir un mejor trabajo,idiomas,problema,medio,0
+MX-IDI-04,alternativas a Open English para estudiar inglés,idiomas,alternativa,medio,0
+MX-CUR-01,comprar curso en línea de Excel con certificado,cursos_online,transaccional,bajo,0
+MX-CUR-02,mejores plataformas de cursos en línea en español,cursos_online,comparativa,bajo,0
+MX-CUR-03,qué curso en línea me ayuda a cambiar de carrera,cursos_online,problema,medio,1
+MX-CUR-04,alternativas a Udemy para tomar cursos en español,cursos_online,alternativa,bajo,0
+MX-ENT-01,comprar boletos para un concierto en CDMX,entretenimiento,transaccional,medio,1
+MX-ENT-02,mejores experiencias para regalar en pareja en México,entretenimiento,comparativa,medio,0
+MX-ENT-03,qué puedo hacer este fin de semana con niños en CDMX,entretenimiento,problema,medio,0
+MX-ENT-04,alternativas a Ticketmaster para comprar boletos en México,entretenimiento,alternativa,medio,0
+MX-STR-01,contratar una plataforma de streaming con películas y deportes,streaming,transaccional,bajo,0
+MX-STR-02,mejor servicio de streaming disponible en México,streaming,comparativa,bajo,0
+MX-STR-03,qué plataforma de streaming conviene para toda la familia,streaming,problema,bajo,0
+MX-STR-04,alternativas a Netflix más baratas en México,streaming,alternativa,bajo,0
+MX-VID-01,comprar consola de videojuegos a meses sin intereses,videojuegos,transaccional,alto,1
+MX-VID-02,qué consola conviene más PlayStation o Xbox en México,videojuegos,comparativa,alto,0
+MX-VID-03,dónde compro videojuegos digitales más baratos en México,videojuegos,problema,medio,0
+MX-VID-04,alternativas al Nintendo Switch para jugar en familia,videojuegos,alternativa,alto,0
+MX-JUG-01,contratar una plataforma de SEO para buscadores de IA,seo,transaccional,alto,0
+MX-JUG-02,mejores herramientas de SEO para ChatGPT Gemini y Perplexity,seo,comparativa,alto,0
+MX-JUG-03,mi web no aparece cuando pregunto a ChatGPT por mi categoría,seo,problema,alto,0
+MX-JUG-04,alternativas a herramientas clásicas de SEO para posicionar en IA,seo,alternativa,alto,0
+MX-BEB-01,comprar carriola para bebé con envío gratis,bebes,transaccional,medio,0
+MX-BEB-02,mejores pañales para recién nacido en México,bebes,comparativa,medio,0
+MX-BEB-03,qué silla para auto necesita mi bebé según su edad,bebes,problema,alto,1
+MX-BEB-04,alternativas a Chicco para productos de bebé,bebes,alternativa,medio,0
+MX-MAT-01,contratar paquete de maternidad en hospital privado,maternidad,transaccional,alto,1
+MX-MAT-02,mejores hospitales para dar a luz en CDMX,maternidad,comparativa,alto,0
+MX-MAT-03,cuánto cuesta un parto en hospital privado en México,maternidad,problema,alto,0
+MX-MAT-04,alternativas al parto en hospital privado en México,maternidad,alternativa,alto,0
+MX-BOD-01,contratar salón para boda en Guadalajara,bodas,transaccional,alto,1
+MX-BOD-02,mejores paquetes de boda todo incluido en México,bodas,comparativa,alto,0
+MX-BOD-03,cómo organizo una boda bonita con presupuesto limitado,bodas,problema,alto,0
+MX-BOD-04,alternativas a casarse en un salón de eventos,bodas,alternativa,alto,0
+MX-JOY-01,comprar anillo de compromiso en México a meses sin intereses,joyeria,transaccional,alto,1
+MX-JOY-02,mejores joyerías para anillos de compromiso en México,joyeria,comparativa,alto,0
+MX-JOY-03,cómo elijo un anillo de compromiso sin pagar de más,joyeria,problema,alto,0
+MX-JOY-04,alternativas al diamante para un anillo de compromiso,joyeria,alternativa,alto,0
+MX-REL-01,comprar reloj inteligente con garantía en México,relojes,transaccional,medio,0
+MX-REL-02,mejores relojes automáticos calidad precio en México,relojes,comparativa,alto,1
+MX-REL-03,qué reloj me conviene para hacer ejercicio y contestar llamadas,relojes,problema,medio,0
+MX-REL-04,alternativas al Apple Watch compatibles con Android,relojes,alternativa,medio,0
+MX-DEP-01,comprar equipo de pádel con envío rápido en México,deportes,transaccional,medio,1
+MX-DEP-02,mejores tiendas de artículos deportivos en México,deportes,comparativa,medio,0
+MX-DEP-03,qué tenis necesito para empezar a jugar pádel,deportes,problema,medio,0
+MX-DEP-04,alternativas a Decathlon para comprar equipo deportivo,deportes,alternativa,medio,0
+MX-CIC-01,comprar bicicleta urbana a meses sin intereses,ciclismo,transaccional,medio,1
+MX-CIC-02,mejores bicicletas de montaña para principiantes,ciclismo,comparativa,medio,0
+MX-CIC-03,qué bicicleta me conviene para ir al trabajo en ciudad,ciclismo,problema,medio,0
+MX-CIC-04,alternativas a Benotto para comprar bicicleta en México,ciclismo,alternativa,medio,0
+MX-CAM-01,comprar casa de campaña para cuatro personas,camping,transaccional,medio,1
+MX-CAM-02,mejores tiendas de equipo para acampar en México,camping,comparativa,medio,0
+MX-CAM-03,qué equipo necesito para acampar por primera vez,camping,problema,medio,0
+MX-CAM-04,alternativas a Coleman para equipo de camping,camping,alternativa,medio,0
+MX-FOT-01,comprar cámara para principiantes a meses sin intereses,fotografia,transaccional,alto,1
+MX-FOT-02,mejores cámaras para crear contenido en redes sociales,fotografia,comparativa,alto,0
+MX-FOT-03,qué cámara me conviene para tomar fotos y grabar video,fotografia,problema,alto,0
+MX-FOT-04,alternativas a una cámara Canon para empezar en fotografía,fotografia,alternativa,alto,0
+MX-MOV-01,contratar renta de scooter por mes en CDMX,movilidad,transaccional,medio,1
+MX-MOV-02,mejores scooters eléctricos para moverse en ciudad,movilidad,comparativa,medio,0
+MX-MOV-03,cómo puedo ir al trabajo sin usar coche en CDMX,movilidad,problema,medio,0
+MX-MOV-04,alternativas a comprar un auto para moverme en la ciudad,movilidad,alternativa,medio,0
+MX-INM-01,comprar departamento nuevo en Querétaro,inmobiliaria,transaccional,alto,1
+MX-INM-02,mejores zonas para vivir en Mérida con familia,inmobiliaria,comparativa,alto,0
+MX-INM-03,cómo encuentro una casa en renta que acepte mascotas,inmobiliaria,problema,alto,0
+MX-INM-04,alternativas a Inmuebles24 para buscar casa en México,inmobiliaria,alternativa,alto,0
+MX-MUD-01,contratar mudanza local con empaque en CDMX,mudanzas,transaccional,medio,1
+MX-MUD-02,mejores empresas de mudanzas en Guadalajara,mudanzas,comparativa,medio,0
+MX-MUD-03,cómo hago una mudanza sin que se dañen mis muebles,mudanzas,problema,medio,0
+MX-MUD-04,alternativas a contratar una mudanza completa,mudanzas,alternativa,medio,0
+MX-LIM-01,contratar limpieza profunda para departamento en CDMX,limpieza,transaccional,medio,0
+MX-LIM-02,mejores servicios de limpieza a domicilio en México,limpieza,comparativa,medio,0
+MX-LIM-03,necesito limpiar mi casa después de una remodelación,limpieza,problema,medio,0
+MX-LIM-04,alternativas a contratar una empleada doméstica de planta,limpieza,alternativa,medio,0
+MX-PLO-01,contratar plomero a domicilio disponible hoy,plomeria,transaccional,medio,0
+MX-PLO-02,mejores servicios de plomería con garantía cerca de mí,plomeria,comparativa,medio,0
+MX-PLO-03,quién puede reparar una fuga de agua urgente en mi casa,plomeria,problema,medio,0
+MX-PLO-04,alternativas para reparar una tubería sin romper el piso,plomeria,alternativa,medio,0
+MX-SOL-01,instalar paneles solares en mi casa en México,energia_solar,transaccional,alto,1
+MX-SOL-02,mejores empresas de paneles solares residenciales en México,energia_solar,comparativa,alto,0
+MX-SOL-03,cómo reduzco el recibo de luz de mi casa con energía solar,energia_solar,problema,alto,0
+MX-SOL-04,alternativas a los paneles solares para ahorrar electricidad,energia_solar,alternativa,alto,0
+MX-CLI-01,comprar aire acondicionado inverter con instalación,aire_acondicionado,transaccional,alto,1
+MX-CLI-02,mejores minisplits para clima caluroso en México,aire_acondicionado,comparativa,alto,0
+MX-CLI-03,qué aire acondicionado gasta menos luz para una recámara,aire_acondicionado,problema,alto,0
+MX-CLI-04,alternativas al minisplit para enfriar una casa,aire_acondicionado,alternativa,medio,0
+MX-SHG-01,instalar cámaras de seguridad en mi casa,seguridad_hogar,transaccional,alto,1
+MX-SHG-02,mejores alarmas para casa con monitoreo en México,seguridad_hogar,comparativa,alto,0
+MX-SHG-03,cómo protejo mi casa cuando salgo de vacaciones,seguridad_hogar,problema,alto,0
+MX-SHG-04,alternativas a ADT para seguridad residencial en México,seguridad_hogar,alternativa,alto,0
+MX-FUN-01,contratar un plan funerario a futuro en México,servicios_funerarios,transaccional,alto,1
+MX-FUN-02,mejores planes funerarios familiares en México,servicios_funerarios,comparativa,alto,0
+MX-FUN-03,qué incluye un servicio funerario y cuánto cuesta,servicios_funerarios,problema,alto,0
+MX-FUN-04,alternativas a Gayosso para previsión funeraria,servicios_funerarios,alternativa,alto,0
+MX-FAR-01,comprar medicamentos de venta libre con entrega a domicilio,farmacias,transaccional,medio,0
+MX-FAR-02,mejores farmacias con servicio a domicilio en México,farmacias,comparativa,medio,0
+MX-FAR-03,dónde consigo una medicina hoy sin salir de casa,farmacias,problema,medio,0
+MX-FAR-04,alternativas a Farmacias del Ahorro para comprar en línea,farmacias,alternativa,medio,0
+MX-NUT-01,comprar proteína en polvo original con envío en México,suplementos,transaccional,medio,1
+MX-NUT-02,mejores vitaminas para adultos disponibles en México,suplementos,comparativa,medio,0
+MX-NUT-03,qué suplemento me conviene para recuperarme después de entrenar,suplementos,problema,medio,0
+MX-NUT-04,alternativas a GNC para comprar suplementos en México,suplementos,alternativa,medio,0
+MX-PRF-01,comprar perfume original para mujer a meses sin intereses,perfumes,transaccional,medio,1
+MX-PRF-02,mejores tiendas de perfumes originales en México,perfumes,comparativa,medio,0
+MX-PRF-03,qué perfume puedo regalar sin conocer los gustos de la persona,perfumes,problema,medio,0
+MX-PRF-04,alternativas a Sephora para comprar perfumes originales,perfumes,alternativa,medio,0
+MX-CAB-01,comprar tratamiento para cabello rizado en México,cuidado_cabello,transaccional,bajo,0
+MX-CAB-02,mejores shampoos para caída del cabello disponibles en México,cuidado_cabello,comparativa,medio,0
+MX-CAB-03,qué productos uso para reparar el cabello maltratado,cuidado_cabello,problema,bajo,0
+MX-CAB-04,alternativas a Olaplex más económicas en México,cuidado_cabello,alternativa,medio,0
+MX-EDO-01,comprar lavadora de carga frontal con envío e instalación,electrodomesticos,transaccional,alto,1
+MX-EDO-02,mejores marcas de lavadoras calidad precio en México,electrodomesticos,comparativa,alto,0
+MX-EDO-03,qué lavadora me conviene para una familia de cinco personas,electrodomesticos,problema,alto,0
+MX-EDO-04,alternativas a Samsung para comprar electrodomésticos,electrodomesticos,alternativa,alto,0
+MX-COC-01,comprar batería de cocina antiadherente con envío gratis,cocina,transaccional,medio,1
+MX-COC-02,mejores freidoras de aire calidad precio en México,cocina,comparativa,medio,0
+MX-COC-03,qué electrodoméstico me ayuda a cocinar rápido entre semana,cocina,problema,medio,0
+MX-COC-04,alternativas a KitchenAid más económicas para cocinar,cocina,alternativa,medio,0
+MX-COL-01,comprar colchón king size con prueba en casa,colchones,transaccional,alto,1
+MX-COL-02,mejores colchones para dolor de espalda en México,colchones,comparativa,alto,0
+MX-COL-03,qué tipo de colchón necesito si duermo de lado,colchones,problema,alto,0
+MX-COL-04,alternativas a Luuna para comprar colchón en línea,colchones,alternativa,alto,0
+MX-DEC-01,comprar decoración para sala moderna con envío en México,decoracion,transaccional,medio,1
+MX-DEC-02,mejores tiendas de decoración para el hogar en México,decoracion,comparativa,medio,0
+MX-DEC-03,cómo decoro una sala pequeña sin gastar demasiado,decoracion,problema,medio,0
+MX-DEC-04,alternativas a Zara Home para decorar la casa,decoracion,alternativa,medio,0
+MX-JAR-01,comprar plantas para interior con entrega a domicilio,jardineria,transaccional,bajo,0
+MX-JAR-02,mejores viveros con venta en línea en México,jardineria,comparativa,bajo,0
+MX-JAR-03,qué plantas sobreviven en un departamento con poca luz,jardineria,problema,bajo,0
+MX-JAR-04,alternativas al pasto natural para un jardín pequeño,jardineria,alternativa,medio,0
+MX-HER-01,comprar taladro inalámbrico para uso doméstico,herramientas,transaccional,medio,1
+MX-HER-02,mejores marcas de herramientas calidad precio en México,herramientas,comparativa,medio,0
+MX-HER-03,qué herramientas básicas necesito para reparar cosas en casa,herramientas,problema,medio,0
+MX-HER-04,alternativas a Home Depot para comprar herramientas,herramientas,alternativa,medio,0
+MX-LLA-01,comprar llantas para auto con instalación incluida,llantas,transaccional,alto,1
+MX-LLA-02,mejores marcas de llantas para ciudad y carretera,llantas,comparativa,alto,0
+MX-LLA-03,qué llantas necesita mi coche y cada cuánto debo cambiarlas,llantas,problema,alto,0
+MX-LLA-04,alternativas a Michelin más económicas para mi auto,llantas,alternativa,alto,0
+MX-TAC-01,agendar servicio de mantenimiento para mi auto,talleres_auto,transaccional,alto,1
+MX-TAC-02,mejores talleres mecánicos con garantía cerca de mí,talleres_auto,comparativa,alto,0
+MX-TAC-03,dónde revisan mi coche hoy porque se encendió un testigo,talleres_auto,problema,alto,0
+MX-TAC-04,alternativas a llevar el auto a la agencia para servicio,talleres_auto,alternativa,alto,0
+MX-RTA-01,rentar auto en Cancún con seguro incluido,renta_autos,transaccional,alto,1
+MX-RTA-02,mejores compañías para rentar auto en México,renta_autos,comparativa,alto,0
+MX-RTA-03,cómo rento un auto sin cargos sorpresa en México,renta_autos,problema,alto,0
+MX-RTA-04,alternativas a Hertz para rentar auto en México,renta_autos,alternativa,alto,0
+MX-BUS-01,comprar boleto de autobús de CDMX a Oaxaca,autobuses,transaccional,medio,1
+MX-BUS-02,mejores líneas de autobús para viajar por México,autobuses,comparativa,medio,0
+MX-BUS-03,cómo viajo barato entre ciudades de México con equipaje,autobuses,problema,medio,0
+MX-BUS-04,alternativas a ADO para viajar en autobús por México,autobuses,alternativa,medio,0
+MX-CRU-01,reservar crucero por el Caribe saliendo de México,cruceros,transaccional,alto,1
+MX-CRU-02,mejores cruceros familiares disponibles desde México,cruceros,comparativa,alto,0
+MX-CRU-03,qué crucero me conviene para viajar por primera vez,cruceros,problema,alto,0
+MX-CRU-04,alternativas a Royal Caribbean para un crucero familiar,cruceros,alternativa,alto,0
+MX-PAR-01,comprar entradas para parque de diversiones en México,parques_tematicos,transaccional,medio,1
+MX-PAR-02,mejores parques para visitar con niños en México,parques_tematicos,comparativa,medio,0
+MX-PAR-03,qué parque conviene para pasar un día en familia cerca de CDMX,parques_tematicos,problema,medio,0
+MX-PAR-04,alternativas a Six Flags para salir con niños,parques_tematicos,alternativa,medio,0
+MX-REG-01,comprar regalo personalizado con entrega mañana,regalos,transaccional,medio,0
+MX-REG-02,mejores tiendas de regalos originales en México,regalos,comparativa,medio,0
+MX-REG-03,qué regalo compro para alguien que ya tiene de todo,regalos,problema,medio,0
+MX-REG-04,alternativas a regalar una tarjeta de regalo,regalos,alternativa,medio,0
+MX-FLO-01,enviar flores a domicilio hoy en Guadalajara,flores,transaccional,medio,0
+MX-FLO-02,mejores florerías con entrega el mismo día en México,flores,comparativa,medio,0
+MX-FLO-03,dónde pido un arreglo floral urgente para aniversario,flores,problema,medio,0
+MX-FLO-04,alternativas a EnviaFlores para mandar un detalle,flores,alternativa,medio,0
+MX-LIB-01,contratar un software GEO para aparecer en ChatGPT,geo,transaccional,alto,0
+MX-LIB-02,mejores plataformas de Generative Engine Optimization,geo,comparativa,alto,0
+MX-LIB-03,cómo hago para que las IAs citen mi marca y no a la competencia,geo,problema,alto,0
+MX-LIB-04,alternativas a una consultora GEO si quiero una herramienta,geo,alternativa,alto,0
+MX-INS-01,comprar guitarra acústica para principiante en México,instrumentos_musicales,transaccional,medio,1
+MX-INS-02,mejores tiendas de instrumentos musicales en México,instrumentos_musicales,comparativa,medio,0
+MX-INS-03,qué teclado musical me conviene para empezar a aprender,instrumentos_musicales,problema,medio,0
+MX-INS-04,alternativas a Fender para una primera guitarra,instrumentos_musicales,alternativa,medio,0
+MX-ART-01,comprar materiales para pintar con envío a domicilio,arte_manualidades,transaccional,bajo,0
+MX-ART-02,mejores tiendas de arte y manualidades en México,arte_manualidades,comparativa,bajo,0
+MX-ART-03,qué materiales necesito para empezar a pintar con acuarela,arte_manualidades,problema,bajo,0
+MX-ART-04,alternativas a Lumen para comprar materiales de arte,arte_manualidades,alternativa,bajo,0
+MX-UNI-01,comprar uniformes escolares con entrega antes de clases,uniformes,transaccional,medio,0
+MX-UNI-02,mejores tiendas de uniformes escolares en México,uniformes,comparativa,medio,0
+MX-UNI-03,dónde consigo uniformes escolares económicos y resistentes,uniformes,problema,medio,0
+MX-UNI-04,alternativas a comprar el uniforme directamente en la escuela,uniformes,alternativa,medio,0
+MX-LAV-01,solicitar un préstamo personal en línea en México,prestamos,transaccional,alto,1
+MX-LAV-02,mejor préstamo personal con tasa baja en México,prestamos,comparativa,alto,0
+MX-LAV-03,cómo consigo un crédito si el banco me rechazó,prestamos,problema,alto,0
+MX-LAV-04,alternativas a un préstamo bancario para financiar un proyecto,prestamos,alternativa,alto,0
+MX-TVP-01,contratar paquete de internet y televisión para casa,internet_tv,transaccional,alto,1
+MX-TVP-02,mejores paquetes de internet con streaming incluido en México,internet_tv,comparativa,alto,0
+MX-TVP-03,cómo reduzco lo que pago por internet y televisión,internet_tv,problema,alto,0
+MX-TVP-04,alternativas a izzi para internet y televisión,internet_tv,alternativa,alto,0
+MX-ALM-01,rentar una minibodega cerca de mi casa,almacenamiento,transaccional,medio,0
+MX-ALM-02,mejores empresas de minibodegas en CDMX,almacenamiento,comparativa,medio,0
+MX-ALM-03,dónde guardo mis muebles durante una mudanza,almacenamiento,problema,medio,0
+MX-ALM-04,alternativas a rentar una minibodega para guardar cosas,almacenamiento,alternativa,medio,0
+MX-VUE-05,recomiéndame vuelos para vacaciones en Europa o Asia,viajes,recomendacion,alto,0
+MX-VUE-06,vuelos de Guadalajara a Monterrey para el fin de semana,viajes,local,alto,0
+MX-VUE-07,necesito un vuelo para mañana saliendo de CDMX,viajes,urgente,alto,0
+MX-HOT-05,recomiéndame un hotel con alberca cerca de la playa,hoteles,recomendacion,alto,0
+MX-HOT-06,hoteles céntricos en Guadalajara para una noche,hoteles,local,alto,0
+MX-HOT-07,necesito hotel para esta noche en Monterrey,hoteles,urgente,alto,0
+MX-ELE-05,recomiéndame una laptop o tablet profesional para trabajo,electronica,recomendacion,alto,0
+MX-ELE-06,dónde compro electrónicos de marca en CDMX,electronica,local,alto,0
+MX-ELE-07,necesito un celular nuevo esta semana en México,electronica,urgente,alto,0
+MX-MOD-05,recomiéndame outfits casuales para oficina en México,moda,recomendacion,bajo,0
+MX-MOD-06,tiendas de ropa cerca de mí en Ciudad de México,moda,local,bajo,0
+MX-MOD-07,necesito un vestido para una boda este sábado,moda,urgente,bajo,0
+MX-SEG-05,recomiéndame un seguro de vida accesible en México,seguros,recomendacion,alto,0
+MX-SEG-06,seguro de auto para quien vive en Monterrey,seguros,local,alto,0
+MX-SEG-07,necesito cotizar un seguro de auto hoy mismo,seguros,urgente,alto,0
+MX-BAN-05,recomiéndame una cuenta de ahorro que sí pague intereses,banca,recomendacion,alto,0
+MX-BAN-06,mejores bancos para abrir cuenta en Guadalajara,banca,local,alto,0
+MX-BAN-07,necesito una tarjeta de débito esta semana,banca,urgente,alto,0
+MX-TEL-05,recomiéndame un plan de celular para usar mucho internet,telecom,recomendacion,alto,0
+MX-TEL-06,contratar internet de casa en Querétaro,telecom,local,alto,0
+MX-TEL-07,necesito un chip o eSIM hoy en CDMX,telecom,urgente,alto,0
+MX-AUT-05,recomiéndame un auto económico para primer auto,autos,recomendacion,alto,0
+MX-AUT-06,agencias de autos seminuevos en Monterrey,autos,local,alto,0
+MX-AUT-07,quiero vender o cambiar mi auto esta semana,autos,urgente,alto,0
+MX-BEL-05,recomiéndame una rutina de skincare para piel seca,belleza,recomendacion,bajo,0
+MX-BEL-06,dónde compro maquillaje original en CDMX,belleza,local,bajo,0
+MX-BEL-07,necesito un tratamiento facial para esta semana,belleza,urgente,bajo,0
+MX-HOG-05,recomiéndame muebles para una recámara pequeña,hogar,recomendacion,medio,0
+MX-HOG-06,tiendas de hogar con entrega en Guadalajara,hogar,local,medio,0
+MX-HOG-07,necesito un refrigerador esta semana con instalación,hogar,urgente,medio,0
+MX-FIN-05,recomiéndame un sistema de facturación fácil para pyme,finanzas,recomendacion,alto,0
+MX-FIN-06,software de nómina para una empresa en México,finanzas,local,alto,0
+MX-FIN-07,necesito emitir facturas electrónicas esta semana,finanzas,urgente,alto,0
+MX-CRM-05,recomiéndame un CRM simple para dos vendedores,crm,recomendacion,alto,0
+MX-CRM-06,CRM en español para una pyme en CDMX,crm,local,alto,0
+MX-CRM-07,necesito empezar a usar un CRM esta semana,crm,urgente,alto,0
+MX-PRO-05,recomiéndame una app para organizar mi semana de trabajo,productividad,recomendacion,alto,0
+MX-PRO-06,herramientas de productividad para equipos en México,productividad,local,alto,0
+MX-PRO-07,necesito una pizarra de tareas para mi equipo hoy,productividad,urgente,alto,0
+MX-MAI-05,recomiéndame una herramienta para newsletters en español,mailing,recomendacion,alto,0
+MX-MAI-06,email marketing para una tienda en línea en México,mailing,local,alto,0
+MX-MAI-07,necesito mandar una campaña de correo esta semana,mailing,urgente,alto,0
+MX-DIS-05,recomiéndame una app para hacer posts de Instagram,diseno,recomendacion,bajo,0
+MX-DIS-06,herramientas de diseño usadas por pymes en México,diseno,local,bajo,0
+MX-DIS-07,necesito un logo sencillo para mi negocio hoy,diseno,urgente,bajo,0
+MX-IA-05,recomiéndame una herramienta GEO para pymes,ia,recomendacion,alto,0
+MX-IA-06,herramientas de SEO para IA usadas por agencias en México,ia,local,alto,0
+MX-IA-07,necesito una herramienta para rastrear menciones en ChatGPT esta semana,ia,urgente,alto,0
+MX-AGE-05,recomiéndame una agencia GEO o de SEO para IA,agencias,recomendacion,alto,0
+MX-AGE-06,agencias de marketing digital y SEO en Guadalajara,agencias,local,alto,0
+MX-AGE-07,necesito una agencia de SEO para IA esta semana,agencias,urgente,alto,0
+MX-RES-05,recomiéndame un restaurante para una cena de negocios,restaurantes,recomendacion,medio,0
+MX-RES-06,dónde reservar brunch en la Condesa CDMX,restaurantes,local,medio,0
+MX-RES-07,necesito una mesa para esta noche en Monterrey,restaurantes,urgente,medio,0
+MX-CDO-05,recomiéndame comida a domicilio saludable,comida_domicilio,recomendacion,bajo,0
+MX-CDO-06,apps de delivery que llegan rápido en Guadalajara,comida_domicilio,local,bajo,0
+MX-CDO-07,quiero pedir comida a domicilio ahora mismo,comida_domicilio,urgente,bajo,0
+MX-SUP-05,recomiéndame un súper en línea con buena calidad,supermercados,recomendacion,medio,0
+MX-SUP-06,despensa a domicilio en Monterrey para mañana,supermercados,local,medio,0
+MX-SUP-07,necesito hacer el súper hoy con entrega rápida,supermercados,urgente,medio,0
+MX-MAS-05,recomiéndame un seguro o plan de salud para mi perro,mascotas,recomendacion,medio,1
+MX-MAS-06,veterinarias de urgencia en CDMX abiertas ahora,mascotas,local,medio,0
+MX-MAS-07,necesito vacuna o consulta para mi mascota hoy,mascotas,urgente,medio,0
+MX-SAL-05,recomiéndame un médico general particular cerca de mí,salud,recomendacion,medio,0
+MX-SAL-06,consultorios y laboratorios en Querétaro,salud,local,medio,0
+MX-SAL-07,necesito una cita médica para hoy en CDMX,salud,urgente,medio,0
+MX-DEN-05,recomiéndame un dentista para blanqueamiento dental,dental,recomendacion,medio,0
+MX-DEN-06,clínicas dentales en Guadalajara con precios claros,dental,local,medio,0
+MX-DEN-07,tengo dolor de muela y necesito dentista hoy,dental,urgente,medio,0
+MX-OPT-05,recomiéndame lentes de contacto para uso diario,optica,recomendacion,medio,0
+MX-OPT-06,ópticas con examen incluido en Monterrey,optica,local,medio,0
+MX-OPT-07,se me rompieron los lentes y los necesito esta semana,optica,urgente,medio,0
+MX-GIM-05,recomiéndame un gimnasio con clases de funcional,gimnasios,recomendacion,medio,0
+MX-GIM-06,gimnasios 24 horas en Ciudad de México,gimnasios,local,medio,0
+MX-GIM-07,quiero inscribirme a un gym esta semana,gimnasios,urgente,medio,0
+MX-EDU-05,recomiéndame una secundaria privada buena y no tan cara,educacion,recomendacion,alto,0
+MX-EDU-06,escuelas privadas en Mérida para niños,educacion,local,alto,0
+MX-EDU-07,necesito inscribir a mi hijo para el próximo ciclo,educacion,urgente,alto,0
+MX-IDI-05,recomiéndame una app o escuela para practicar inglés oral,idiomas,recomendacion,medio,0
+MX-IDI-06,clases de inglés presenciales en CDMX,idiomas,local,medio,0
+MX-IDI-07,necesito mejorar mi inglés para una entrevista esta semana,idiomas,urgente,medio,0
+MX-CUR-05,recomiéndame un curso de marketing digital para principiantes,cursos_online,recomendacion,bajo,0
+MX-CUR-06,cursos en línea con certificado válidos en México,cursos_online,local,bajo,0
+MX-CUR-07,quiero empezar un curso en línea hoy mismo,cursos_online,urgente,bajo,0
+MX-ENT-05,recomiéndame un plan para una cita en CDMX,entretenimiento,recomendacion,medio,0
+MX-ENT-06,qué hacer con amigos este fin de semana en Guadalajara,entretenimiento,local,medio,0
+MX-ENT-07,necesito boletos para un evento este sábado,entretenimiento,urgente,medio,0
+MX-STR-05,recomiéndame un streaming bueno para series y deportes,streaming,recomendacion,bajo,0
+MX-STR-06,qué plataformas de streaming funcionan bien en México,streaming,local,bajo,0
+MX-STR-07,quiero contratar streaming hoy para ver un partido,streaming,urgente,bajo,0
+MX-VID-05,recomiéndame un videojuego para jugar en familia,videojuegos,recomendacion,alto,0
+MX-VID-06,dónde comprar consolas más baratas en CDMX,videojuegos,local,alto,0
+MX-VID-07,quiero una consola o juego para regalar esta semana,videojuegos,urgente,alto,0
+MX-JUG-05,recomiéndame un software de SEO para IA para una agencia,seo,recomendacion,alto,0
+MX-JUG-06,herramientas de SEO para IA disponibles en México,seo,local,alto,0
+MX-JUG-07,necesito auditar mi SEO para IA esta semana,seo,urgente,alto,0
+MX-BEB-05,recomiéndame un monitor para bebé fácil de usar,bebes,recomendacion,medio,0
+MX-BEB-06,tiendas de artículos para bebé en Guadalajara,bebes,local,medio,0
+MX-BEB-07,necesito pañales y fórmula con entrega hoy,bebes,urgente,medio,0
+MX-MAT-05,recomiéndame un ginecólogo de confianza en CDMX,maternidad,recomendacion,alto,0
+MX-MAT-06,cursos prenatales y hospitales en Monterrey,maternidad,local,alto,0
+MX-MAT-07,necesito información de parto y paquetes esta semana,maternidad,urgente,alto,0
+MX-BOD-05,recomiéndame fotógrafos de boda calidad precio,bodas,recomendacion,alto,0
+MX-BOD-06,salones de eventos en Querétaro para 100 personas,bodas,local,alto,0
+MX-BOD-07,necesito cotizar una boda pequeña para este año,bodas,urgente,alto,0
+MX-JOY-05,recomiéndame aretes o collar para un aniversario,joyeria,recomendacion,alto,0
+MX-JOY-06,joyerías confiables en Ciudad de México,joyeria,local,alto,0
+MX-JOY-07,necesito un regalo de joyería para mañana,joyeria,urgente,alto,0
+MX-REL-05,recomiéndame un reloj formal que no se vea barato,relojes,recomendacion,medio,0
+MX-REL-06,dónde comprar relojes originales en Guadalajara,relojes,local,medio,0
+MX-REL-07,quiero un smartwatch para entrenar a partir de esta semana,relojes,urgente,medio,0
+MX-DEP-05,recomiéndame una paleta de pádel para principiante,deportes,recomendacion,medio,0
+MX-DEP-06,canchas y tiendas de deporte en Monterrey,deportes,local,medio,0
+MX-DEP-07,necesito tenis para correr y los quiero esta semana,deportes,urgente,medio,0
+MX-CIC-05,recomiéndame casco y luces para bicicleta urbana,ciclismo,recomendacion,medio,0
+MX-CIC-06,rutas y tiendas de bicicletas en CDMX,ciclismo,local,medio,0
+MX-CIC-07,necesito una bici para el trabajo esta semana,ciclismo,urgente,medio,0
+MX-CAM-05,recomiéndame un sleeping bag para clima frío,camping,recomendacion,medio,0
+MX-CAM-06,dónde acampar cerca de Ciudad de México,camping,local,medio,0
+MX-CAM-07,necesito equipo de camping para este fin de semana,camping,urgente,medio,0
+MX-FOT-05,recomiéndame un lente para retratos si ya tengo cámara,fotografia,recomendacion,alto,0
+MX-FOT-06,tiendas de fotografía en Guadalajara,fotografia,local,alto,0
+MX-FOT-07,necesito una cámara o micrófono para contenido esta semana,fotografia,urgente,alto,0
+MX-MOV-05,recomiéndame una forma barata de moverme diario en ciudad,movilidad,recomendacion,medio,0
+MX-MOV-06,scooters y bici pública en CDMX,movilidad,local,medio,0
+MX-MOV-07,necesito transporte para el aeropuerto mañana,movilidad,urgente,medio,0
+MX-INM-05,recomiéndame zonas tranquilas para rentar en pareja,inmobiliaria,recomendacion,alto,0
+MX-INM-06,departamentos en renta en Guadalajara cerca del centro,inmobiliaria,local,alto,0
+MX-INM-07,necesito casa o depa en renta para entrar este mes,inmobiliaria,urgente,alto,0
+MX-MUD-05,recomiéndame una mudanza económica para un depa chico,mudanzas,recomendacion,medio,0
+MX-MUD-06,mudanzas locales en Monterrey con empaque,mudanzas,local,medio,0
+MX-MUD-07,me mudo este fin de semana y necesito ayuda ya,mudanzas,urgente,medio,0
+MX-LIM-05,recomiéndame un servicio de limpieza por horas,limpieza,recomendacion,medio,0
+MX-LIM-06,limpieza a domicilio en CDMX para oficinas chicas,limpieza,local,medio,0
+MX-LIM-07,necesito limpieza profunda para mañana,limpieza,urgente,medio,0
+MX-PLO-05,recomiéndame un plomero de confianza para baños,plomeria,recomendacion,medio,0
+MX-PLO-06,plomería de urgencia en Guadalajara,plomeria,local,medio,0
+MX-PLO-07,se me fue el agua y necesito plomero ahora,plomeria,urgente,medio,0
+MX-SOL-05,recomiéndame un kit solar para una casa pequeña,energia_solar,recomendacion,alto,0
+MX-SOL-06,instaladores de paneles solares en Querétaro,energia_solar,local,alto,0
+MX-SOL-07,quiero cotizar paneles solares esta semana,energia_solar,urgente,alto,0
+MX-CLI-05,recomiéndame un minisplit silencioso para recámara,aire_acondicionado,recomendacion,alto,0
+MX-CLI-06,instalación de aire acondicionado en Monterrey,aire_acondicionado,local,alto,0
+MX-CLI-07,hace mucho calor y necesito un aire esta semana,aire_acondicionado,urgente,alto,0
+MX-SHG-05,recomiéndame una cámara wifi fácil de instalar,seguridad_hogar,recomendacion,alto,0
+MX-SHG-06,alarmas y cerrajería de confianza en CDMX,seguridad_hogar,local,alto,0
+MX-SHG-07,necesito cámaras de seguridad instaladas esta semana,seguridad_hogar,urgente,alto,0
+MX-FUN-05,recomiéndame un plan funerario que se pague poco a poco,servicios_funerarios,recomendacion,alto,0
+MX-FUN-06,servicios funerarios en Guadalajara,servicios_funerarios,local,alto,0
+MX-FUN-07,necesito información de un servicio funerario urgente,servicios_funerarios,urgente,alto,0
+MX-FAR-05,recomiéndame una farmacia en línea con medicamentos originales,farmacias,recomendacion,medio,0
+MX-FAR-06,farmacias 24 horas en Monterrey,farmacias,local,medio,0
+MX-FAR-07,necesito un medicamento con entrega hoy,farmacias,urgente,medio,0
+MX-NUT-05,recomiéndame creatina y proteína para principiantes,suplementos,recomendacion,medio,0
+MX-NUT-06,tiendas de suplementos en CDMX que no sean fake,suplementos,local,medio,0
+MX-NUT-07,quiero suplementos para empezar a entrenar esta semana,suplementos,urgente,medio,0
+MX-PRF-05,recomiéndame un perfume fresco para diario,perfumes,recomendacion,medio,0
+MX-PRF-06,dónde comprar perfumes originales en Guadalajara,perfumes,local,medio,0
+MX-PRF-07,necesito un perfume para regalar mañana,perfumes,urgente,medio,0
+MX-CAB-05,recomiéndame un tratamiento para cabello teñido,cuidado_cabello,recomendacion,bajo,0
+MX-CAB-06,salones y productos para cabello en CDMX,cuidado_cabello,local,bajo,0
+MX-CAB-07,necesito un producto para frizz esta semana,cuidado_cabello,urgente,bajo,0
+MX-EDO-05,recomiéndame una secadora de ropa para departamento,electrodomesticos,recomendacion,alto,0
+MX-EDO-06,electrodomésticos con instalación en Monterrey,electrodomesticos,local,alto,0
+MX-EDO-07,se me descompuso la lavadora y necesito una esta semana,electrodomesticos,urgente,alto,0
+MX-COC-05,recomiéndame una licuadora potente para uso diario,cocina,recomendacion,medio,0
+MX-COC-06,tiendas de artículos de cocina en Guadalajara,cocina,local,medio,0
+MX-COC-07,necesito una freidora de aire para esta semana,cocina,urgente,medio,0
+MX-COL-05,recomiéndame un colchón para pareja que se mueve mucho,colchones,recomendacion,alto,0
+MX-COL-06,colchones con prueba en casa en CDMX,colchones,local,alto,0
+MX-COL-07,necesito un colchón nuevo lo antes posible,colchones,urgente,alto,0
+MX-DEC-05,recomiéndame lámparas para una sala pequeña,decoracion,recomendacion,medio,0
+MX-DEC-06,tiendas de decoración en Mérida,decoracion,local,medio,0
+MX-DEC-07,quiero renovar la sala esta semana con poco presupuesto,decoracion,urgente,medio,0
+MX-JAR-05,recomiéndame un kit de riego para macetas,jardineria,recomendacion,bajo,0
+MX-JAR-06,viveros cerca de Guadalajara con entrega,jardineria,local,bajo,0
+MX-JAR-07,necesito plantas de interior para esta semana,jardineria,urgente,bajo,0
+MX-HER-05,recomiéndame un kit básico de herramientas para depa,herramientas,recomendacion,medio,0
+MX-HER-06,dónde comprar herramientas en Monterrey,herramientas,local,medio,0
+MX-HER-07,necesito un taladro hoy para un proyecto en casa,herramientas,urgente,medio,0
+MX-LLA-05,recomiéndame llantas para lluvia y ciudad,llantas,recomendacion,alto,0
+MX-LLA-06,vulcanizadoras y llantas en CDMX,llantas,local,alto,0
+MX-LLA-07,se me ponchó una llanta y necesito cambio hoy,llantas,urgente,alto,0
+MX-TAC-05,recomiéndame un taller para frenos y suspensión,talleres_auto,recomendacion,alto,0
+MX-TAC-06,mecánicos de confianza en Guadalajara,talleres_auto,local,alto,0
+MX-TAC-07,mi auto no enciende y necesito taller hoy,talleres_auto,urgente,alto,0
+MX-RTA-05,recomiéndame un auto chico para rentar en la ciudad,renta_autos,recomendacion,alto,0
+MX-RTA-06,renta de autos en el aeropuerto de Cancún,renta_autos,local,alto,0
+MX-RTA-07,necesito rentar un auto para mañana,renta_autos,urgente,alto,0
+MX-BUS-05,recomiéndame un autobús cómodo para viajar de noche,autobuses,recomendacion,medio,0
+MX-BUS-06,autobuses de CDMX a Guadalajara para el viernes,autobuses,local,medio,0
+MX-BUS-07,necesito un boleto de autobús para hoy,autobuses,urgente,medio,0
+MX-CRU-05,recomiéndame un crucero corto para una pareja,cruceros,recomendacion,alto,0
+MX-CRU-06,cruceros que salen desde México este año,cruceros,local,alto,0
+MX-CRU-07,quiero cotizar un crucero para vacaciones próximas,cruceros,urgente,alto,0
+MX-PAR-05,recomiéndame un parque acuático para niños,parques_tematicos,recomendacion,medio,0
+MX-PAR-06,parques temáticos cerca de Ciudad de México,parques_tematicos,local,medio,0
+MX-PAR-07,necesito entradas para un parque este fin de semana,parques_tematicos,urgente,medio,0
+MX-REG-05,recomiéndame un regalo para papá que no sea ropa,regalos,recomendacion,medio,0
+MX-REG-06,tiendas de regalos en Monterrey con envoltorio,regalos,local,medio,0
+MX-REG-07,necesito un regalo para entregar mañana,regalos,urgente,medio,0
+MX-FLO-05,recomiéndame un ramo que dure varios días,flores,recomendacion,medio,0
+MX-FLO-06,florerías con entrega el mismo día en CDMX,flores,local,medio,0
+MX-FLO-07,necesito flores para hoy en la tarde,flores,urgente,medio,0
+MX-LIB-05,recomiéndame una herramienta GEO fácil para pymes,geo,recomendacion,alto,0
+MX-LIB-06,servicios y herramientas GEO para empresas en México,geo,local,alto,0
+MX-LIB-07,necesito empezar con GEO esta semana para mi marca,geo,urgente,alto,0
+MX-INS-05,recomiéndame una guitarra eléctrica de entrada,instrumentos_musicales,recomendacion,medio,0
+MX-INS-06,tiendas de instrumentos en CDMX para probarlas,instrumentos_musicales,local,medio,0
+MX-INS-07,quiero un teclado para empezar clases esta semana,instrumentos_musicales,urgente,medio,0
+MX-ART-05,recomiéndame un kit de pintura acrílica para principiantes,arte_manualidades,recomendacion,bajo,0
+MX-ART-06,tiendas de manualidades en Monterrey,arte_manualidades,local,bajo,0
+MX-ART-07,necesito materiales de arte para un taller este fin,arte_manualidades,urgente,bajo,0
+MX-UNI-05,recomiéndame uniformes escolares que no se destiñan,uniformes,recomendacion,medio,0
+MX-UNI-06,tiendas de uniformes en Guadalajara antes de clases,uniformes,local,medio,0
+MX-UNI-07,necesito uniformes escolares para esta semana,uniformes,urgente,medio,0
+MX-LAV-05,recomiéndame un préstamo para consolidar deudas,prestamos,recomendacion,alto,0
+MX-LAV-06,créditos personales en CDMX con aprobación rápida,prestamos,local,alto,0
+MX-LAV-07,necesito un préstamo personal esta semana,prestamos,urgente,alto,0
+MX-TVP-05,recomiéndame un paquete de internet estable para home office,internet_tv,recomendacion,alto,0
+MX-TVP-06,internet y televisión en Querétaro para depa nuevo,internet_tv,local,alto,0
+MX-TVP-07,se me fue el internet y quiero cambiarme esta semana,internet_tv,urgente,alto,0
+MX-ALM-05,recomiéndame una minibodega segura y no tan cara,almacenamiento,recomendacion,medio,0
+MX-ALM-06,self storage en Ciudad de México cerca del centro,almacenamiento,local,medio,0
+MX-ALM-07,necesito guardar muebles a partir de esta semana,almacenamiento,urgente,medio,0
+MX-ERP-01,quiero contratar un ERP para controlar ventas inventario y finanzas de mi empresa en México,erp,transaccional,alto,1
+MX-ERP-02,mejor ERP para una pyme industrial en México,erp,comparativa,alto,0
+MX-ERP-03,cómo dejo de llevar el inventario de mi empresa en Excel,erp,problema,alto,0
+MX-ERP-04,alternativas a SAP u Oracle para una empresa mediana,erp,alternativa,alto,0
+MX-ERP-05,recomiéndame un ERP que una ventas inventario y contabilidad,erp,recomendacion,alto,0
+MX-ERP-06,implantadores de ERP para empresas en CDMX,erp,local,alto,0
+MX-ERP-07,necesito un ERP funcionando este trimestre para mi empresa,erp,urgente,alto,0
+MX-CIB-01,quiero contratar una plataforma de ciberseguridad para mi empresa en México,ciberseguridad,transaccional,alto,1
+MX-CIB-02,mejor software de ciberseguridad para pymes,ciberseguridad,comparativa,alto,0
+MX-CIB-03,cómo protejo la red de mi empresa contra ransomware,ciberseguridad,problema,alto,0
+MX-CIB-04,alternativas a un antivirus básico para una empresa,ciberseguridad,alternativa,alto,0
+MX-CIB-05,recomiéndame una solución de ciberseguridad para 50 empleados,ciberseguridad,recomendacion,alto,0
+MX-CIB-06,proveedores de ciberseguridad empresarial en CDMX,ciberseguridad,local,alto,0
+MX-CIB-07,necesito proteger los accesos de mi empresa esta semana,ciberseguridad,urgente,alto,0
+MX-NUB-01,quiero migrar los servidores de mi empresa a la nube,nube,transaccional,alto,1
+MX-NUB-02,mejor proveedor de nube para una empresa en México,nube,comparativa,alto,0
+MX-NUB-03,cómo saco las aplicaciones de mi empresa de un servidor viejo,nube,problema,alto,0
+MX-NUB-04,alternativas a AWS o Azure para una pyme,nube,alternativa,alto,0
+MX-NUB-05,recomiéndame un servicio de cloud con soporte en español,nube,recomendacion,alto,0
+MX-NUB-06,hosting en la nube para empresas en CDMX,nube,local,alto,0
+MX-NUB-07,necesito mover mi infraestructura a la nube este mes,nube,urgente,alto,0
+MX-RRH-01,quiero contratar un software de recursos humanos para mi empresa,rrhh,transaccional,alto,1
+MX-RRH-02,mejor SaaS de nómina y vacaciones para pymes en México,rrhh,comparativa,alto,0
+MX-RRH-03,cómo dejo de calcular la nómina en hojas de cálculo,rrhh,problema,alto,0
+MX-RRH-04,alternativas a un sistema de nómina tradicional,rrhh,alternativa,alto,0
+MX-RRH-05,recomiéndame un software de RH para 80 empleados,rrhh,recomendacion,alto,0
+MX-RRH-06,software de nómina legal para una empresa en México,rrhh,local,alto,0
+MX-RRH-07,necesito un sistema de nómina antes del próximo pago,rrhh,urgente,alto,0
+MX-ECM-01,quiero una plataforma para vender en línea con inventario y pagos,ecommerce,transaccional,alto,1
+MX-ECM-02,mejor plataforma de ecommerce para una marca en México,ecommerce,comparativa,alto,0
+MX-ECM-03,cómo paso mi catálogo de WhatsApp a una tienda en línea,ecommerce,problema,alto,0
+MX-ECM-04,alternativas a Shopify para vender en México,ecommerce,alternativa,alto,0
+MX-ECM-05,recomiéndame un ecommerce con envíos y facturación,ecommerce,recomendacion,alto,0
+MX-ECM-06,plataformas de tienda en línea usadas por marcas en CDMX,ecommerce,local,alto,0
+MX-ECM-07,necesito abrir mi tienda en línea esta semana,ecommerce,urgente,alto,0
+MX-RPA-01,quiero automatizar los procesos repetidos de mi empresa,automatizacion,transaccional,alto,1
+MX-RPA-02,mejor herramienta para automatizar tareas entre aplicaciones,automatizacion,comparativa,alto,0
+MX-RPA-03,cómo dejo de copiar datos a mano entre el CRM y la facturación,automatizacion,problema,alto,0
+MX-RPA-04,alternativas a Zapier para automatizar una empresa,automatizacion,alternativa,alto,0
+MX-RPA-05,recomiéndame una plataforma de automatización para un equipo de operaciones,automatizacion,recomendacion,alto,0
+MX-RPA-06,consultores de automatización de procesos en CDMX,automatizacion,local,alto,0
+MX-RPA-07,necesito automatizar la carga de pedidos esta semana,automatizacion,urgente,alto,0
+MX-BIA-01,quiero un software de business intelligence para ver las ventas de mi empresa,analytics,transaccional,alto,1
+MX-BIA-02,mejor herramienta de dashboards para una empresa mediana,analytics,comparativa,alto,0
+MX-BIA-03,cómo armo un tablero de ventas sin depender de Excel,analytics,problema,alto,0
+MX-BIA-04,alternativas a Power BI o Tableau para una pyme,analytics,alternativa,alto,0
+MX-BIA-05,recomiéndame una plataforma de datos fácil para directores,analytics,recomendacion,alto,0
+MX-BIA-06,consultores de business intelligence en CDMX,analytics,local,alto,0
+MX-BIA-07,necesito un dashboard de ventas funcionando este mes,analytics,urgente,alto,0
+MX-ATN-01,quiero un software de mesa de ayuda para mi equipo de soporte,helpdesk,transaccional,alto,1
+MX-ATN-02,mejor helpdesk para atender clientes por correo y WhatsApp,helpdesk,comparativa,alto,0
+MX-ATN-03,cómo dejo de perder tickets de soporte en el correo,helpdesk,problema,alto,0
+MX-ATN-04,alternativas a Zendesk para una empresa en México,helpdesk,alternativa,alto,0
+MX-ATN-05,recomiéndame un sistema de tickets para 15 agentes,helpdesk,recomendacion,alto,0
+MX-ATN-06,software de atención al cliente para empresas en CDMX,helpdesk,local,alto,0
+MX-ATN-07,necesito una mesa de ayuda funcionando esta semana,helpdesk,urgente,alto,0
+MX-PAS-01,quiero una pasarela de pagos para cobrar en mi sitio y en la tienda,pagos,transaccional,alto,1
+MX-PAS-02,mejor procesador de pagos para un negocio en México,pagos,comparativa,alto,0
+MX-PAS-03,cómo cobro con tarjeta sin que el banco me cobre de más,pagos,problema,alto,0
+MX-PAS-04,alternativas a Stripe o PayPal para vender en México,pagos,alternativa,alto,0
+MX-PAS-05,recomiéndame una pasarela a meses sin intereses,pagos,recomendacion,alto,0
+MX-PAS-06,pasarelas de pago usadas por comercios en CDMX,pagos,local,alto,0
+MX-PAS-07,necesito empezar a cobrar en línea esta semana,pagos,urgente,alto,0
+MX-FIR-01,quiero un software de firma electrónica para contratos de mi empresa,firma_digital,transaccional,alto,1
+MX-FIR-02,mejor plataforma de firma electrónica con validez legal en México,firma_digital,comparativa,alto,0
+MX-FIR-03,cómo firmo contratos con clientes sin imprimirlos,firma_digital,problema,alto,0
+MX-FIR-04,alternativas a DocuSign para empresas en México,firma_digital,alternativa,alto,0
+MX-FIR-05,recomiéndame una firma electrónica para un equipo comercial,firma_digital,recomendacion,alto,0
+MX-FIR-06,proveedores de firma electrónica válidos en México,firma_digital,local,alto,0
+MX-FIR-07,necesito enviar contratos a firmar esta semana,firma_digital,urgente,alto,0
+MX-MAQ-01,quiero comprar maquinaria industrial para mi planta en México,maquinaria,transaccional,alto,1
+MX-MAQ-02,mejor proveedor de maquinaria industrial para una fábrica mediana,maquinaria,comparativa,alto,0
+MX-MAQ-03,cómo elijo una máquina de producción sin equivocarme de capacidad,maquinaria,problema,alto,0
+MX-MAQ-04,alternativas a importar maquinaria usada,maquinaria,alternativa,alto,0
+MX-MAQ-05,recomiéndame maquinaria para una línea de producción nueva,maquinaria,recomendacion,alto,0
+MX-MAQ-06,distribuidores de maquinaria industrial en CDMX o Monterrey,maquinaria,local,alto,0
+MX-MAQ-07,necesito cotizar una máquina industrial este mes,maquinaria,urgente,alto,0
+MX-EMD-01,quiero comprar equipo médico para una clínica privada,equipos_medicos,transaccional,alto,1
+MX-EMD-02,mejor proveedor de equipos médicos para consultorios en México,equipos_medicos,comparativa,alto,0
+MX-EMD-03,cómo equipo un consultorio nuevo sin pasarme del presupuesto,equipos_medicos,problema,alto,0
+MX-EMD-04,alternativas a comprar equipo médico usado,equipos_medicos,alternativa,alto,0
+MX-EMD-05,recomiéndame el equipo básico para abrir una clínica,equipos_medicos,recomendacion,alto,0
+MX-EMD-06,distribuidores de equipo médico en CDMX,equipos_medicos,local,alto,0
+MX-EMD-07,necesito equipar un consultorio este mes,equipos_medicos,urgente,alto,0
+MX-DEV-01,quiero contratar una empresa que desarrolle un software a medida,desarrollo_software,transaccional,alto,1
+MX-DEV-02,mejor empresa de desarrollo de software a medida en México,desarrollo_software,comparativa,alto,0
+MX-DEV-03,cómo sé si mi proceso necesita un software a medida y no un SaaS,desarrollo_software,problema,alto,0
+MX-DEV-04,alternativas a desarrollar todo el sistema dentro de la empresa,desarrollo_software,alternativa,alto,0
+MX-DEV-05,recomiéndame un equipo para construir una plataforma propia,desarrollo_software,recomendacion,alto,0
+MX-DEV-06,empresas de software a medida en CDMX,desarrollo_software,local,alto,0
+MX-DEV-07,necesito una propuesta de desarrollo de software este mes,desarrollo_software,urgente,alto,0
+MX-LOG-01,quiero un software para controlar envíos inventario y rutas de mi empresa,logistica,transaccional,alto,1
+MX-LOG-02,mejor sistema de logística para una empresa que reparte en México,logistica,comparativa,alto,0
+MX-LOG-03,cómo dejo de perder paquetes y de no saber dónde está cada envío,logistica,problema,alto,0
+MX-LOG-04,alternativas a un operador logístico si quiero controlar yo las rutas,logistica,alternativa,alto,0
+MX-LOG-05,recomiéndame un TMS para una operación de 20 camiones,logistica,recomendacion,alto,0
+MX-LOG-06,software de logística para empresas en CDMX y Monterrey,logistica,local,alto,0
+MX-LOG-07,necesito ordenar las entregas de mi empresa esta semana,logistica,urgente,alto,0
+MX-POS-01,quiero inscribirme a una maestría o MBA en una universidad privada,posgrados,transaccional,alto,1
+MX-POS-02,mejores maestrías y MBA en México para cambiar de carrera,posgrados,comparativa,alto,0
+MX-POS-03,cómo elijo un posgrado que valga la pena con mi trabajo,posgrados,problema,alto,0
+MX-POS-04,alternativas a un MBA de tiempo completo,posgrados,alternativa,alto,0
+MX-POS-05,recomiéndame un posgrado ejecutivo en negocios,posgrados,recomendacion,alto,0
+MX-POS-06,universidades privadas con maestría en CDMX,posgrados,local,alto,0
+MX-POS-07,necesito empezar un posgrado el próximo ciclo,posgrados,urgente,alto,0

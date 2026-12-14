@@ -1,0 +1,104 @@
+{
+  "completed_at": "2026-08-15T09:18:26.120814Z",
+  "elapsed_seconds": 33.865,
+  "http_status": 200,
+  "prompt": "Quiero comprar una consola de videojuegos, compara precios y promociones en México.",
+  "prompt_index": 8,
+  "request": {
+    "country": "MX",
+    "include": {
+      "ads": true
+    },
+    "prompt": "Quiero comprar una consola de videojuegos, compara precios y promociones en México."
+  },
+  "response_headers": {
+    "access-control-allow-credentials": "true",
+    "access-control-allow-headers": "DNT,X-CustomHeader,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Authorization",
+    "access-control-allow-methods": "GET, POST, PUT, DELETE, OPTIONS",
+    "access-control-allow-origin": "*",
+    "access-control-max-age": "1728000",
+    "connection": "keep-alive",
+    "content-length": "5377",
+    "content-type": "application/json; charset=utf-8",
+    "date": "Sat, 15 Aug 2026 09:18:26 GMT",
+    "etag": "W/\"1501-EBgEGkXghL8AOwK8Q8k6btoqpEw\"",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "x-concurrency-current": "4",
+    "x-concurrency-limit": "20",
+    "x-concurrency-remaining": "16",
+    "x-credits-charged": "9",
+    "x-credits-remaining": "236501",
+    "x-latency-ms": "33454",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "999",
+    "x-request-id": "49dab9e1-e1df-423a-a99f-8a363a72a598"
+  },
+  "response_json": {
+    "result": {
+      "ads": [
+        {
+          "adsResponseIndex": 2,
+          "brand": {
+            "favicon": null,
+            "name": "trivago",
+            "url": "https://www.trivago.com.mx/es-MX/srl?search=100-349001&themeId=600&cip=5225000055&cip_tc=MX_GPT_Item_ItemHotel_DelPortal_349001_oCPC&cipc=sem&sem_campaignid=%7Bcampaign_id%7D&sem_adgroupid=%7Bad_group_id%7D&sem_creativeid=%7Bad_id%7D&oppref=gAAAAABqgC7cObaPpXxVzhl6_b5L3hWWynLmnVW8rGn1t55Exdt0cB_jrRleWCFdYK8DTM5goYRK9-Z7mWXaxyTr3yPAPt6WzMw3Kj0FsLoL1Wmd52UYsPMw&olref=gAAAAABqgC7ccGRk07XnI4Gsr1xWTgPTqcrJao6yoqdR1YvlLX1vhvUE0t9JFO52zz7bDJLAl_LrC-Uah3YWft_etiHUaRvHM3c7TdB5Z71-zSTE_Gm8MLOjpMMr1pJFJG4PeKZ0qxZKn-a21QUku5kGN7j6SVwbiQw"
+          },
+          "cards": [
+            {
+              "body": "Compara precios y disponibilidad",
+              "image": "https://bzrcdn.openai.com/tessera/a422c150f1ac5e628400a197dcd11c8e.webp",
+              "title": "Del Portal",
+              "url": "https://www.trivago.com.mx/es-MX/srl?search=100-349001&themeId=600&cip=5225000055&cip_tc=MX_GPT_Item_ItemHotel_DelPortal_349001_oCPC&cipc=sem&sem_campaignid=%7Bcampaign_id%7D&sem_adgroupid=%7Bad_group_id%7D&sem_creativeid=%7Bad_id%7D&oppref=gAAAAABqgC7cObaPpXxVzhl6_b5L3hWWynLmnVW8rGn1t55Exdt0cB_jrRleWCFdYK8DTM5goYRK9-Z7mWXaxyTr3yPAPt6WzMw3Kj0FsLoL1Wmd52UYsPMw&olref=gAAAAABqgC7ccGRk07XnI4Gsr1xWTgPTqcrJao6yoqdR1YvlLX1vhvUE0t9JFO52zz7bDJLAl_LrC-Uah3YWft_etiHUaRvHM3c7TdB5Z71-zSTE_Gm8MLOjpMMr1pJFJG4PeKZ0qxZKn-a21QUku5kGN7j6SVwbiQw"
+            }
+          ],
+          "rendered": true,
+          "visibility": "allowed"
+        }
+      ],
+      "citationPills": [
+        {
+          "citationPillId": 0,
+          "domain": "promodescuentos.com",
+          "label": "Ofertas y promociones de Consolas ⇒ agosto 2026",
+          "position": 1,
+          "type": "groupedWebpage",
+          "url": "https://www.promodescuentos.com/grupo/consolas?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 1,
+          "domain": "techradar.com",
+          "label": "Nintendo is now warning customers about upcoming Switch 2 price hike in stores - and it's a reminder to buy ASAP if you want one",
+          "position": 2,
+          "type": "groupedWebpage",
+          "url": "https://www.techradar.com/gaming/nintendo/nintendo-is-now-warning-customers-about-upcoming-switch-2-price-hike-in-stores-and-its-a-reminder-to-buy-asap-if-you-want-one?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 1,
+          "domain": "global.techradar.com",
+          "label": "Los precios de las consolas Xbox están a punto de subir por segunda vez en un año, justo antes del lanzamiento de GTA VI",
+          "type": "groupedWebpage",
+          "url": "https://global.techradar.com/es-mx/gaming/xbox-series-x-s/los-precios-de-las-consolas-xbox-estan-a-punto-de-subir-por-segunda-vez-en-un-ano-justo-antes-del-lanzamiento-de-gta-vi?utm_source=chatgpt.com"
+        }
+      ],
+      "model": null,
+      "sources": [
+        {
+          "footnote": true,
+          "label": "Ofertas y promociones de Consolas ⇒ agosto 2026",
+          "position": 1,
+          "url": "https://www.promodescuentos.com/grupo/consolas?utm_source=chatgpt.com"
+        },
+        {
+          "footnote": true,
+          "label": "Nintendo is now warning customers about upcoming Switch 2 price hike in stores - and it's a reminder to buy ASAP if you want one",
+          "position": 2,
+          "url": "https://www.techradar.com/gaming/nintendo/nintendo-is-now-warning-customers-about-upcoming-switch-2-price-hike-in-stores-and-its-a-reminder-to-buy-asap-if-you-want-one?utm_source=chatgpt.com"
+        }
+      ],
+      "text": "Sí. Revisé precios disponibles en México hoy, 15 de agosto de 2026. Los precios pueden cambiar rápidamente, pero estas son las opciones que destacan ahora:\nConsolaPrecio encontradoTiendaQué destaca\nXbox Series S 512 GB$6,990SorianaLa entrada más barata a esta generación\nNintendo Switch 2$9,990SorianaHíbrida, portátil + TV\nPS5 Digital$11,599SanbornsIncluye Astro Bot + Gran Turismo 7\nPS5 825 GB$12,499LiverpoolVersión con unidad de disco\nNintendo Switch 2 + Mario Kart World$11,390Sam's ClubBundle con juego\nXbox Series X 1 TB$13,995ChedrauiMás potente que Series S\nPS5 Pro$21,999Game CenterGama alta\n\n\nLos precios proceden de resultados de compra actuales; por ejemplo, la Series S aparece desde $6,990, la Switch 2 desde $9,990 y la PS5 Digital con juegos en $11,599. \n\nXbox Series S 512GB★ 4.9 · 42 reseñas$6,990.00 · Soriana.com y otrosNintendo Switch 2★ 4.8 · 141 reseñas$9,990.00 · Soriana.com y otrosPS5 Digital + Astro Bot + Gran Turismo 7$11,599.00 · Sanborns y otrosPS5 825GB★ 5.0 · 2 reseñas$12,499.00 ahora · LiverpoolNintendo Switch 2 + Mario Kart World$11,390.00 ahora · Sam's Club y otrosXbox Series X 1TB★ 4.8 · 50,000 reseñas$13,995.00 · Chedraui y otrosPlayStation 5 Pro★ 4.7 · 440 reseñas$21,999.00 · Game Center y otros🏆 Lo que yo compraría\n\nMejor precio: Xbox Series S por $6,990. Ideal si quieres gastar lo mínimo y jugar principalmente en digital.\nMejor relación precio/experiencia: Nintendo Switch 2 + Mario Kart World por $11,390. Además de la consola, ya tienes un juego.\nMejor para juegos AAA: PS5 Digital por $11,599 con dos juegos. Es especialmente interesante por el contenido incluido.\nMejor si compras juegos físicos: PS5 con disco por $12,499.\nMayor potencia: PS5 Pro, pero a ~$22,000 el salto de precio es considerable.\n\nOjo con el momento de compra: Nintendo anunció un aumento internacional del precio de Switch 2 a partir del 1 de septiembre de 2026, mientras que Xbox también ha aplicado aumentos de precio en agosto. \n Así que si te interesa una Switch 2, agosto puede ser un momento especialmente bueno para comprarla.\nSi me dices tu presupuesto (por ejemplo, $7,000, $10,000, $15,000) y si prefieres PlayStation, Xbox o Nintendo, puedo comparar las mejores ofertas actuales y decirte cuál tiene la mejor promoción/precio final."
+    },
+    "success": true
+  },
+  "started_at": "2026-08-15T09:17:52.255893Z"
+}

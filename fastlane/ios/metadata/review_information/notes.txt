@@ -1,0 +1,26 @@
+Guideline 3.1.1 / 3.1.3(b) / 3.1.2
+
+CreceRank on iOS sells the same digital plans as the website, using auto-renewable subscriptions (In-App Purchase). A subscription bought on the web with the same account also unlocks that plan in the app. The app has no link to an external checkout and no other payment method.
+
+Where to subscribe
+1. Sign in with the demo account in App Review Information. Its free trial has ended, so the subscription screen opens right after sign in.
+2. Choose Inicial, Profesional, or Agencia, monthly (Mensual) or yearly (Anual).
+3. Tap Suscribirme. StoreKit presents the App Store payment sheet.
+4. After the purchase the app reloads with the plan active. The same plans are also in Perfil → Pagos.
+5. Restaurar compras (Restore purchases) and Gestionar suscripción (Manage subscription) are below the plan cards.
+
+Each plan card shows the subscription name, its length, and the price the App Store charges. Términos de uso (EULA) and Política de privacidad are linked at the bottom of the subscription screen and in the App Store description.
+
+Product IDs (one subscription group)
+- com.crecerank.app.inicial.month
+- com.crecerank.app.inicial.year
+- com.crecerank.app.profesional.month
+- com.crecerank.app.profesional.year
+- com.crecerank.app.agencia.month
+- com.crecerank.app.agencia.year
+
+Sandbox: complete the purchase with a Sandbox Apple ID. The plan updates after Apple's signed transaction is verified on our server.
+
+The app is built for iPhone and runs on iPad in compatibility mode.
+
+Account deletion: Perfil → Cuenta → Eliminar cuenta.

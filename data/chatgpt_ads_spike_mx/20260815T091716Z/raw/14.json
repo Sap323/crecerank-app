@@ -1,0 +1,15 @@
+{
+  "completed_at": "2026-08-15T09:20:56.201957Z",
+  "elapsed_seconds": 120.31,
+  "error": "ReadTimeout: The read operation timed out",
+  "prompt": "¿Dónde puedo comprar un auto seminuevo financiado en México?",
+  "prompt_index": 14,
+  "request": {
+    "country": "MX",
+    "include": {
+      "ads": true
+    },
+    "prompt": "¿Dónde puedo comprar un auto seminuevo financiado en México?"
+  },
+  "started_at": "2026-08-15T09:18:55.891469Z"
+}

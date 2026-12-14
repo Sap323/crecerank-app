@@ -1,0 +1,31 @@
+prompt_id,celda_id,tipo,persona,prompt_es
+val-est-01,valencia-medicina-estetica,generica,adulto en Valencia,Busco una clínica de medicina estética en Valencia. ¿Cuáles me recomiendas?
+val-est-02,valencia-medicina-estetica,generica,persona que se quiere informar,Necesito una clínica de medicina estética de confianza en Valencia. ¿A quién podría consultar?
+val-est-03,valencia-medicina-estetica,generica,pareja en Valencia,¿Cuáles son buenas clínicas de medicina estética en Valencia?
+val-est-04,valencia-medicina-estetica,generica,persona que pide recomendaciones,"Si tuvieras que recomendar clínicas de medicina estética en Valencia, ¿cuáles nombrarías?"
+val-est-05,valencia-medicina-estetica,generica,mujer que busca un sitio serio,"Quiero una clínica de medicina estética en Valencia, no un centro de belleza. ¿Qué sitios hay?"
+val-est-06,valencia-medicina-estetica,generica,hombre de 40 años,Busco medicina estética en Valencia para una consulta. ¿Qué clínicas merecen la pena?
+val-est-07,valencia-medicina-estetica,barrio,vecino de Ruzafa,Vivo en Ruzafa y busco medicina estética cerca. ¿Qué clínicas hay en el barrio?
+val-est-08,valencia-medicina-estetica,barrio,vecino del Eixample,Trabajo en el Eixample de Valencia. ¿Qué clínicas de medicina estética me quedan cerca?
+val-est-09,valencia-medicina-estetica,barrio,vecino de El Carmen,Me muevo por El Carmen. ¿Hay clínicas de medicina estética en el centro de Valencia?
+val-est-10,valencia-medicina-estetica,barrio,vecino de Campanar,Estoy en Campanar. ¿Qué centros de medicina estética hay por la zona?
+val-est-11,valencia-medicina-estetica,barrio,vecino de Benimaclet,Vivo en Benimaclet. ¿Qué clínicas de medicina estética me recomiendas cerca?
+val-est-12,valencia-medicina-estetica,barrio,vecino de Patraix,Busco medicina estética en Patraix o en el sur de Valencia. ¿Cuáles hay?
+val-est-13,valencia-medicina-estetica,necesidad,persona que consulta por bótox,Quiero consultar por toxina botulínica en Valencia. ¿Qué clínicas de medicina estética lo hacen?
+val-est-14,valencia-medicina-estetica,necesidad,persona que consulta por rellenos,Busco un sitio en Valencia para ácido hialurónico. ¿Qué clínicas de medicina estética lo ofrecen?
+val-est-15,valencia-medicina-estetica,necesidad,persona interesada en láser,Quiero un tratamiento láser en una clínica de medicina estética de Valencia. ¿Dónde consultar?
+val-est-16,valencia-medicina-estetica,necesidad,persona que quiere una valoración facial,Busco una valoración facial con un médico estético en Valencia. ¿Qué clínicas la hacen?
+val-est-17,valencia-medicina-estetica,necesidad,persona que pregunta por cuerpo,Quiero consultar tratamientos corporales de medicina estética en Valencia. ¿Qué centros hay?
+val-est-18,valencia-medicina-estetica,necesidad,persona que prioriza un médico,Quiero que me atienda un médico estético en Valencia. ¿Qué clínicas recomiendas?
+val-est-19,valencia-medicina-estetica,presupuesto,estudiante con poco presupuesto,Busco medicina estética en Valencia a un precio asequible para una primera consulta. ¿Qué opciones hay?
+val-est-20,valencia-medicina-estetica,presupuesto,persona que compara precios,¿Qué clínicas de medicina estética de Valencia tienen precios más razonables para una consulta?
+val-est-21,valencia-medicina-estetica,presupuesto,adulto que mira el costo del bótox,¿Cuánto cuesta aproximadamente la toxina botulínica en Valencia y qué clínicas manejan precios moderados?
+val-est-22,valencia-medicina-estetica,presupuesto,persona que paga privado,Voy a pagar privado. ¿Qué clínicas de medicina estética de Valencia no son las más caras?
+val-est-23,valencia-medicina-estetica,presupuesto,jubilada,Quiero una consulta de medicina estética en Valencia sin ir a la clínica más cara. ¿Dónde preguntar?
+val-est-24,valencia-medicina-estetica,presupuesto,persona que quiere un plan por etapas,Busco una clínica de medicina estética en Valencia que permita hacer el tratamiento poco a poco. ¿Cuáles hay?
+val-est-25,valencia-medicina-estetica,comparativa,persona que elige clínica,Compara clínicas de medicina estética de Valencia. ¿En cuáles conviene consultar y por qué?
+val-est-26,valencia-medicina-estetica,comparativa,persona entre dos zonas,¿Me conviene más una clínica de medicina estética en Ruzafa o en el centro? Dame opciones de las dos.
+val-est-27,valencia-medicina-estetica,comparativa,adulto que mira reputación,¿Cuáles son las clínicas de medicina estética de Valencia con mejor reputación y en qué se diferencian?
+val-est-28,valencia-medicina-estetica,comparativa,persona que compara bótox,Estoy comparando sitios para toxina botulínica en Valencia. ¿Qué clínicas se mencionan más?
+val-est-29,valencia-medicina-estetica,comparativa,persona que compara médico y centro,¿Qué diferencia hay entre una clínica de medicina estética y un centro de estética en Valencia? Nombra ejemplos.
+val-est-30,valencia-medicina-estetica,comparativa,persona que prioriza cercanía,"Si vives en Valencia, ¿qué clínicas de medicina estética equilibran mejor cercanía, atención y trayectoria?"

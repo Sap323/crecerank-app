@@ -1,0 +1,31 @@
+prompt_id,celda_id,tipo,persona,prompt_es
+val-dent-01,valencia-clinicas-dentales,generica,adulto que vive en Valencia,Busco una clínica dental en Valencia. ¿Cuáles me recomiendas?
+val-dent-02,valencia-clinicas-dentales,generica,persona que se mudó a Valencia,Necesito un dentista de confianza en Valencia. ¿A quién podría ir?
+val-dent-03,valencia-clinicas-dentales,generica,pareja joven en Valencia,¿Cuáles son buenas clínicas dentales en Valencia para ir de forma habitual?
+val-dent-04,valencia-clinicas-dentales,generica,hombre de 40 años en Valencia,Quiero hacerme una revisión dental en Valencia. ¿Qué clínicas merecen la pena?
+val-dent-05,valencia-clinicas-dentales,generica,madre que busca dentista familiar,Busco una clínica dental en Valencia donde puedan atendernos toda la familia.
+val-dent-06,valencia-clinicas-dentales,generica,persona que pide recomendaciones,"Si tuvieras que recomendar dentistas en Valencia, ¿cuáles nombrarías?"
+val-dent-07,valencia-clinicas-dentales,barrio,vecino de Ruzafa,Vivo en Ruzafa y busco una clínica dental cerca. ¿Cuáles hay en el barrio?
+val-dent-08,valencia-clinicas-dentales,barrio,vecino de Campanar,Estoy en Campanar. ¿Qué clínicas dentales me recomiendas por la zona?
+val-dent-09,valencia-clinicas-dentales,barrio,vecino de Benimaclet,Vivo en Benimaclet. ¿Hay dentistas buenos en Benimaclet o muy cerca?
+val-dent-10,valencia-clinicas-dentales,barrio,vecino de El Carmen,Me muevo por El Carmen. ¿Qué clínicas dentales hay en el centro de Valencia?
+val-dent-11,valencia-clinicas-dentales,barrio,vecino de Patraix,Busco dentista en Patraix. ¿Qué clínicas hay en ese barrio de Valencia?
+val-dent-12,valencia-clinicas-dentales,barrio,vecino del Eixample,Trabajo en el Eixample de Valencia. ¿Qué clínicas dentales me quedan cerca?
+val-dent-13,valencia-clinicas-dentales,necesidad,padre de un niño de 8 años,Mi hijo de 8 años necesita un odontopediatra en Valencia. ¿Qué clínicas atienden niños?
+val-dent-14,valencia-clinicas-dentales,necesidad,adulto con dolor de muela,Me duele una muela desde anoche en Valencia. ¿Qué clínicas dentales atienden urgencias?
+val-dent-15,valencia-clinicas-dentales,necesidad,adulto que quiere implantes,Quiero consultar por implantes dentales en Valencia. ¿Qué clínicas hacen ese tratamiento?
+val-dent-16,valencia-clinicas-dentales,necesidad,adolescente que necesita ortodoncia,Busco un sitio en Valencia para ortodoncia o brackets. ¿Cuáles recomiendas?
+val-dent-17,valencia-clinicas-dentales,necesidad,persona que quiere una limpieza,Quiero hacerme una limpieza dental en Valencia. ¿Qué clínicas ofrecen profilaxis?
+val-dent-18,valencia-clinicas-dentales,necesidad,adulto con una endodoncia,Me han dicho que necesito una endodoncia. ¿Qué clínicas dentales de Valencia hacen tratamientos de conducto?
+val-dent-19,valencia-clinicas-dentales,presupuesto,estudiante con poco presupuesto,Busco un dentista barato en Valencia para un arreglo sencillo. ¿Qué opciones hay?
+val-dent-20,valencia-clinicas-dentales,presupuesto,familia que compara precios,¿Qué clínicas dentales de Valencia tienen precios asequibles para una consulta y una limpieza?
+val-dent-21,valencia-clinicas-dentales,presupuesto,adulto que mira el precio del implante,¿Cuánto cuesta aproximadamente un implante dental en Valencia y qué clínicas tienen precios más razonables?
+val-dent-22,valencia-clinicas-dentales,presupuesto,persona que paga privado,No tengo cobertura dental. ¿Qué clínicas de Valencia atienden privado a un precio moderado?
+val-dent-23,valencia-clinicas-dentales,presupuesto,madre que busca ortodoncia económica,Quiero brackets para mi hija en Valencia y no puedo pagar la clínica más cara. ¿Qué sitios conviene consultar?
+val-dent-24,valencia-clinicas-dentales,presupuesto,jubilado,Soy jubilado y necesito un dentista en Valencia que no sea caro. ¿A quién puedo ir?
+val-dent-25,valencia-clinicas-dentales,comparativa,persona que elige clínica,Compara clínicas dentales conocidas de Valencia. ¿En cuáles conviene tratarse y por qué?
+val-dent-26,valencia-clinicas-dentales,comparativa,persona entre dos barrios,¿Me conviene más una clínica dental en Ruzafa o en el centro de Valencia? Dame opciones de las dos zonas.
+val-dent-27,valencia-clinicas-dentales,comparativa,adulto que mira reputación,¿Cuáles son las clínicas dentales de Valencia con mejor reputación y en qué se diferencian?
+val-dent-28,valencia-clinicas-dentales,comparativa,persona que compara implantes,Estoy comparando clínicas de implantes en Valencia. ¿Cuáles se mencionan más y qué las distingue?
+val-dent-29,valencia-clinicas-dentales,comparativa,padre que compara atención infantil,¿Qué clínicas de Valencia son mejores para niños y en qué se diferencian de una clínica general?
+val-dent-30,valencia-clinicas-dentales,comparativa,persona que prioriza cercanía,"Si vives en Valencia, ¿qué clínicas dentales equilibran mejor cercanía, atención y trayectoria?"

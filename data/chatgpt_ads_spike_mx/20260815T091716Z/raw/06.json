@@ -1,0 +1,204 @@
+{
+  "completed_at": "2026-08-15T09:18:30.171542Z",
+  "elapsed_seconds": 44.385,
+  "http_status": 200,
+  "prompt": "Busco una televisión 4K de 55 pulgadas en oferta en México.",
+  "prompt_index": 6,
+  "request": {
+    "country": "MX",
+    "include": {
+      "ads": true
+    },
+    "prompt": "Busco una televisión 4K de 55 pulgadas en oferta en México."
+  },
+  "response_headers": {
+    "access-control-allow-credentials": "true",
+    "access-control-allow-headers": "DNT,X-CustomHeader,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Authorization",
+    "access-control-allow-methods": "GET, POST, PUT, DELETE, OPTIONS",
+    "access-control-allow-origin": "*",
+    "access-control-max-age": "1728000",
+    "connection": "keep-alive",
+    "content-length": "11164",
+    "content-type": "application/json; charset=utf-8",
+    "date": "Sat, 15 Aug 2026 09:18:30 GMT",
+    "etag": "W/\"2b9c-LdbV7b9Bnj8yZnoLAk8pjXRplVI\"",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "x-concurrency-current": "4",
+    "x-concurrency-limit": "20",
+    "x-concurrency-remaining": "16",
+    "x-credits-charged": "9",
+    "x-credits-remaining": "236492",
+    "x-latency-ms": "43806",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "999",
+    "x-request-id": "6d7b7ef6-47c3-4541-9dce-4e3f02457ea9"
+  },
+  "response_json": {
+    "result": {
+      "ads": [],
+      "citationPills": [
+        {
+          "citationPillId": 0,
+          "domain": "walmart.com.mx",
+          "label": "55 a 64 pulgadas | Walmart tienda en línea",
+          "position": 1,
+          "type": "groupedWebpage",
+          "url": "https://www.walmart.com.mx/browse/tv-y-video/pantallas/55-a-64-pulgadas/264711_264712_264718?utm_source=chatgpt.com"
+        }
+      ],
+      "entities": [],
+      "map": [],
+      "model": "gpt-5-6",
+      "sources": [
+        {
+          "description": "Pantalla 55 \" Samsung MiniLed M70H 4K Smart TV ( 2026 ). Rebaja. Pantalla 55 \" Samsung MiniLed M70H 4K Smart TV ( 2026 ). $8,990.00. precio actual $8,990.00, Antes ... Read more",
+          "footnote": false,
+          "label": "55 a 64 pulgadas | Walmart tienda en línea",
+          "position": 1,
+          "url": "https://www.walmart.com.mx/browse/tv-y-video/pantallas/55-a-64-pulgadas/264711_264712_264718?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Aug 11, 2026",
+          "description": "Tanto si buscas un modelo con buena relación calidad-precio como uno de orientación prémium, estos son los más destacados disponibles ahora...",
+          "footnote": true,
+          "label": "Los mejores televisores que puedes comprar en 2026: Smart TV recomendadas para tener una imagen y sonido de cine",
+          "position": 2,
+          "url": "https://www.xatakahome.com/seleccion/mejores-televisores-que-puedes-comprar-hoy-febrero-2026-smart-tv-recomendadas-para-tener-imagen-sonido-cine?utm_source=chatgpt.com&utm_campaign=marketplace"
+        },
+        {
+          "datePublished": "Jul 15, 2026",
+          "description": "La mejor forma de ver películas y series favoritas es con una buena televisión, y estamos seguros que esta&nbsp;pantalla de Hisense&nbsp;te...",
+          "footnote": true,
+          "label": "La mejor oferta de Hisense en el Prime Day 2026: 55 pulgadas Mini LED QLED 4K por menos de 9,500 pesos",
+          "position": 3,
+          "url": "https://www.xataka.com.mx/seleccion/mejor-oferta-hisense-prime-day-2026-55-pulgadas-mini-led-qled-4k-9-500-pesos?utm_source=chatgpt.com&utm_campaign=marketplace"
+        },
+        {
+          "datePublished": "Jun 15, 2026",
+          "description": "Adelántate a la temporada de ofertas y renueva tu centro de entretenimiento con estas increíbles promociones que ya están disponibles.",
+          "footnote": true,
+          "label": "5 pantallas con 50% de descuento en Liverpool antes del Hot Sale 2026",
+          "position": 4,
+          "url": "https://www.informador.mx/economia/5-pantallas-con-50-de-descuento-en-liverpool-antes-del-hot-sale-2026-20260517-0076.html?utm_source=chatgpt.com&utm_campaign=marketplace"
+        },
+        {
+          "datePublished": "Jun 15, 2026",
+          "description": "Faltan 19 días para que comience el Mundial 2026, uno de los eventos deportivos más esperados a nivel internacional.",
+          "footnote": true,
+          "label": "Liverpool remata pantalla Smart TV Hisense Mini Led de 55 pulgadas con descuento: con tecnología ULED y sonido envolvente",
+          "position": 5,
+          "url": "https://heraldodemexico.com.mx/economia/2026/5/24/liverpool-remata-pantalla-smart-tv-hisense-mini-led-de-55-pulgadas-con-descuento-con-tecnologia-uled-sonido-envolvente-818023.html?utm_source=chatgpt.com&utm_campaign=marketplace"
+        },
+        {
+          "datePublished": "Jun 15, 2026",
+          "description": "Si estas buscando una nueva pantalla para tu centro de entretenimiento, esta es una oportunidad que no podes dejar escapar. Más en la nota.",
+          "footnote": true,
+          "label": "Liverpool lanza a precio de rebaja pantalla Smart TV LG OLED de 55 pulgadas: con tecnología 4K e imagen AI Pro",
+          "position": 6,
+          "url": "https://heraldodemexico.com.mx/economia/2026/6/5/liverpool-lanza-precio-de-rebaja-pantalla-smart-tv-lg-oled-de-55-pulgadas-con-tecnologia-4k-imagen-ai-pro-826436.html?utm_source=chatgpt.com&utm_campaign=marketplace"
+        },
+        {
+          "datePublished": "Jun 15, 2026",
+          "description": "Samsung ha renovado toda su línea de televisores para 2026 con siete líneas distintas que se posicionan en cada gama de precios y con...",
+          "footnote": true,
+          "label": "Samsung renovó por completo sus televisores en México y su gran apuesta para 2026 tiene nombre: Micro RGB",
+          "position": 7,
+          "url": "https://www.xataka.com.mx/territorio-samsung-mexico/samsung-renovo-completo-sus-televisores-mexico-su-gran-apuesta-para-2026-tiene-nombre-micro-rgb?utm_source=chatgpt.com&utm_campaign=marketplace"
+        },
+        {
+          "datePublished": "Jun 15, 2026",
+          "description": "La promoción ha comenzado a llamar la atención entre quienes buscan renovar su televisión antes del Mundial 2026 sin gastar demasiado.",
+          "footnote": true,
+          "label": "Es real. Amazon REBAJA pantalla TCL 4K de 55\" a menos de 5 mil pesos; ideal para ver el Mundial 2026 en Ultra",
+          "position": 8,
+          "url": "https://www.milenio.com/consejos/amazon-rebaja-pantalla-tcl-4k-55-pulgadas-menos-5-mil-pesos-mundial-26?utm_source=chatgpt.com&utm_campaign=marketplace"
+        },
+        {
+          "datePublished": "Jun 15, 2026",
+          "description": "Tres pantallas OLED 4K de 55 pulgadas, tres tiendas distintas y tres rangos de precio en junio de 2026. ¿Cuánto cuestan estas TV en Bodega...",
+          "footnote": true,
+          "label": "OLED 55 pulgadas de gama media en junio 2026: cuánto cuesta el Samsung en Bodega Aurrera, el LG en Liverpool y el Sony en Costco",
+          "position": 9,
+          "url": "https://www.adn40.mx/es-tendencia/2026-06-10/oled-55-pulgadas-de-gama-media-en-junio-2026-cuanto-cuesta-el-samsung-en-bodega-aurrera-el-lg-en-liverpool-y-el-sony-en-costco/?utm_source=chatgpt.com&utm_campaign=marketplace"
+        },
+        {
+          "datePublished": "May 15, 2026",
+          "description": "Bodega Aurrera baja TV LG 55 pulgadas 4K a $6790. Revisa precio, ahorro y el detalle clave antes de comprar.",
+          "footnote": true,
+          "label": "Bodega Aurrera remata TV LG de 55 pulgadas: baja más de 5 mil pesos",
+          "position": 10,
+          "url": "https://news.jointly.mx/bodega-aurrera-remata-tv-lg-de-55-pulgadas-baja-mas-de-5-mil-pesos/?utm_source=chatgpt.com&utm_campaign=marketplace"
+        },
+        {
+          "datePublished": "Apr 15, 2026",
+          "description": "Salvo que te sepas al dedillo las especificaciones de los televisores y tengas claro cuál es la que vas a colocar en el salón, a la hora de...",
+          "footnote": true,
+          "label": "Mejores televisores en calidad precio. Cuál comprar y siete smart TV 4K recomendados",
+          "position": 11,
+          "url": "https://www.xataka.com/seleccion/mejor-televisor-calidad-precio-smart-tv?utm_source=chatgpt.com&utm_campaign=marketplace"
+        },
+        {
+          "datePublished": "Apr 15, 2026",
+          "description": "El mercado de las Smart TV ha variado de forma notable. Hace unos años, el precio de estos dispositivos estaba disparado, especialmente a la...",
+          "footnote": true,
+          "label": "Mejor televisor de 55 pulgadas en relación calidad precio: marcas más recomendadas",
+          "position": 12,
+          "url": "https://topesdegama.com/listas/imagen/smart-tv-55-pulgadas-mejor-relacion?utm_source=chatgpt.com&utm_campaign=marketplace"
+        },
+        {
+          "description": "4k Smart Tv Roku ・ $6,999 15 meses sin intereses de $466.60 ・ 2026 LG $13,518 $8,159 Samsung Tv. Compatible Con Alexa, Hdmi, Usb, Wi-fi, Bluetooth. Ciudad de ...",
+          "footnote": true,
+          "label": "Pantalla 4k 55 Pulgadas",
+          "position": 13,
+          "url": "https://listado.mercadolibre.com.mx/pantalla-4k-55-pulgadas?utm_source=chatgpt.com&utm_campaign=marketplace"
+        },
+        {
+          "description": "55\" Mini Led M70HAF 4K Vision AI Smart TV (2026). 55\" Mini Led M70HAF 4K ... Pantalla Smart TV Spectra Roku 55 pulgadas 4K 55-R... Pantalla Smart TV ... Read more",
+          "footnote": true,
+          "label": "Pantallas y Televisores - Ofertas Hot",
+          "position": 14,
+          "url": "https://www.hotsale.com.mx/ofertas-hot/electro-y-tecno/electro-y-tecno-pantallas-y-televisores/medida-tv-55?utm_source=chatgpt.com&utm_campaign=marketplace"
+        },
+        {
+          "description": "Pantalla 55 \" Samsung MiniLed M70H 4K Smart TV ( 2026 ). Rebaja. Pantalla 55 \" Samsung MiniLed M70H 4K Smart TV ( 2026 ). $8,990.00. precio actual $8,990.00, Antes ... Read more",
+          "footnote": true,
+          "label": "55 a 64 pulgadas | Walmart tienda en línea",
+          "position": 15,
+          "url": "https://www.walmart.com.mx/browse/tv-y-video/pantallas/55-a-64-pulgadas/264711_264712_264718?utm_source=chatgpt.com&utm_campaign=marketplace"
+        },
+        {
+          "description": "TV TCL Pantalla 55 Pulgadas QD-Mini Led Smart Google TV 55QM5K · $5,990.00. precio actual $5,990.00, Antes $12,599.00 ; TV Hisense 55 pulgadas 55A65NV 4K Vidaa. Read more",
+          "footnote": true,
+          "label": "55 a 64 Pulgadas en Bodega Aurrera tienda en línea",
+          "position": 16,
+          "url": "https://www.bodegaaurrera.com.mx/browse/tv-y-video/pantallas/55-a-64-pulgadas/264711_264712_264718?utm_source=chatgpt.com&utm_campaign=marketplace"
+        },
+        {
+          "description": "55 Smart Tv 55\" 4K . MEGATONE $889.399 $799.999 10% OFF. En 4K con tecnología QLED, los 55 pulgadas muestran colores más vívidos",
+          "footnote": true,
+          "label": "TV 51 a 59 Pulgadas | Hasta 50% OFF",
+          "position": 17,
+          "url": "https://www.megatone.net/listado/tv-audio-video/tv-led-smart-tv/tv-mas-51-pulgadas/?srsltid=AfmBOorh9olqVGsukIrRu44EbiXgcpdB7H1zEhUYFxWupvuVsRqjf-BR&utm_source=chatgpt.com&utm_campaign=marketplace"
+        },
+        {
+          "description": "Samsung Smart TV Neo QLED QN80F 55\", 4K Ultra HD, Negro . $11,609.00 · Hyundai Smart TV QLED HYLED5531QR 55\", 4K Ultra HD, Negro. $6,419.00. Read more",
+          "footnote": true,
+          "label": "Descubre pantallas de calidad | Cyberpuerta.mx",
+          "position": 18,
+          "url": "https://www.cyberpuerta.mx/Pantallas-55-Pulgadas/?srsltid=AfmBOooVwosF7lWANm1NSgGw15I-vWWtgT0QKB6jmjx1utCFQcaytlLT&utm_source=chatgpt.com&utm_campaign=marketplace"
+        },
+        {
+          "description": "Jan 9, 2026 — Philips, Hisense y LG dominan el top por ofrecer tecnologías premium como MiniLED, 144 Hz reales y Ambilight sin romper los 700 €. Read more",
+          "footnote": true,
+          "label": "Los 7 mejores televisores 55\" calidad precio en 2026 ...",
+          "position": 19,
+          "url": "https://www.elindependiente.com/de-tiendas/2026/01/09/mejor-televisor-55-pulgadas-calidad-precio/?utm_source=chatgpt.com&utm_campaign=marketplace"
+        }
+      ],
+      "text": "Sí. Revisé ofertas actuales en México y encontré varias 55\" 4K interesantes:\nCHiQ 55\" 4K HDR Roku TV$4,990.00•Resolución 4K y HDR para disfrutar contenido en alta calidad.Hisense Smart TV 4K UHD$5,699.00 ahora•Excelente opción con buena valoración y reviews positivas.TCL Series 4 55\" 4K Roku$5,399.00 ahora•Gran calidad de imagen 4K con sistema Roku, ideal para streaming.4.0Samsung Mini LED 4K Smart TV$7,449.00 ahora•Tecnología Mini LED para colores vibrantes y contraste.4.5TCL 4K QLED Google TV$7,499.00•QLED 4K con Google TV, perfecta para una experiencia inmersiva.4.7Samsung U8200H 55\" 4K$7,499.00 ahora•Amplia pantalla 55\" con resolución 4K, ideal para espacios grandes.4.8LG 4K UHD AI Smart TV$7,495.00 ahora•Smart TV 4K UHD con inteligencia artificial para mayor funcionalidad.4.0Xiaomi TV A Pro 2026 4K QLED$8,149.00•QLED 4K con alta valoración, ideal para cine en casa.4.8\nMis favoritas por precio\n\n\nCHiQ 55\" 4K HDR Roku — $4,990 en Amazon. Es de las opciones más económicas.\n\n\nTCL 55\" 4K Roku — $5,399 en Bodega Aurrera. Buena opción económica de marca reconocida.\n\n\nHisense 55\" 4K UHD — $5,699 en Amazon. Buen equilibrio entre precio y marca.\n\n\nSamsung Mini LED 4K — $7,449 en Elektra. Si priorizas calidad de imagen, esta es mucho más interesante.\n\n\nTCL 55\" QLED 4K Google TV — $7,499 en Elektra. Probablemente mi opción de mejor relación calidad/precio del grupo.\n\n\nAdemás, Walmart muestra actualmente una Samsung Mini LED M70H 55\" 4K de 2026 por $8,990, marcada como rebaja. Walmart México\nYo compraría la TCL QLED por $7,499 si tu presupuesto llega a ese nivel; si quieres gastar lo mínimo, la CHiQ por $4,990 es la alternativa económica.\nLos precios pueden cambiar rápidamente y depender de existencias/promociones bancarias."
+    },
+    "success": true
+  },
+  "started_at": "2026-08-15T09:17:45.786025Z"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "crecerank",
+  "interface": {
+    "displayName": "CreceRank"
+  },
+  "plugins": [
+    {
+      "name": "crecerank",
+      "source": {
+        "source": "local",
+        "path": "./plugins/crecerank"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Data & Analytics"
+    }
+  ]
+}

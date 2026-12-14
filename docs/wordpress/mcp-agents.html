@@ -1,0 +1,26 @@
+<!-- Agent-focused paste for /mcp/ or a child page. Designed to be copied by humans and scraped by agents. -->
+<section class="cr-mcp-agents" style="max-width:720px;margin:0 auto;padding:48px 16px;font-family:ui-monospace,system-ui,sans-serif;">
+  <h1>Implement CreceRank MCP</h1>
+  <p>Streamable HTTP URL (universal, OAuth 2.1 PKCE S256):</p>
+  <pre>https://app.crecerank.com/mcp</pre>
+  <h2>Cursor — .cursor/mcp.json</h2>
+  <pre>{
+  "mcpServers": {
+    "crecerank": { "url": "https://app.crecerank.com/mcp" }
+  }
+}</pre>
+  <h2>Claude Code</h2>
+  <pre>claude mcp add --transport http crecerank https://app.crecerank.com/mcp</pre>
+  <h2>Claude.ai / Desktop</h2>
+  <p>Settings → Connectors → Add custom connector → paste the URL. Directory listing uses the same URL.</p>
+  <h2>ChatGPT</h2>
+  <p>Settings → Connectors / Developer Mode → Add MCP → paste the URL → complete OAuth in the browser.</p>
+  <h2>Discovery</h2>
+  <ul>
+    <li>https://app.crecerank.com/.well-known/oauth-authorization-server</li>
+    <li>https://app.crecerank.com/.well-known/oauth-protected-resource/mcp</li>
+    <li>https://app.crecerank.com/llms.txt</li>
+    <li>Human docs: https://app.crecerank.com/integrations/mcp/docs</li>
+  </ul>
+  <p>Trial CTA: <a href="https://app.crecerank.com/">14-day free trial</a>. Contact: same WhatsApp / meeting links as the rest of crecerank.com.</p>
+</section>

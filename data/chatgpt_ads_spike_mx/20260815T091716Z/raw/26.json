@@ -1,0 +1,506 @@
+{
+  "completed_at": "2026-08-15T09:21:29.576209Z",
+  "elapsed_seconds": 33.372,
+  "http_status": 200,
+  "prompt": "Necesito contratar un curso de inglés en línea desde México, compara opciones.",
+  "prompt_index": 26,
+  "request": {
+    "country": "MX",
+    "include": {
+      "ads": true
+    },
+    "prompt": "Necesito contratar un curso de inglés en línea desde México, compara opciones."
+  },
+  "response_headers": {
+    "access-control-allow-credentials": "true",
+    "access-control-allow-headers": "DNT,X-CustomHeader,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Authorization",
+    "access-control-allow-methods": "GET, POST, PUT, DELETE, OPTIONS",
+    "access-control-allow-origin": "*",
+    "access-control-max-age": "1728000",
+    "connection": "keep-alive",
+    "content-length": "26743",
+    "content-type": "application/json; charset=utf-8",
+    "date": "Sat, 15 Aug 2026 09:21:29 GMT",
+    "etag": "W/\"6877-f9ci1Ypwv9Dyd8uW2Jhls794CRU\"",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "x-concurrency-current": "4",
+    "x-concurrency-limit": "20",
+    "x-concurrency-remaining": "16",
+    "x-credits-charged": "9",
+    "x-credits-remaining": "236330",
+    "x-latency-ms": "32868",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "999",
+    "x-request-id": "ec2c372d-5772-4e87-8287-6bfd4373a64c"
+  },
+  "response_json": {
+    "result": {
+      "ads": [
+        {
+          "adsResponseIndex": 0,
+          "brand": {
+            "favicon": "https://bzrcdn.openai.com/64e912ae38064b60.png",
+            "name": "Talkpal",
+            "url": "https://talkpal.ai/"
+          },
+          "cards": [
+            {
+              "body": "Mejora tu inglés con Talkpal. Disfruta de lecciones interactivas y horarios flexibles.",
+              "image": "https://bzrcdn.openai.com/tessera/a0cad63c68085828b07df5c0f1c4b542.webp",
+              "title": "Practica inglés online a diario",
+              "url": "https://talkpal.ai/get-started/es-es?target_language=en&utm_source=openaiads&utm_campaign=cmpn_6a707964c3b0819f9f748de085e1dacc&hsa_grp=adgrp_0c62457cfd80819f92b443293c178078&hsa_ad=ad_43404d449ed8819280d2c61db2350fe6&hsa_acc=adacct_69fc4b6a28b081a2a40f0b7317648950&oppref=gAAAAABqgC-PiMuGiI0KrzjsFUw2xMoOfqgWxAy9Eto_py7ZmPpmpZcFUNwUM4GRoP8ViXDjVotcSYDtsnFtgZONrXDJhgW-YQtXr-_S-gNlNeF4PO9twQ4w&olref=gAAAAABqgC-PZF0z9YKyXojRQdMZ6xsVmiMY4c5JmTEJqpkAoEVv9JesG8ZkVpM84cJqKPVTPuFro0mDGFzf6ozvbRYj2mx6CuGA0Fm1hRRq-FS2fWR4HimJITw_UDQ1NXXcf9UqLK2EoLEWdjnHDaVC3XgbOL9Iwgw"
+            }
+          ],
+          "rendered": false,
+          "visibility": "allowed"
+        },
+        {
+          "adsResponseIndex": 1,
+          "brand": {
+            "favicon": "https://bzrcdn.openai.com/64e912ae38064b60.png",
+            "name": "Talkpal",
+            "url": "https://talkpal.ai/"
+          },
+          "cards": [
+            {
+              "body": "Obtén fluidez en inglés con IA que parece un compañero de debate real. Para todos los niveles.",
+              "image": "https://bzrcdn.openai.com/tessera/18122e380c9654f4ba7c30a18e7891c0.webp",
+              "title": "Habla inglés fluido mediante tutor IA",
+              "url": "https://talkpal.ai/get-started/es-es?target_language=en&utm_source=openaiads&utm_campaign=cmpn_6a707964c3b0819f9f748de085e1dacc&hsa_grp=adgrp_0c62457cfd80819f92b443293c178078&hsa_ad=ad_5eeb0f5610e881a0899b8bc018ab959c&hsa_acc=adacct_69fc4b6a28b081a2a40f0b7317648950&oppref=gAAAAABqgC-RuVCqf5s9veS5VLfXUQWPoa194Rv4u99YSFURfIYAKQ7bp0-Oakb95kdH6RG1XPPHkRVfvzltf8r-pSqsAjAITbmvlUAoliZnQ9rmEYxCK80w&olref=gAAAAABqgC-RMBvmIL5BfsprF4SSU52iSpE7b43N_0OtFgQqpfP67nqK0m5SNy36tn1Z4iEyf7X4c6fkhBc0_gteuW5eAJQ_NfOA7GD7NXKZyujX5laOMH_rM-8tklKQJvPXbakszEwGmu0yn-EJRxLsabg1LXyzNAw"
+            }
+          ],
+          "rendered": true,
+          "visibility": "allowed"
+        }
+      ],
+      "citationPills": [
+        {
+          "citationPillId": 0,
+          "domain": "englishonline.britishcouncil.org",
+          "label": "Elige tu plan de suscripción mensual - English Online",
+          "position": 1,
+          "type": "groupedWebpage",
+          "url": "https://englishonline.britishcouncil.org/es/planes-precios/?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 0,
+          "description": "¡Empieza a aprender hoy! Ahorra hasta un 20%  *   *   *   * Días Horas Minutos Segundos  Empieza ahora  CURSO FLEXIBLE DE INGLÉS ONLINE  PERFECCIONA TU INGLÉS. IMPULSA TU CARRERA  Cualquiera que sea...",
+          "domain": "englishonline.britishcouncil.org",
+          "label": "cursos de ingles online - British Council",
+          "position": 21,
+          "type": "searchResult",
+          "url": "https://englishonline.britishcouncil.org/es/?c=mx&utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 1,
+          "domain": "cuantomecuesta.com",
+          "label": "¿Cuánto cuesta un Curso de Inglés en México 2026? — Harmon Hall, Berlitz, Open English",
+          "position": 3,
+          "type": "groupedWebpage",
+          "url": "https://cuantomecuesta.com/mx/curso-ingles/?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 2,
+          "domain": "preply.com",
+          "label": "Cursos de inglés online",
+          "position": 4,
+          "type": "groupedWebpage",
+          "url": "https://preply.com/es/cursos/ingles?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 3,
+          "domain": "berlitz.com",
+          "label": "Berlitz Flex: Curso autodidacta de inglés y otros idiomas",
+          "position": 5,
+          "type": "groupedWebpage",
+          "url": "https://www.berlitz.com/es-mx/adultos/online/autoestudio/flex?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 4,
+          "domain": "englishlive.ef.com",
+          "label": "Todos los Cursos de Inglés General y de Negocios | EF English Live México",
+          "position": 6,
+          "type": "groupedWebpage",
+          "url": "https://englishlive.ef.com/es-mx/cursos/?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 4,
+          "description": "FIND YOUR VOICE IN ENGLISH. FASTER.  LOS CURSOS DE INGLÉS EN LÍNEA NÚMERO UNO DEL MUNDO  Nuestra experiencia de aprendizaje interactivo simula escenarios de la vida real como si estuvieras aprendiend...",
+          "domain": "englishlive.ef.com",
+          "label": "Cursos de inglés en línea | EF English Live México",
+          "position": 28,
+          "type": "searchResult",
+          "url": "https://englishlive.ef.com/es-mx/?utm_source=chatgpt.com"
+        }
+      ],
+      "entities": [],
+      "map": [],
+      "model": "gpt-5-6",
+      "sources": [
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Elige tu plan de suscripción mensual - English Online",
+          "position": 1,
+          "url": "https://englishonline.britishcouncil.org/es/planes-precios/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "cursos de ingles online - British Council",
+          "position": 2,
+          "url": "https://englishonline.britishcouncil.org/es/?c=mx&utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "¿Cuánto cuesta un Curso de Inglés en México 2026? — Harmon Hall, Berlitz, Open English",
+          "position": 3,
+          "url": "https://cuantomecuesta.com/mx/curso-ingles/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Cursos de inglés online",
+          "position": 4,
+          "url": "https://preply.com/es/cursos/ingles?utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Berlitz Flex: Curso autodidacta de inglés y otros idiomas",
+          "position": 5,
+          "url": "https://www.berlitz.com/es-mx/adultos/online/autoestudio/flex?utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Todos los Cursos de Inglés General y de Negocios | EF English Live México",
+          "position": 6,
+          "url": "https://englishlive.ef.com/es-mx/cursos/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Cursos de inglés en línea | EF English Live México",
+          "position": 7,
+          "url": "https://englishlive.ef.com/es-mx/?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Feb 10, 2026",
+          "description": "Image: Imagen que muestra a una persona estudiando con una computadora portátil, representando los mejores cursos de inglés en línea.  INDICE  Aprende Inglés  Aprende Inglés  GUÍA COMPARATIVA: LOS MEJ...",
+          "footnote": true,
+          "label": "¿Cuál es el mejor curso de inglés online en Latinoamérica?",
+          "position": 8,
+          "url": "https://www.openenglish.com/blog/es/cual-es-el-mejor-curso-de-ingles-online/?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "Dec 01, 2025",
+          "description": "Image: Curso Open English  LOGRA LA FLUIDEZ en inglés con Open English  * Clases TODOS los días * Profesores nativos * Tutora IA * Contenido personalizado  SOMOS LÍDERES EN EDUCACIÓN EN INGLÉS EN AMÉ...",
+          "footnote": true,
+          "label": "Curso de inglés con clases en vivo 24/7 y profesores nativos",
+          "position": 9,
+          "url": "https://www.openenglish.com/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "CURSOS DE INGLÉS EN LÍNEA  Berlitz ofrece las mejores clases de inglés online en México.  Consulta precios  1. Inicio 2. Idiomas 3. Inglés 4. Inglés online  En Berlitz, hemos diseñado una variedad de...",
+          "footnote": true,
+          "label": "Cursos de inglés en línea: Clases y programas Berlitz",
+          "position": 10,
+          "url": "https://www.berlitz.com/es-mx/idiomas/ingles/online?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Habla bien inglés y conquista tus metas. ¡Empieza hoy!   BERLITZ MÉXICO, TU CENTRO DE IDIOMAS  ¡Aprende inglés y otros idiomas con confianza!  ¿CUÁL IDIOMA QUIERES APRENDER?  InglésAlemánFrancésItali...",
+          "footnote": true,
+          "label": "Centro de Idiomas en México | Berlitz",
+          "position": 11,
+          "url": "https://www.berlitz.com/es-mx?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Habla bien inglés y conquista tus metas. ¡Empieza hoy!  Descubre más  Image: Mujer tomando cursos de idiomas en Berlitz Online.  CLASES DE IDIOMAS EN LÍNEA CON BERLITZ  Aprende inglés y otros idiomas...",
+          "footnote": true,
+          "label": "Berlitz Online: Cursos de idiomas a tu ritmo y nivel",
+          "position": 12,
+          "url": "https://www.berlitz.com/es-mx/online?utm_source=chatgpt.com"
+        },
+        {
+          "description": "PROMOCIONES EN CURSOS DE INGLÉS Y MÁS IDIOMAS  ¡Consulta promociones de Berlitz México y habla un idioma definitivamente!  Más información  1. Inicio 2. Promociones  HABLAR INGLÉS CON CONFIANZA EMPIE...",
+          "footnote": true,
+          "label": "Promociones Berlitz precios en cursos de idiomas",
+          "position": 13,
+          "url": "https://www.berlitz.com/es-mx/promociones?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Image: Mujer en clases de español online  CLASES DE ESPAÑOL ONLINE  Consulta precios  1. Inicio 2. Idiomas 3. Español Online  APRENDE ESPAÑOL EN LÍNEA CON BERLITZ  Nuestras clases de español online c...",
+          "footnote": true,
+          "label": "Clases de español online | Aprende con Berlitz",
+          "position": 14,
+          "url": "https://www.berlitz.com/es-mx/idiomas/espanol-online/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Habla bien inglés y conquista tus metas. ¡Empieza hoy!  Descubre más  Image: Personas aprendiendo inglés en grupo reducido con profesora en Berlitz México  BERLITZ MÉXICO, TU CENTRO DE IDIOMAS  ¡Apre...",
+          "footnote": true,
+          "label": "Centro de Idiomas en México | Berlitz",
+          "position": 15,
+          "url": "https://www.berlitz.com/es-mx/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "APRENDE INGLÉS ONLINE  Empieza a hablar de forma rápida con Berlitz  Más información  1. Inicio 2. Aprende inglés online blog  Image: Mujer en videollamada desde casa durante una clase de inglés onli...",
+          "footnote": true,
+          "label": "Inglés online - Aprende un nuevo idioma de forma efectiva",
+          "position": 16,
+          "url": "https://www.berlitz.com/es-mx/ingles-online?utm_source=chatgpt.com"
+        },
+        {
+          "description": "CURSO DE AUTOESTUDIO CON SESIONES GRUPALES EN VIVO  Conoce la plataforma de Berlitz On Demand Plus  Regístrate ahora  1. Inicio 2. Autoaprendizaje de idiomas 3. Berlitz On Demand Plus  Berlitz On Dem...",
+          "footnote": true,
+          "label": "Autoestudio de inglés con sesiones en vivo: aprende hoy",
+          "position": 17,
+          "url": "https://www.berlitz.com/es-mx/adultos/online/autoestudio/on-demand-plus?utm_source=chatgpt.com"
+        },
+        {
+          "description": "CURSOS EN LÍNEA, ELIGE EL TUYO  Cursos de idiomas en línea para adultos  Consulta precios  1. Inicio 2. Todos los cursos para adultos 3. Cursos en línea de idiomas  HABLAR INGLÉS CON CONFIANZA EMPIEZ...",
+          "footnote": true,
+          "label": "Cursos de idiomas en línea: Aprende un nuevo idioma hoy",
+          "position": 18,
+          "url": "https://www.berlitz.com/es-mx/adultos/en-linea/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Habla bien inglés y conquista tus metas. ¡Empieza hoy!  MÉTODO DE PAGO EN BERLITZ MÉXICO  1. Inicio 2. Método de pago  Tenemos diferentes alternativas para que puedas realizar los pagos de inscripció...",
+          "footnote": true,
+          "label": "Clases de autoestudio en inglés",
+          "position": 19,
+          "url": "https://www.berlitz.com/es-mx/metodo-de-pago?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Habla bien inglés y conquista tus metas. ¡Empieza hoy!   CURSOS DE INGLÉS DE BERLITZ  Clases presenciales, en línea, privados y grupales.  Conoce nuestros programas  1. Inicio 2. Idiomas 3. Inglés  E...",
+          "footnote": true,
+          "label": "Berlitz CDMX: Centros de idiomas en la Ciudad de México",
+          "position": 20,
+          "url": "https://www.berlitz.com/es-mx/idiomas/ingles/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "¡Empieza a aprender hoy! Ahorra hasta un 20%  *   *   *   * Días Horas Minutos Segundos  Empieza ahora  CURSO FLEXIBLE DE INGLÉS ONLINE  PERFECCIONA TU INGLÉS. IMPULSA TU CARRERA  Cualquiera que sea...",
+          "footnote": true,
+          "label": "cursos de ingles online - British Council",
+          "position": 21,
+          "url": "https://englishonline.britishcouncil.org/es/?c=mx&utm_source=chatgpt.com"
+        },
+        {
+          "description": "PLANS AND PRICING  Choose a monthly subscription plan that suits your budget and lifestyle.  Decide how many live online classes you want to join each month and choose the best flexible plan for you....",
+          "footnote": true,
+          "label": "Plans and Pricing - English Online",
+          "position": 22,
+          "url": "https://englishonline.britishcouncil.org/plans-pricing/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "CURSOS DE INGLÉS EN LÍNEA: LEARNENGLISH SELECT PREMIUM  Image: Leran English Select Premium_ES  Reserva una asesoría  INFORMACIÓN DEL CURSO  * #### PRECIO  $5,810 MXN por cada nivel.  * #### METODOLO...",
+          "footnote": true,
+          "label": "Cursos de inglés en línea | LearnEnglish Select Premium",
+          "position": 23,
+          "url": "https://www.britishcouncil.org.mx/ingles/adultos/learnenglish-select-premium?utm_source=chatgpt.com"
+        },
+        {
+          "description": "CURSOS EN LÍNEA PARA ADULTOS  Image: EOL Always on, image  MIRA LAS ÚLTIMAS OFERTAS Y PROMOCIONES DE ENGLISH ONLINE  Descubre las últimas ofertas y promociones de English Online.  Saber más  Personas...",
+          "footnote": true,
+          "label": "Cursos en línea para adultos | British Council México",
+          "position": 24,
+          "url": "https://www.britishcouncil.org.mx/ingles/en-linea?utm_source=chatgpt.com"
+        },
+        {
+          "description": "ENGLISH ONLINE COURSE  In this section  Learn English  * Browse all courses * English courses for kids and teens * English Classes for Adults * English Online: 100% online teacher led course * Online...",
+          "footnote": true,
+          "label": "English Online course | British Council Mexico",
+          "position": 25,
+          "url": "https://www.britishcouncil.org.mx/en/english/adults/english-online?utm_source=chatgpt.com"
+        },
+        {
+          "description": "ENGLISH ONLINE: CURSO 100% EN LÍNEA DIRIGIDO POR UN PROFESOR EXPERTO  Welcome to English Online  Un curso interactivo y 100% en línea diseñado según sus necesidades. 24 horas al día, 7 días a la sema...",
+          "footnote": true,
+          "label": "English Online adultos: Cursos de ingles en línea | British Council",
+          "position": 26,
+          "url": "https://www.britishcouncil.org.mx/ingles/adultos/english-online?utm_source=chatgpt.com"
+        },
+        {
+          "description": "TOTAL ENGLISH  Use our online booking system to book a consultation. Choose the date and time that is most convenient for you.  Book a consultation  IMPROVE YOUR ENGLISH AND ACHIEVE YOUR GOALS  Our T...",
+          "footnote": true,
+          "label": "Total English | British Council Mexico",
+          "position": 27,
+          "url": "https://www.britishcouncil.org.mx/en/english/adults/general?utm_source=chatgpt.com"
+        },
+        {
+          "description": "FIND YOUR VOICE IN ENGLISH. FASTER.  LOS CURSOS DE INGLÉS EN LÍNEA NÚMERO UNO DEL MUNDO  Nuestra experiencia de aprendizaje interactivo simula escenarios de la vida real como si estuvieras aprendiend...",
+          "footnote": true,
+          "label": "Cursos de inglés en línea | EF English Live México",
+          "position": 28,
+          "url": "https://englishlive.ef.com/es-mx/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "APRENDE INGLÉS CON UN MÉTODO QUE REALMENTE FUNCIONA  La mejor experiencia de aprendizaje online, elegida por 20 millones de personas.  Regístrate para obtener más información sobre los planes y preci...",
+          "footnote": true,
+          "label": "Conoce más sobre nuestros cursos | EF English Live México",
+          "position": 29,
+          "url": "https://englishlive.ef.com/es-mx/online-enquiry/learn-more/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Conoce lo que te ofrecemos  EN OPEN ENGLISH NOS ADAPTAMOS A TI Y A TU BOLSILLO  Image  Image  ¿ESTÁS LISTO PARA SER BILINGÜE CON EL MÉTODO DE INGLÉS ONLINE MÁS INNOVADOR?  En Open English podrás apre...",
+          "footnote": true,
+          "label": "Curso de inglés con precios accesibles y planes flexibles",
+          "position": 30,
+          "url": "https://www.openenglish.com/planes-y-precios/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "1  Completa tus datos  2  Método de pago  3  Confirmación de compra  FINALIZA LA COMPRA DE TU PLAN LITE  [BUTTON: 1. COMPLETA TUS DATOS]  [Input: Nombre]  [Input: Apellido]  [Input: Correo electrónic...",
+          "footnote": true,
+          "label": "Open English | OE Lite",
+          "position": 31,
+          "url": "https://www.openenglish.com/checkout/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Clases ilimitadas 100% online  CURSO DE INGLÉS EN CDMX  Aprende inglés desde nivel básico a avanzado.  ¿BUSCAS UN CURSO DE INGLÉS EN CDMX?  Image: Curso de inglés en CDMX,México  ¡Estás en el lugar c...",
+          "footnote": true,
+          "label": "Curso de Inglés en Línea CDMX | Open English",
+          "position": 32,
+          "url": "https://www.openenglish.com/curso/ingles-en-cdmx/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "El mejor curso de inglés online  APRENDE INGLÉS 2X MÁS RÁPIDO  con FluentIA by Open English, la metodología elegida por +3 millones de estudiantes  Términos y condiciones  +15  Años de experiencia  +...",
+          "footnote": true,
+          "label": "Curso de Inglés Online con Clases en vivo Ilimitadas 24/7",
+          "position": 33,
+          "url": "https://www.openenglish.com/curso?utm_source=chatgpt.com"
+        },
+        {
+          "description": "¿QUÉ TIPOS DE CLASES EN VIVO TIENE EL CURSO DE INGLÉS DE OPEN ENGLISH?  NUEVO Image: AI + Teacher  AI + TEACHER  25 min • ±10 estudiantes  Clases de inglés que combinan la guía de un profesor y la asi...",
+          "footnote": true,
+          "label": "Curso de Inglés Online con Clases en vivo Ilimitadas 24/7",
+          "position": 34,
+          "url": "https://www.openenglish.com/curso/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "¡Aprovecha la Oferta Especial!  Este año escoge aprender inglés  Práctico, accesible y directo  ¡Gánale a la rutina de marzo!  ¿Por qué aprendes más rápido en Open English?  Conéctate cuando quieras y...",
+          "footnote": true,
+          "label": "",
+          "position": 35,
+          "url": "https://www.openenglish.com/celw/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "CURSO DE INGLÉS 100% ONLINE  ¡ESTUDIAR INGLÉS ES FÁCIL!  Con nuestro curso de inglés en línea 24/7  Image: Niveles de inglés oficiales   ¿POR QUÉ ESTUDIAR INGLÉS ES TAN NECESARIO?  Image: Disfrutando...",
+          "footnote": true,
+          "label": "Estudiar Inglés en Línea ¡es posible! | Open English",
+          "position": 36,
+          "url": "https://www.openenglish.com/estudiar-ingles/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Clases Ilimitadas 100% Online  CURSOS DE INGLÉS EN LÍNEA  DECÍDETE A SER BILINGÜE HOY MISMO  Image: Cursos de inglés   DESCUBRE NUESTROS CURSOS DE INGLÉS  Descubre la variedad de cursos online que te...",
+          "footnote": true,
+          "label": "Los Mejores Cursos de Inglés en Línea | Open English",
+          "position": 37,
+          "url": "https://www.openenglish.com/cursos-de-ingles?utm_source=chatgpt.com"
+        },
+        {
+          "description": "ESTUDIA INGLÉS online en la escuela #1 de Latinoamérica *  1. Ingresa tus datos en el formulario  2. Te contactaremos para aclarar cualquier duda  3. Elige el plan que más te convenga  4. ¡Estás list...",
+          "footnote": true,
+          "label": "Estudiar Inglés Online - Aprender Inglés Fácil y Rápido | Open English",
+          "position": 38,
+          "url": "https://www.openenglish.com/comenzar/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "LÍDERES EN EDUCACIÓN DE INGLÉS ONLINE  4 RAZONES por las que Open English es tu mejor opción  Image: Device - Open English  CLASES DE INGLÉS EN vivo ilimitadas 24/7  Conéctate a nuestras clases, que...",
+          "footnote": true,
+          "label": "Partnerships | Open English Latam",
+          "position": 39,
+          "url": "https://www.openenglish.com/partnerships/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "¿PUEDO HACER EL CURSO AUNQUE SOLO TENGA UN NIVEL INTRODUCTORIO DE INGLÉS?  No importa el conocimiento que tengas del idioma, puedes empezar desde cero o en un nivel más avanzado. Al acceder al curso t...",
+          "footnote": true,
+          "label": "Preguntas Frecuentes - Como Funciona Open English | Open English",
+          "position": 40,
+          "url": "https://www.openenglish.com/soporte/faq/?utm_source=chatgpt.com"
+        },
+        {
+          "description": "CLASES DE INGLÉS EN MÉXICO CON MAESTROS PARTICULARES  ¿Quieres seguir clases de inglés online en México? En Preply puedes elegir entre 33721 maestros de inglés cerca de ti para clases particulares on...",
+          "footnote": true,
+          "label": "Clases de inglés en México con maestros particulares - Preply",
+          "position": 41,
+          "url": "https://preply.com/es/c/M%C3%A9xico/profesores-ingl%C3%A9s?utm_source=chatgpt.com"
+        },
+        {
+          "description": "CLASES DE INGLÉS ONLINE CON PROFESORES PARTICULARES  Preply es la plataforma online líder de aprendizaje de idiomas donde podrás encontrar un profesor particular que hable tu idioma y que pueda enseñ...",
+          "footnote": true,
+          "label": "Clases de inglés online con profesores particulares",
+          "position": 42,
+          "url": "https://preply.com/es/online/profesores--ingl%C3%A9s?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Image: Preply online tutoring  Image: Learner  Estudiante  Image: Ryan C.  Ryan C.  Superprofesor  200  clases  4,9  84 reseñas  CLASES DE ESL ONLINE CON PROFESORES PARTICULARES  En Preply puedes mej...",
+          "footnote": true,
+          "label": "Clases de ESL online con profesores particulares",
+          "position": 43,
+          "url": "https://preply.com/es/online/profesores-esl?utm_source=chatgpt.com"
+        },
+        {
+          "description": "CLASES DE INGLÉS EN CIUDAD DE MÉXICO CON MAESTROS PARTICULARES  ¿Quieres seguir clases de inglés online en Ciudad de México? En Preply puedes elegir entre 33827 maestros de inglés cerca de ti para cl...",
+          "footnote": true,
+          "label": "Clases de inglés en Ciudad de México con maestros particulares",
+          "position": 44,
+          "url": "https://preply.com/es/Centro/profesores--ingl%C3%A9s?utm_source=chatgpt.com"
+        },
+        {
+          "description": "CLASES DE INGLÉS ONLINE PARA PRINCIPIANTES CON PROFESORES PARTICULARES  Preply es la plataforma online líder de aprendizaje de idiomas donde podrás encontrar un profesor que hable tu idioma y que te...",
+          "footnote": true,
+          "label": "Clases de inglés online para principiantes : clases basicas de inglés",
+          "position": 45,
+          "url": "https://preply.com/es/online/profesores-ingles-para-principiantes?utm_source=chatgpt.com"
+        },
+        {
+          "description": "CLASES DE INGLÉS ONLINE CON PROFESORES PARTICULARES  Preply es la plataforma online líder de aprendizaje de idiomas donde podrás encontrar un profesor particular que hable tu idioma y que pueda enseñ...",
+          "footnote": true,
+          "label": "Clases de inglés online con profesores particulares",
+          "position": 46,
+          "url": "https://preply.com/es/online/profesores--ingl%C3%A9s?click_id=102903feae5b3ff45a82d821b2ee30&utm_source=chatgpt.com"
+        },
+        {
+          "description": "CLASES DE INGLÉS ONLINE CON PROFESORES PARTICULARES  Preply es la plataforma online líder de aprendizaje de idiomas donde podrás encontrar un profesor particular que hable tu idioma y que pueda enseñ...",
+          "footnote": true,
+          "label": "Clases de inglés online con profesores particulares",
+          "position": 47,
+          "url": "https://preply.com/es/online/profesores--ingl%C3%A9s?subjects_sem_modal=on&utm_source=chatgpt.com"
+        },
+        {
+          "description": "PROFESORES NATIVOS DE INGLÉS PARA CLASES ONLINE  Preply es el sitio web de referencia de aprendizaje de idiomas donde encontrar profesores nativos de tu mismo idioma. En la plataforma hay cientos pro...",
+          "footnote": true,
+          "label": "Profesores nativos de inglés para clases online",
+          "position": 48,
+          "url": "https://preply.com/es/online/profesor-nativo-de-ingl%C3%A9s?utm_source=chatgpt.com"
+        },
+        {
+          "description": "CURSO DE ESL  Realice el curso de esl en Preply y mejore sus conocimientos de inglés. Perfecciona tus habilidades con nuestros cursos a medida y alcanza tus objetivos de aprendizaje de forma rápida y...",
+          "footnote": true,
+          "label": "Curso de ESL",
+          "position": 49,
+          "url": "https://preply.com/es/cursos/ingles/curso-de-esl?utm_source=chatgpt.com"
+        },
+        {
+          "description": "PRECIOS DE LAS CLASES DE INGLÉS POR CIUDAD  Profesores particulares en  | Precio --- | --- Ciudad de México  | 210 $ / h Guadalajara  | 175 $ / h Cancún  | 184 $ / h  TARIFA MEDIA DE LAS CLASES DE ING...",
+          "footnote": true,
+          "label": "Clases de inglés en Cancún con maestros particulares",
+          "position": 50,
+          "url": "https://preply.com/es/Canc%C3%BAn/profesores--ingl%C3%A9s?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Image: Preply online tutoring  Image: Learner  Estudiante  Image: Ryan C.  Ryan C.  Superprofesor  200  clases  4,9  84 reseñas  CLASES DE INGLÉS EN CIUDAD DE MÉXICO CON MAESTROS PARTICULARES  ¿Quier...",
+          "footnote": true,
+          "label": "Clases de inglés en Ciudad de México con maestros particulares",
+          "position": 51,
+          "url": "https://preply.com/es/Ciudad-de-M%C3%A9xico/profesores--ingl%C3%A9s?utm_source=chatgpt.com"
+        }
+      ],
+      "text": "Sí. Si vas a contratar desde México, compararía principalmente estas opciones. He priorizado precio, cantidad de conversación en vivo, flexibilidad y qué tan estructurado es el aprendizaje.\nOpciónModalidadPrecio orientativoLo mejorLo menos buenoOpen EnglishClases en vivo + plataforma~$1,700–$2,200 MXN/mes según ofertas/planMucha flexibilidad y clases en vivoConviene revisar bien duración y condiciones del contratoBritish Council English OnlineGrupos + particularesPrecio depende del planMuy buena reputación académica, profesores y certificadoPuede resultar más caro por hora de claseBerlitz FlexAutoestudio + clases particularesDesde $13,940/6 meses en la oferta publicadaCombina plataforma y tutor particularMenos barato que una plataforma puramente grupalEF English Live MéxicoGrupos + particulares + autoestudioCotización personalizadaPrograma bastante completo y estructuradoNo publica un precio únicoPreplyTutor 1 a 1Desde US$3 hasta US$40+ por clasePuedes elegir profesor, acento, especialidad y horarioLa calidad depende mucho de elegir bien al profesor\nMis recomendaciones\n🥇 Mejor equilibrio: British Council\nSi quieres aprender de forma seria y tener una referencia reconocida, me parece de las opciones más interesantes. English Online permite clases grupales de 55 minutos y particulares, con disponibilidad 24/7; además ofrece prueba gratuita de 7 días en Gold y Platinum. Inglés Online+1\n💰 Mejor relación flexibilidad/precio: Open English\nEs especialmente atractivo si tus horarios cambian y quieres practicar frecuentemente. Una referencia de precios de 2026 sitúa sus planes alrededor de $1,900 MXN/mes, aunque yo confirmaría el precio final antes de pagar porque las promociones cambian. CuantoMeCuesta.com\n👨‍🏫 Mejor si quieres atención individual: Preply\nAquí no compras realmente un \"curso\" cerrado: eliges un profesor y construyes tu aprendizaje alrededor de tus objetivos. Actualmente aparecen profesores desde US$3 hasta más de US$40 por clase de 50 minutos. Preply\n🎯 Mejor opción híbrida: Berlitz Flex\nLa oferta actual de Berlitz Flex combina autoestudio con sesiones individuales. Por ejemplo, su página mexicana muestra una opción de 6 meses por $13,940 con 40 lecciones de autoaprendizaje y 20 sesiones particulares, y otra de 12 meses por $22,910. Berlitz\n📚 EF English Live también merece consideración si quieres un programa más completo: combina clases grupales, particulares y más de 2,000 horas de ejercicios. EF calcula el precio individualmente según el programa y el tiempo que puedas dedicar. EF English Live+1\n¿Cuál contrataría según tu objetivo?\n\n\nQuiero hablar inglés rápido y gastar poco: Open English.\n\n\nQuiero inglés para trabajo/carrera: British Council o EF English Live.\n\n\nQuiero un profesor que se adapte específicamente a mí: Preply.\n\n\nQuiero estructura + profesor particular: Berlitz Flex.\n\n\nQuiero preparar IELTS: British Council.\n\n\nTengo horarios muy irregulares: Open English o Preply.\n\n\nUn detalle importante: no compararía solamente la mensualidad. Para saber cuál te conviene realmente hay que comparar costo por hora efectiva hablando con un profesor, permanencia mínima, cancelación, clases particulares incluidas y qué nivel puedes alcanzar.\nSi me dices tu nivel actual (principiante, básico, intermedio, etc.), objetivo y presupuesto mensual —por ejemplo, “B1 → B2, máximo $2,000 al mes”— puedo hacerte una comparación mucho más concreta y decirte cuál contrataría yo en tu caso."
+    },
+    "success": true
+  },
+  "started_at": "2026-08-15T09:20:56.204279Z"
+}

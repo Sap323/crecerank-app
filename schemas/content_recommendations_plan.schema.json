@@ -1,0 +1,449 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://crecerank.local/schemas/content_recommendations_plan.schema.json",
+  "title": "ContentRecommendationsPlan",
+  "description": "Plan de hasta 10 ideas multi-canal. Reddit: hilos SERP DataForSEO + comentario sugerido. RRSS carruseles sin imágenes demo. GMB: opcional visual_assets (post con titular+CTA). Ahrefs + ranked_keywords DataForSEO + inventario sitemap.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "plan_id",
+    "brand",
+    "generated_at",
+    "ideas"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.4.1",
+      "description": "Versión del contrato de salida."
+    },
+    "plan_id": {
+      "type": "string",
+      "minLength": 8,
+      "description": "Identificador único del plan (UUID recomendado)."
+    },
+    "brand": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["domain"],
+      "properties": {
+        "domain": {
+          "type": "string",
+          "minLength": 3,
+          "description": "Dominio analizado (ej. example.com)."
+        },
+        "display_name": {
+          "type": "string"
+        },
+        "locale": {
+          "type": "string",
+          "description": "BCP-47, ej. es-AR"
+        },
+        "market_hint": {
+          "type": "string",
+          "description": "País/región de foco si aplica."
+        }
+      }
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "ISO-8601 en UTC."
+    },
+    "analysis_run_id": {
+      "type": "string",
+      "description": "ID del análisis CreceRank que originó el plan, si existe."
+    },
+    "inventory": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Resumen del inventario usado para evitar repetición.",
+      "required": ["source", "urls_considered_count"],
+      "properties": {
+        "source": {
+          "type": "string",
+          "enum": [
+            "dataforseo_onpage",
+            "dataforseo_sitemap",
+            "sitemap_direct",
+            "manual_seed"
+          ]
+        },
+        "urls_considered_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "notes": {
+          "type": "string",
+          "description": "Ej. paths incluidos, exclusiones, fallbacks."
+        }
+      }
+    },
+    "user_prompts_snapshot": {
+      "type": "array",
+      "maxItems": 50,
+      "description": "Copia denormalizada de prompts del usuario usados en el scoring.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["prompt_id", "text"],
+        "properties": {
+          "prompt_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Texto completo o extracto representativo."
+          }
+        }
+      }
+    },
+    "ideas": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 10,
+      "description": "Máximo 10 ideas. order 1 = más prioritaria.",
+      "items": {
+        "$ref": "#/$defs/content_idea"
+      }
+    },
+    "reddit_serp": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Resumen de búsqueda SERP (DataForSEO) para hilos Reddit sugeridos.",
+      "required": ["configured", "error", "after_date", "threads_returned"],
+      "properties": {
+        "configured": { "type": "boolean" },
+        "error": { "type": "string", "maxLength": 2000 },
+        "after_date": { "type": "string", "description": "Fecha ISO mínima usada en operador Google after:." },
+        "threads_returned": { "type": "integer", "minimum": 0, "maximum": 10 }
+      }
+    }
+  },
+  "$defs": {
+    "channel": {
+      "type": "string",
+      "enum": [
+        "youtube",
+        "reddit",
+        "social_media",
+        "linkedin",
+        "gmb",
+        "owned_blog"
+      ],
+      "description": "youtube > reddit > social_media > gmb > owned_blog."
+    },
+    "effort_tier": {
+      "type": "string",
+      "enum": ["S", "M", "L"]
+    },
+    "visual_asset": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "mime", "data_base64"],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "enum": ["youtube_thumbnail", "carousel_slide", "gmb_post_image"]
+        },
+        "slide_index": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 12
+        },
+        "mime": {
+          "type": "string",
+          "enum": ["image/jpeg", "image/png", "image/webp"]
+        },
+        "data_base64": {
+          "type": "string",
+          "minLength": 80,
+          "maxLength": 12000000
+        }
+      }
+    },
+    "evidence_item": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["source", "kind", "summary"],
+          "properties": {
+            "source": { "const": "ahrefs" },
+            "kind": {
+              "type": "string",
+              "enum": [
+                "organic_keyword",
+                "keyword_cluster",
+                "top_pages_context",
+                "branded_vs_non_branded",
+                "domain_rating_context",
+                "other_ahrefs"
+              ]
+            },
+            "summary": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Frase humana con el hallazgo."
+            },
+            "keyword": { "type": "string" },
+            "metric_name": { "type": "string" },
+            "metric_value": {
+              "description": "Número o string según métrica.",
+              "oneOf": [{ "type": "number" }, { "type": "string" }]
+            },
+            "position_or_bucket": {
+              "type": "string",
+              "description": "Ej. 11-20, top 50."
+            },
+            "reference_url": {
+              "type": "string",
+              "format": "uri",
+              "description": "URL en Ahrefs o landing relevante si aplica."
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["source", "prompt_id", "summary"],
+          "properties": {
+            "source": { "const": "user_prompt" },
+            "prompt_id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "summary": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Cómo esta idea apoya lo que el usuario quiere posicionar."
+            },
+            "prompt_excerpt": {
+              "type": "string",
+              "description": "Extracto opcional del prompt citado."
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["source", "kind", "summary"],
+          "properties": {
+            "source": { "const": "inventory" },
+            "kind": {
+              "type": "string",
+              "enum": [
+                "no_overlap",
+                "cluster_gap",
+                "update_instead_of_new",
+                "similar_urls_skipped"
+              ]
+            },
+            "summary": {
+              "type": "string",
+              "minLength": 1
+            },
+            "related_urls": {
+              "type": "array",
+              "maxItems": 10,
+              "items": { "type": "string", "format": "uri" }
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["source", "kind", "summary", "result_url"],
+          "properties": {
+            "source": { "const": "dataforseo_serp" },
+            "kind": { "type": "string", "enum": ["reddit_thread_result"] },
+            "summary": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 600
+            },
+            "result_url": {
+              "type": "string",
+              "format": "uri",
+              "description": "URL del hilo Reddit (/r/.../comments/...)."
+            },
+            "result_title": {
+              "type": "string",
+              "maxLength": 300
+            },
+            "snippet": {
+              "type": "string",
+              "maxLength": 500
+            },
+            "serp_keyword": {
+              "type": "string",
+              "maxLength": 520,
+              "description": "Consulta enviada al SERP (incl. site:reddit.com y after:)."
+            }
+          }
+        }
+      ]
+    },
+    "content_idea": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "idea_id",
+        "order",
+        "channel",
+        "title",
+        "subtitle",
+        "objective",
+        "format",
+        "priority_score",
+        "effort",
+        "justification",
+        "evidence"
+      ],
+      "properties": {
+        "idea_id": {
+          "type": "string",
+          "minLength": 4,
+          "description": "Id estable dentro del plan."
+        },
+        "order": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10,
+          "description": "1 = más prioritaria dentro del plan."
+        },
+        "channel": { "$ref": "#/$defs/channel" },
+        "title": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 200,
+          "description": "Título de la pieza (sin cuerpo completo)."
+        },
+        "subtitle": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 320,
+          "description": "Mini resumen visible bajo el título (qué cubre / tono / hook)."
+        },
+        "objective": {
+          "type": "string",
+          "minLength": 5,
+          "maxLength": 500,
+          "description": "Qué debe lograr la pieza."
+        },
+        "format": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 120,
+          "description": "Formato técnico (short, carrusel, post GMB, etc.)."
+        },
+        "target_surface_hint": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Superficie sugerida (p. ej. búsqueda de subreddits / hilos en Reddit, red social, tipo de post GMB)."
+        },
+        "priority_score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100,
+          "description": "Score interno para ordenar."
+        },
+        "effort": { "$ref": "#/$defs/effort_tier" },
+        "justification": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["user_intent", "market_signal", "differentiation"],
+          "properties": {
+            "user_intent": {
+              "type": "string",
+              "minLength": 10,
+              "maxLength": 600,
+              "description": "Enlace a prompts / intención del usuario."
+            },
+            "market_signal": {
+              "type": "string",
+              "minLength": 10,
+              "maxLength": 600,
+              "description": "Señal Ahrefs."
+            },
+            "differentiation": {
+              "type": "string",
+              "minLength": 10,
+              "maxLength": 600,
+              "description": "Hueco vs inventario / competencia."
+            },
+            "execution_notes": {
+              "type": "string",
+              "maxLength": 2000,
+              "description": "Guía de canal: Reddit (descubrir subreddits e hilos, comentar con valor; marca sutil y transparente si aplica), GMB (posts/Q&A/fotos), etc."
+            }
+          }
+        },
+        "evidence": {
+          "description": "Mínimo 2 ítems; ≥1 user_prompt y ≥1 ahrefs.",
+          "allOf": [
+            {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 8,
+              "items": { "$ref": "#/$defs/evidence_item" }
+            },
+            {
+              "contains": {
+                "type": "object",
+                "required": ["source"],
+                "properties": {
+                  "source": { "const": "user_prompt" }
+                }
+              }
+            },
+            {
+              "contains": {
+                "type": "object",
+                "required": ["source"],
+                "properties": {
+                  "source": { "const": "ahrefs" }
+                }
+              }
+            }
+          ]
+        },
+        "linked_prompt_ids": {
+          "type": "array",
+          "maxItems": 20,
+          "items": { "type": "string", "minLength": 1 },
+          "description": "Ids de prompts priorizados."
+        },
+        "suggested_kpis": {
+          "type": "array",
+          "maxItems": 5,
+          "items": {
+            "type": "string",
+            "maxLength": 160
+          },
+          "description": "KPIs sugeridos."
+        },
+        "thread_url": {
+          "type": "string",
+          "maxLength": 520,
+          "description": "Canal reddit: URL del hilo (/r/.../comments/...) para abrir sin pasar por búsqueda genérica."
+        },
+        "suggested_comment": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 1200,
+          "description": "Solo canal reddit: comentario listo para pegar en el hilo (tono natural, sin spam)."
+        },
+        "visual_assets": {
+          "type": "array",
+          "maxItems": 2,
+          "items": { "$ref": "#/$defs/visual_asset" },
+          "description": "Solo GMB en demo: hasta 1 imagen generada (titular + CTA)."
+        }
+      }
+    }
+  }
+}

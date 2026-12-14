@@ -1,0 +1,249 @@
+{
+  "completed_at": "2026-08-15T09:20:51.839489Z",
+  "elapsed_seconds": 36.14,
+  "http_status": 200,
+  "prompt": "¿Dónde comprar despensa en línea con entrega a domicilio en México?",
+  "prompt_index": 21,
+  "request": {
+    "country": "MX",
+    "include": {
+      "ads": true
+    },
+    "prompt": "¿Dónde comprar despensa en línea con entrega a domicilio en México?"
+  },
+  "response_headers": {
+    "access-control-allow-credentials": "true",
+    "access-control-allow-headers": "DNT,X-CustomHeader,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Authorization",
+    "access-control-allow-methods": "GET, POST, PUT, DELETE, OPTIONS",
+    "access-control-allow-origin": "*",
+    "access-control-max-age": "1728000",
+    "connection": "keep-alive",
+    "content-length": "28583",
+    "content-type": "application/json; charset=utf-8",
+    "date": "Sat, 15 Aug 2026 09:20:51 GMT",
+    "etag": "W/\"6fa7-lYjQCDS58hujY54K7a3CSGetUWU\"",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "x-concurrency-current": "4",
+    "x-concurrency-limit": "20",
+    "x-concurrency-remaining": "16",
+    "x-credits-charged": "9",
+    "x-credits-remaining": "236366",
+    "x-latency-ms": "35527",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "999",
+    "x-request-id": "55533f95-262f-44f6-b8b3-2d4cba6d83f2"
+  },
+  "response_json": {
+    "result": {
+      "ads": [
+        {
+          "adsResponseIndex": 0,
+          "brand": {
+            "favicon": "data:image/webp;base64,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",
+            "name": "CUSTOM CULINARY",
+            "url": "https://fiki.mx/"
+          },
+          "cards": [
+            {
+              "body": "Compra a domicilio. Ahorra tiempo en cocina. Envío a todo México.",
+              "image": "https://bzrcdn.openai.com/tessera/42535b395c1b533b84b7a3b782a981ea.webp",
+              "title": "Salsas y Aderezos a domicilio",
+              "url": "https://tienda.customculinary.mx/?campaign_id=cmpn_6a7b7a910674819681f50a37d8b9bc01,+ad_id%3Dad_6a7b7a9524a08199a67a7f9deff349ee&oppref=gAAAAABqgC9mV3KgWiBHO6BMj5YAp6kdUtAUtozHYGiqqblUgaHAUsxGKFsgOrJ_LlaQggfWekhZX4wwXJCrDchltixPtuIyeCKyt0UEvDKboAU_1B1VSX8w&olref=gAAAAABqgC9mzUyM-Na6C93w0Gd2198NCbzfuPp1sP5t1dWMk1CD4-2jIbQwE0hK2Gy7rbOIuTX4TtgzEpIGwyOLUo3--DhV642Pw3mL-UauB5mZqVQwSLOHPnrmMe6vtxATzmqMKikMXdNXqJDk_ibBl-frL1WPgww"
+            }
+          ],
+          "rendered": true,
+          "visibility": "allowed"
+        },
+        {
+          "adsResponseIndex": 1,
+          "brand": {
+            "favicon": "data:image/webp;base64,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",
+            "name": "CUSTOM CULINARY",
+            "url": "https://fiki.mx/"
+          },
+          "cards": [
+            {
+              "body": "Compra a domicilio. Ahorra tiempo en cocina. Envío a todo México.",
+              "image": "https://bzrcdn.openai.com/tessera/42535b395c1b533b84b7a3b782a981ea.webp",
+              "title": "Salsas y Aderezos a domicilio",
+              "url": "https://tienda.customculinary.mx/?campaign_id=cmpn_6a7b7a910674819681f50a37d8b9bc01,+ad_id%3Dad_6a7b7a9524a08199a67a7f9deff349ee&oppref=gAAAAABqgC9oxwMqY2LNGHCKSl3PmdwFtZwJ4brAfVUzUZO4jgBfWRR9HwqWQ-ryOVecAVBcwqFiZNfU9FT6f2yNpzG1TcKqlIBj74m5I2uWJQNTkS_s0gsw&olref=gAAAAABqgC9onpGI6lhO-IdcnaKyREQ3KFTcMOYqdNGvp-C46WLx24k_ww7meRl4PsrneOLwbvNASEZ2xSrH-9f7C5PUAk9cGGOAp2aeZUKssoNUGn3PCe0ZHRcOxPOd4ea3TRJFVIHzlZ5YGmE_YjcxsRSSgiNa3ww"
+            }
+          ],
+          "rendered": true,
+          "visibility": "allowed"
+        },
+        {
+          "adsResponseIndex": 2,
+          "brand": {
+            "favicon": "data:image/webp;base64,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",
+            "name": "CUSTOM CULINARY",
+            "url": "https://fiki.mx/"
+          },
+          "cards": [
+            {
+              "body": "Compra a domicilio. Ahorra tiempo en cocina. Envío a todo México.",
+              "image": "https://bzrcdn.openai.com/tessera/42535b395c1b533b84b7a3b782a981ea.webp",
+              "title": "Salsas y Aderezos a domicilio",
+              "url": "https://tienda.customculinary.mx/?campaign_id=cmpn_6a7b7a910674819681f50a37d8b9bc01,+ad_id%3Dad_6a7b7a9524a08199a67a7f9deff349ee&oppref=gAAAAABqgC9qltZh2F0WPxhdPdNx9so5KxneWO9673glK1DNI9LaC2FvRaVrP467pitGZE-YT0mpCZvX57BHwIxcn-SclQ47l62aJjs26as55Pn80_ye368w&olref=gAAAAABqgC9q42HsMsYlr35VPCZyUMgTNHEOyOxj094bpGsC7YOIwt1_rTTG8r4SY6deYG-6NAUojOQ-GyK20Xt0vKhq8toWJWyaSgaO3A2UJG5YaNHBj8dxUC1RQ9X9Lnq-kwV_6sIfC9NeAVeF9bokcTSOb1DKcAw"
+            }
+          ],
+          "rendered": true,
+          "visibility": "allowed"
+        }
+      ],
+      "citationPills": [
+        {
+          "citationPillId": 0,
+          "domain": "chedraui.com.mx",
+          "label": "Chedraui — Tu supermercado en línea",
+          "position": 1,
+          "type": "groupedWebpage",
+          "url": "https://www.chedraui.com.mx/compras-en-linea?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 0,
+          "datePublished": "May 23, 2024",
+          "description": "¿CUÁNTO CUESTA EL ENVÍO EN CHEDRAUI?  * 23 de mayo de 2024 17:07 * Actualización    El costo de envío de tu súper a domicilio es de $38.00 pesos.  Recuerda que hay productos que los enviaremos por fl...",
+          "domain": "ayuda.chedraui.com.mx",
+          "label": "¿Cuánto cuesta el envío en Chedraui? – Centro de Ayuda Chedraui",
+          "position": 6,
+          "type": "searchResult",
+          "url": "https://ayuda.chedraui.com.mx/hc/es-419/articles/360038427054--Cu%C3%A1nto-cuesta-el-env%C3%ADo-en-Chedraui?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 1,
+          "domain": "rappi.com.mx",
+          "label": "Supermercado Cerca de Mi - Rappi",
+          "position": 3,
+          "type": "groupedWebpage",
+          "url": "https://www.rappi.com.mx/tiendas/1923630016-walmart?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 1,
+          "description": "SÚPER A DOMICILIO   HIPERMERCADO  Image: Al por Mayor  AL POR MAYOR  Image: Super  SUPER  Image: Frescos  FRESCOS  Image: Carnes y Pescados  CARNES Y PESCADOS  Image: Panaderías, Pastelerías y Postres...",
+          "domain": "rappi.com.mx",
+          "label": "Supermercado Cerca de Mi - Rappi",
+          "position": 7,
+          "type": "searchResult",
+          "url": "https://www.rappi.com.mx/tiendas/990006047-walmart?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 2,
+          "domain": "costco.com.mx",
+          "label": "Compra en línea y recógelo en tienda",
+          "position": 5,
+          "type": "groupedWebpage",
+          "url": "https://www.costco.com.mx/compra-en-linea-recogelo-en-tienda?utm_source=chatgpt.com"
+        }
+      ],
+      "entities": [],
+      "map": [],
+      "model": "gpt-5-6",
+      "sources": [
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Chedraui — Tu supermercado en línea",
+          "position": 1,
+          "url": "https://www.chedraui.com.mx/compras-en-linea?utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "¿Cuánto cuesta el envío en Chedraui? – Centro de Ayuda Chedraui",
+          "position": 2,
+          "url": "https://ayuda.chedraui.com.mx/hc/es-419/articles/360038427054--Cu%C3%A1nto-cuesta-el-env%C3%ADo-en-Chedraui?utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Supermercado Cerca de Mi - Rappi",
+          "position": 3,
+          "url": "https://www.rappi.com.mx/tiendas/1923630016-walmart?utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Supermercado Cerca de Mi - Rappi",
+          "position": 4,
+          "url": "https://www.rappi.com.mx/tiendas/990006047-walmart?utm_source=chatgpt.com"
+        },
+        {
+          "description": "",
+          "footnote": false,
+          "label": "Compra en línea y recógelo en tienda",
+          "position": 5,
+          "url": "https://www.costco.com.mx/compra-en-linea-recogelo-en-tienda?utm_source=chatgpt.com"
+        },
+        {
+          "datePublished": "May 23, 2024",
+          "description": "¿CUÁNTO CUESTA EL ENVÍO EN CHEDRAUI?  * 23 de mayo de 2024 17:07 * Actualización    El costo de envío de tu súper a domicilio es de $38.00 pesos.  Recuerda que hay productos que los enviaremos por fl...",
+          "footnote": true,
+          "label": "¿Cuánto cuesta el envío en Chedraui? – Centro de Ayuda Chedraui",
+          "position": 6,
+          "url": "https://ayuda.chedraui.com.mx/hc/es-419/articles/360038427054--Cu%C3%A1nto-cuesta-el-env%C3%ADo-en-Chedraui?utm_source=chatgpt.com"
+        },
+        {
+          "description": "SÚPER A DOMICILIO   HIPERMERCADO  Image: Al por Mayor  AL POR MAYOR  Image: Super  SUPER  Image: Frescos  FRESCOS  Image: Carnes y Pescados  CARNES Y PESCADOS  Image: Panaderías, Pastelerías y Postres...",
+          "footnote": true,
+          "label": "Supermercado Cerca de Mi - Rappi",
+          "position": 7,
+          "url": "https://www.rappi.com.mx/tiendas/990006047-walmart?utm_source=chatgpt.com"
+        },
+        {
+          "description": "SÚPER A DOMICILIO  1. Rappi 2. Súper a Domicilio   HIPERMERCADO  Image: Al por Mayor  AL POR MAYOR  Image: Super  SUPER  Image: Frescos  FRESCOS  Image: Carnes y Pescados  CARNES Y PESCADOS  Image: Pa...",
+          "footnote": true,
+          "label": "Supermercado Cerca de Mi - Rappi",
+          "position": 8,
+          "url": "https://www.rappi.com.mx/tiendas/1923500391-walmart?utm_source=chatgpt.com"
+        },
+        {
+          "description": "SÚPER A DOMICILIO   HIPERMERCADO  Image: Al por Mayor  AL POR MAYOR  Image: Super  SUPER  Image: Frescos  FRESCOS  Image: Carnes y Pescados  CARNES Y PESCADOS  Image: Panaderías, Pastelerías y Postres...",
+          "footnote": true,
+          "label": "Supermercado Cerca de Mi - Rappi",
+          "position": 9,
+          "url": "https://www.rappi.com.mx/tiendas/1923629997-walmart?utm_source=chatgpt.com"
+        },
+        {
+          "description": "SÚPER A DOMICILIO  HIPERMERCADO  Image: Al por Mayor  AL POR MAYOR  Image: Super  SUPER  Image: Frescos  FRESCOS  Image: Carnes y Pescados  CARNES Y PESCADOS  Image: Panaderías, Pastelerías y Postres...",
+          "footnote": true,
+          "label": "Supermercado Cerca de Mi - Rappi",
+          "position": 10,
+          "url": "https://www.rappi.com.mx/tiendas/1923500392-walmart?utm_source=chatgpt.com"
+        },
+        {
+          "description": "SÚPER A DOMICILIO  1. Rappi 2. Súper a Domicilio   HIPERMERCADO  Image: Al por Mayor  AL POR MAYOR  Image: Super  SUPER  Image: Frescos  FRESCOS  Image: Carnes y Pescados  CARNES Y PESCADOS  Image: Pa...",
+          "footnote": true,
+          "label": "Supermercado Cerca de Mi - Rappi",
+          "position": 11,
+          "url": "https://www.rappi.com.mx/tiendas/1923630054-walmart?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Image Supermercado Online: ¡Entrega a domicilio! | Chedraui  Este sitio web utiliza cookies propias para optimizar la experiencia de nuestros clientes, analizar estadísticas de navegación del sitio y...",
+          "footnote": true,
+          "label": "Supermercado Online: ¡Entrega a domicilio! | Chedraui",
+          "position": 12,
+          "url": "https://www.chedraui.com.mx/supermercado?msockid=0cfc764e0613677e39ae60c407e86690&utm_source=chatgpt.com"
+        },
+        {
+          "description": "¿EN QUÉ SOMOS DIFERENTES A LA TIENDA?  LA PÁGINA COSTCO.COM.MX OFRECE ARTÍCULOS DE VENTA EXCLUSIVA EN LÍNEA PARA SOCIOS DE COSTCO.  Miles de artículos diferentes [Input]  En costco.com.mx puede compr...",
+          "footnote": true,
+          "label": "Cómo nos diferenciamos",
+          "position": 13,
+          "url": "https://www.costco.com.mx/como-nos-diferenciamos?utm_source=chatgpt.com"
+        },
+        {
+          "description": "Resultados para  PUNTOS SORIANA  77 resultados   Image: mode  [Input] [Input]  Filtrar Ordenar por  [Select]  * [Input] Ordenar por Mejor coincidencia  * [Input] Ordenar por Ofertas  * [Input] Ordena...",
+          "footnote": true,
+          "label": "Soriana El Súper En Tu Casa | Compra en línea",
+          "position": 14,
+          "url": "https://www.soriana.com/buscar?q=Puntos+soriana&search-button=&utm_source=chatgpt.com"
+        }
+      ],
+      "text": "Sí. En México tienes varias opciones para pedir la despensa en línea y recibirla en casa:\n\n\nChedraui — Tiene supermercado en línea, promociones y entrega a domicilio. Su tarifa publicada para el súper a domicilio es de $38, aunque puede haber promociones de envío gratis. Chedraui+1\n\n\nWalmart México — Buena opción para hacer una despensa completa, incluyendo alimentos, limpieza y artículos del hogar.\n\n\nBodega Aurrera — Suele ser interesante si buscas precios económicos.\n\n\nSoriana — Puedes pedir supermercado y recibirlo a domicilio.\n\n\nRappi — Permite pedir de Walmart, Chedraui, Soriana, La Comer, Costco y otras tiendas; los tiempos y disponibilidad dependen de tu dirección. Rappi+1\n\n\nCostco México — Útil para compras grandes y productos en presentación familiar, aunque algunas modalidades son para recoger en tienda. Costco México\n\n\nSi estás en Ecatepec, también aparecen varias sucursales de Walmart, Soriana y Bodega Aurrera en tu zona, por lo que Rappi o las apps de las propias cadenas pueden ofrecerte entrega.\nPara ahorrar, yo compararía primero Bodega Aurrera, Walmart y Chedraui; para recibir rápido, Rappi puede ser más práctico.\nSi quieres, puedo comparar precios actuales de una despensa básica de 10–15 productos entre Walmart, Bodega Aurrera, Chedraui y Soriana y decirte dónde sale más barata.Ecatepec•Usa tu ubicación precisa"
+    },
+    "success": true
+  },
+  "started_at": "2026-08-15T09:20:15.699968Z"
+}

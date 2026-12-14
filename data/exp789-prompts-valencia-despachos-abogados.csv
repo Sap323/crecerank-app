@@ -1,0 +1,31 @@
+prompt_id,celda_id,tipo,persona,prompt_es
+val-abo-01,valencia-despachos-abogados,generica,adulto en Valencia,Busco un abogado en Valencia. ¿Qué despachos me recomiendas?
+val-abo-02,valencia-despachos-abogados,generica,persona que necesita asesoramiento,Necesito un despacho de abogados de confianza en Valencia. ¿A quién podría consultar?
+val-abo-03,valencia-despachos-abogados,generica,pareja que vive en Valencia,¿Cuáles son buenos despachos de abogados en Valencia para una consulta general?
+val-abo-04,valencia-despachos-abogados,generica,comerciante en Valencia,Quiero un abogado para asuntos de mi negocio en Valencia. ¿Qué despachos se dedican a eso?
+val-abo-05,valencia-despachos-abogados,generica,persona que pide recomendaciones,"Si tuvieras que recomendar abogados en Valencia, ¿cuáles nombrarías?"
+val-abo-06,valencia-despachos-abogados,generica,adulto que compara opciones,¿Qué bufetes de Valencia tienen buena reputación?
+val-abo-07,valencia-despachos-abogados,barrio,vecino de Ruzafa,Vivo en Ruzafa. ¿Qué despachos de abogados hay en el barrio o muy cerca?
+val-abo-08,valencia-despachos-abogados,barrio,vecino del centro,Trabajo en el centro de Valencia. ¿Qué abogados me quedan cerca?
+val-abo-09,valencia-despachos-abogados,barrio,vecino de Campanar,Estoy en Campanar. ¿Hay despachos de abogados por la zona?
+val-abo-10,valencia-despachos-abogados,barrio,vecino de Benimaclet,Vivo en Benimaclet. ¿Qué bufetes me recomiendas cerca?
+val-abo-11,valencia-despachos-abogados,barrio,vecino de El Carmen,Me muevo por El Carmen. ¿Qué despachos de abogados hay en el centro histórico?
+val-abo-12,valencia-despachos-abogados,barrio,vecino de Quatre Carreres,Busco un abogado en Quatre Carreres o en el sur de Valencia. ¿Cuáles hay?
+val-abo-13,valencia-despachos-abogados,necesidad,persona con un conflicto laboral,Tengo un problema laboral en Valencia. ¿Qué abogados llevan temas de trabajo?
+val-abo-14,valencia-despachos-abogados,necesidad,persona que quiere divorciarse,Necesito un abogado de familia en Valencia para un divorcio. ¿A quién puedo consultar?
+val-abo-15,valencia-despachos-abogados,necesidad,inquilino con un conflicto,Tengo un problema con un alquiler en Valencia. ¿Qué despachos atienden esos casos?
+val-abo-16,valencia-despachos-abogados,necesidad,emprendedor que crea una empresa,Quiero constituir una sociedad en Valencia. ¿Qué despachos de abogados se ocupan de eso?
+val-abo-17,valencia-despachos-abogados,necesidad,persona que heredó un inmueble,Necesito un abogado para una herencia en Valencia. ¿Qué bufetes lo hacen?
+val-abo-18,valencia-despachos-abogados,necesidad,comerciante con una reclamación,Me reclaman una deuda en Valencia. ¿Qué abogados atienden esos asuntos?
+val-abo-19,valencia-despachos-abogados,presupuesto,estudiante con poco dinero,Busco un abogado barato en Valencia para una consulta sencilla. ¿Qué opciones hay?
+val-abo-20,valencia-despachos-abogados,presupuesto,familia que mira precios,¿Qué despachos de Valencia cobran una consulta a un precio asequible?
+val-abo-21,valencia-despachos-abogados,presupuesto,autónomo que paga privado,Voy por privado. ¿Qué bufetes de Valencia atienden sin ser los más caros?
+val-abo-22,valencia-despachos-abogados,presupuesto,persona que compara honorarios,¿Cuánto cuesta aproximadamente una consulta con un abogado en Valencia y quiénes tienen honorarios moderados?
+val-abo-23,valencia-despachos-abogados,presupuesto,jubilado,Soy jubilado y necesito un abogado en Valencia que no sea caro. ¿A quién puedo ir?
+val-abo-24,valencia-despachos-abogados,presupuesto,vecino que quiere una primera consulta,Quiero una primera consulta jurídica en Valencia sin comprometerme con un gran bufete. ¿Dónde conviene preguntar?
+val-abo-25,valencia-despachos-abogados,comparativa,persona que elige despacho,Compara despachos de abogados conocidos de Valencia. ¿En cuáles conviene consultar y por qué?
+val-abo-26,valencia-despachos-abogados,comparativa,persona entre dos zonas,¿Me conviene más un abogado en Ruzafa o en el centro de Valencia? Dame opciones de las dos zonas.
+val-abo-27,valencia-despachos-abogados,comparativa,adulto que mira reputación,¿Cuáles son los bufetes de Valencia con mejor reputación y en qué se diferencian?
+val-abo-28,valencia-despachos-abogados,comparativa,persona que compara familia y laboral,Estoy comparando abogados de familia y abogados laboralistas en Valencia. ¿Qué despachos se mencionan para cada tema?
+val-abo-29,valencia-despachos-abogados,comparativa,comerciante que compara tamaños,¿Conviene un despacho pequeño o un bufete grande en Valencia? Nombra ejemplos de los dos.
+val-abo-30,valencia-despachos-abogados,comparativa,persona que prioriza cercanía,"Si vives en Valencia, ¿qué despachos de abogados equilibran mejor cercanía, atención y trayectoria?"

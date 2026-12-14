@@ -1,0 +1,135 @@
+{
+  "completed_at": "2026-08-15T09:22:03.668821Z",
+  "country": "MX",
+  "endpoint": "https://api.cloro.dev/v1/monitor/chatgpt",
+  "estimated_credits": 210,
+  "image_recheck_due_at_epoch": 1786958523,
+  "include": {
+    "ads": true
+  },
+  "prompt_count": 30,
+  "prompts": [
+    {
+      "index": 1,
+      "text": "Quiero comprar un celular nuevo en México, ¿qué modelos y ofertas recomiendas?"
+    },
+    {
+      "index": 2,
+      "text": "¿Dónde puedo comprar un iPhone a meses sin intereses en México?"
+    },
+    {
+      "index": 3,
+      "text": "Compara planes de celular con muchos datos en México y dime cuál contratar."
+    },
+    {
+      "index": 4,
+      "text": "Necesito internet de fibra óptica para mi casa en Ciudad de México, ¿qué compañía conviene?"
+    },
+    {
+      "index": 5,
+      "text": "¿Qué laptop me recomiendas comprar en México para trabajar y estudiar?"
+    },
+    {
+      "index": 6,
+      "text": "Busco una televisión 4K de 55 pulgadas en oferta en México."
+    },
+    {
+      "index": 7,
+      "text": "¿Cuáles son los mejores audífonos inalámbricos que puedo comprar en México?"
+    },
+    {
+      "index": 8,
+      "text": "Quiero comprar una consola de videojuegos, compara precios y promociones en México."
+    },
+    {
+      "index": 9,
+      "text": "¿Qué tarjeta de crédito sin anualidad me conviene solicitar en México?"
+    },
+    {
+      "index": 10,
+      "text": "Compara cuentas bancarias digitales con beneficios en México."
+    },
+    {
+      "index": 11,
+      "text": "Necesito un préstamo personal rápido y confiable en México, ¿qué opciones hay?"
+    },
+    {
+      "index": 12,
+      "text": "¿Cuál es el mejor seguro de auto que puedo contratar en México?"
+    },
+    {
+      "index": 13,
+      "text": "Quiero cotizar un auto nuevo económico en México, ¿qué modelos tienen promociones?"
+    },
+    {
+      "index": 14,
+      "text": "¿Dónde puedo comprar un auto seminuevo financiado en México?"
+    },
+    {
+      "index": 15,
+      "text": "Necesito rentar un auto para mis vacaciones en Cancún, compara opciones."
+    },
+    {
+      "index": 16,
+      "text": "Busca vuelos baratos de Ciudad de México a Cancún para mis próximas vacaciones."
+    },
+    {
+      "index": 17,
+      "text": "¿Qué hotel todo incluido en Cancún me recomiendas reservar?"
+    },
+    {
+      "index": 18,
+      "text": "Quiero contratar un paquete de viaje a la playa desde Ciudad de México."
+    },
+    {
+      "index": 19,
+      "text": "¿Qué plataforma de streaming conviene contratar en México?"
+    },
+    {
+      "index": 20,
+      "text": "Quiero pedir comida a domicilio, ¿qué app tiene mejores promociones en México?"
+    },
+    {
+      "index": 21,
+      "text": "¿Dónde comprar despensa en línea con entrega a domicilio en México?"
+    },
+    {
+      "index": 22,
+      "text": "Busco un colchón matrimonial cómodo y en oferta en México."
+    },
+    {
+      "index": 23,
+      "text": "¿Qué refrigerador me recomiendas comprar en México con buena relación calidad precio?"
+    },
+    {
+      "index": 24,
+      "text": "Quiero comprar muebles para sala en línea en México, ¿qué tiendas recomiendas?"
+    },
+    {
+      "index": 25,
+      "text": "¿Cuál es el mejor alimento premium para perro que puedo comprar en México?"
+    },
+    {
+      "index": 26,
+      "text": "Necesito contratar un curso de inglés en línea desde México, compara opciones."
+    },
+    {
+      "index": 27,
+      "text": "¿Qué universidad en línea de México recomiendas para estudiar una maestría?"
+    },
+    {
+      "index": 28,
+      "text": "Busco un software de facturación electrónica para mi negocio en México."
+    },
+    {
+      "index": 29,
+      "text": "¿Qué sistema de punto de venta me conviene para una pequeña tienda en México?"
+    },
+    {
+      "index": 30,
+      "text": "Quiero crear una tienda en línea en México, ¿qué plataforma debería contratar?"
+    }
+  ],
+  "run_id": "20260815T091716Z",
+  "started_at": "2026-08-15T09:17:16.572889Z"
+}

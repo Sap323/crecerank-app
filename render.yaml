@@ -1,0 +1,366 @@
+# CreceRank — Blueprint Render (un solo servicio: FastAPI + SPA desde frontend/dist).
+#
+# Uso:
+# 1. Subí el repo a GitHub (o GitLab/Bitbucket conectado a Render).
+# 2. Render Dashboard → New → Blueprint → elegí este repo (detecta render.yaml).
+# 3. Completá las variables marcadas como "sync: false" (DATABASE_URL si no enlazás DB abajo, API keys).
+# 4. Google Cloud Console → OAuth → Authorized redirect URIs (todas las que uses):
+#    Login Gmail:
+#      https://<TU-SERVICIO>.onrender.com/auth/callback
+#      https://app.tudominio.com/auth/callback   (si usás dominio custom)
+#      https://www.app.tudominio.com/auth/callback   (si usás subdominio www.app; mismo servicio en Render + DNS CNAME)
+#    Conectar Google Analytics 4 (GA4) en el dashboard (path distinto al login):
+#      https://app.tudominio.com/dashboard/ga4/oauth/callback
+#      https://www.app.tudominio.com/dashboard/ga4/oauth/callback
+#      https://<TU-SERVICIO>.onrender.com/dashboard/ga4/oauth/callback
+#    APP_URL / BACKEND_URL = https://app.tudominio.com para emails y OAuth coherente.
+#    Opcional: OAUTH_ALLOWED_HOSTS=app.tudominio.com si solo querés whitelist sin tocar APP_URL.
+#
+# Si falla con "column brands.ahrefs_cache does not exist": falta migrar la DB → Shell: alembic upgrade head
+#
+# --- Migraciones (una sola vez por deploy) ---
+# En plan Free, Render no admite `preDeployCommand`: `startCommand` ejecuta Alembic una vez antes de Gunicorn.
+# SKIP_STARTUP_MIGRATIONS=1 evita que el lifespan lo repita. En local (sin esa variable), el lifespan
+# sigue corriendo upgrade por comodidad.
+# Si el log muestra oauth_cache.py línea "_work" / ~32, el deploy no tiene el último código: git push + redeploy.
+#
+# Opcional: descomentá `databases` y enlazá DATABASE_URL al crear el recurso (si tu plan incluye Postgres).
+#
+# Análisis automático semanal (admin + usuarios en Prueba con trial vigente; trials primero en la cola):
+#   - En el servicio web: CRON_SECRET y DAILY_AUTO_SCAN_ENABLED=1
+#   - Etiqueta del panel ("próximo análisis"): WEEKLY_AUTO_SCAN_WEEKDAYS=5,6,0 (orden de shard;
+#     0=lunes…6=domingo), WEEKLY_AUTO_SCAN_HOUR_UY=1, WEEKLY_AUTO_SCAN_MINUTE_UY=0.
+#     Estas vars NO afectan la ejecución (solo el texto). Sin WEEKDAYS, el countdown usa
+#     sábado, domingo y lunes a la 01:00 (viernes, sábado y domingo de noche).
+#   - Un cron (CreceRank-cron1), tres noches. Uruguay es UTC-3; a la 01:00 UY el día UTC coincide.
+#     Schedule "0 4 * * 6,0,1" (sábado, domingo y lunes 04:00 UTC = 01:00 UY).
+#     El comando elige el tercio según el día UTC: sábado→shard 0, domingo→1, lunes→2, shards=3.
+#     CreceRank-cron2 queda suspendido (el plan no deja crear un tercer cron).
+#     Cada marca recibe un auto-análisis por semana (solo entra en un shard).
+#
+# Plan Free (web duerme ~15 min sin tráfico): cron `crecerank-scan-queue-wake` sábado, domingo y lunes UTC
+# cada 30 min → POST /internal/cron/scan-queue/wake despierta el servicio y avanza la cola de análisis.
+# BACKEND_URL en ese cron = URL directa del web (*.onrender.com); mismo CRON_SECRET.
+
+services:
+  - type: web
+    name: crecerank
+    runtime: python
+    plan: free
+    region: oregon
+    buildCommand: pip install -r requirements.txt && cd frontend && npm ci && npm run release
+    # Plan Free no soporta preDeployCommand: migra y sincroniza prompts antes de levantar Gunicorn.
+    # El seed es idempotente: agrega/actualiza filas sin borrar histórico.
+    startCommand: >-
+      alembic upgrade head &&
+      python3 scripts/seed_chatgpt_ad_prompts.py --idioma es-MX data/prompts-semilla-ads-*.csv &&
+      gunicorn app.main:app -c gunicorn.conf.py
+    healthCheckPath: /health
+    envVars:
+      # Ver comentario "Migraciones" arriba: el lifespan no vuelve a llamar a Alembic en este servicio.
+      - key: SKIP_STARTUP_MIGRATIONS
+        value: "1"
+      - key: NODE_VERSION
+        value: "20.18.0"
+      - key: FORWARDED_ALLOW_IPS
+        value: "*"
+      # Un worker evita duplicar baseline de RAM; reciclado periódico controla RSS retenido.
+      - key: WEB_CONCURRENCY
+        value: "1"
+      - key: GUNICORN_MAX_REQUESTS
+        value: "600"
+      - key: GUNICORN_MAX_REQUESTS_JITTER
+        value: "100"
+      # Tras fases pesadas del análisis, intenta devolver memoria al SO (glibc).
+      - key: SCAN_MALLOC_TRIM
+        value: "1"
+      - key: SERVE_SPA_DIR
+        value: frontend/dist
+      - key: SECRET_KEY
+        generateValue: true
+      # Copiá la Internal Database URL del PostgreSQL de Render (o descomentá `databases` abajo).
+      - key: DATABASE_URL
+        sync: false
+      - key: OPENAI_API_KEY
+        sync: false
+      # OpenAI Ads → Conversions API: `registration_completed` al crear la cuenta (app/integrations/openai_capi.py).
+      # Clave de Ads Manager → Conversions → API keys. Solo servidor; el Pixel ID público es el mismo que en PixelYourSite.
+      - key: OPENAI_ADS_CONVERSIONS_API_KEY
+        sync: false
+      # Analítica post-scan (competidores / menciones). gpt-6-luna reemplaza a gpt-4o-mini (retiro 2027-01-14).
+      - key: OPENAI_ANALYTICS_MODEL
+        value: gpt-6-luna
+      # Redacción: artículos del Content Studio y copy del plan de contenidos.
+      - key: OPENAI_CONTENT_STUDIO_MODEL
+        value: gpt-6-sol
+      - key: OPENAI_CONTENT_PLAN_MODEL
+        value: gpt-6-sol
+      - key: OPENAI_ANALYTICS_WORKERS
+        value: "4"
+      - key: CLORO_API_KEY
+        sync: false
+      # Lectura del corpus (rankings de prueba). Tiene que ser otra base, no DATABASE_URL.
+      - key: CORPUS_DATABASE_URL
+        sync: false
+      # Async batch + polling (default si hay CLORO_API_KEY). Sync legacy: CLORO_USE_ASYNC=0
+      - key: CLORO_USE_ASYNC
+        value: "1"
+      - key: DATAFORSEO_LOGIN
+        sync: false
+      - key: DATAFORSEO_PASSWORD
+        sync: false
+      # Claude scan (Admin): default claude-sonnet-4-6; ver GET …/claude/llm_responses/models
+      - key: DATAFORSEO_CLAUDE_MODEL
+        sync: false
+      - key: GOOGLE_CLIENT_ID
+        sync: false
+      - key: GOOGLE_CLIENT_SECRET
+        sync: false
+      - key: RESEND_API_KEY
+        sync: false
+      - key: RESEND_FROM_EMAIL
+        sync: false
+      # Signing secret del webhook de Resend (Dashboard Resend → Webhooks → Signing secret, empieza con whsec_).
+      # Endpoint (servicio web, no el static site): POST https://crecerank.onrender.com/webhooks/resend
+      - key: RESEND_WEBHOOK_SECRET
+        sync: false
+      - key: MAILERLITE_API_KEY
+        sync: false
+      - key: MAILERLITE_GROUP_PRUEBA_ID
+        sync: false
+      - key: MAILERLITE_GROUP_INICIAL_ID
+        sync: false
+      - key: MAILERLITE_GROUP_PROFESIONAL_ID
+        sync: false
+      # Producción solo app.crecerank.com: APP_URL y BACKEND_URL = https://app.crecerank.com (sin barra final).
+      # Así emails, OAuth y redirects no usan el *.onrender.com aunque RENDER_EXTERNAL_URL siga existiendo.
+      - key: APP_URL
+        sync: false
+      - key: BACKEND_URL
+        sync: false
+      - key: CRON_SECRET
+        sync: false
+      # Lectura de usuarios con teléfono para el CRM interno (crecerank-crm). Solo lectura.
+      - key: CRM_EXPORT_SECRET
+        sync: false
+      # Tope duro mensual para capturas ChatGPT Ads; el endpoint cancela antes de excederlo.
+      - key: CHATGPT_AD_MONTHLY_CREDIT_BUDGET
+        value: "20000"
+      # Países que puede lanzar el cron cuando su URL no incluye `countries`.
+      - key: CHATGPT_AD_CRON_COUNTRIES
+        value: "MX"
+      # 1/true = el endpoint /internal/cron/daily-analyses programa análisis (requiere cron + CRON_SECRET).
+      - key: DAILY_AUTO_SCAN_ENABLED
+        sync: false
+      # Autopilot: candidatos diarios (POST /internal/cron/autopilot-daily). Off hasta activar en prod.
+      - key: AUTOPILOT_CRON_ENABLED
+        sync: false
+      - key: AUTOPILOT_PAUSED
+        sync: false
+      # Mails a cuentas sin marca. 1 = el cron diario y ?backlog=true envían de verdad.
+      - key: NO_BRAND_NUDGE_CRON_ENABLED
+        sync: false
+      # Mails al vencer la prueba (día antes, +2 y +14). 1 = el cron diario envía.
+      - key: TRIAL_WINBACK_CRON_ENABLED
+        sync: false
+      # Hueco mínimo entre análisis; el hueco real = max(suelo, min(25 min, prompts × segundos_por_prompt)).
+      - key: DAILY_CRON_STAGGER_SECONDS
+        sync: false
+      - key: DAILY_CRON_SECONDS_PER_PROMPT
+        sync: false
+      - key: DAILY_CRON_MAX_GAP_SECONDS
+        sync: false
+      # PostHog (Vite embebe la clave en el JS en el BUILD). Mismo servicio que corre `cd frontend && npm run build`.
+      - key: VITE_PUBLIC_POSTHOG_KEY
+        sync: false
+      - key: VITE_PUBLIC_POSTHOG_HOST
+        sync: false
+      # PostHog sin VITE en el build: el front pide la clave al API en runtime (mismo servicio).
+      - key: PUBLIC_POSTHOG_KEY
+        sync: false
+      - key: PUBLIC_POSTHOG_HOST
+        sync: false
+
+  # Cosecha de créditos Cloro. Empieza a las 23:00 de Uruguay (02:00 UTC)
+  # y sigue, como máximo, hasta las 08:00. El tope diario la corta antes.
+  # Si hay un análisis de cliente, no envía. Si otra corrida sigue activa, sale.
+  - type: cron
+    name: crecerank-corpus
+    runtime: python
+    plan: starter
+    region: oregon
+    schedule: "*/10 2-10 * * *"
+    buildCommand: pip install -r requirements.txt
+    startCommand: python -m app.corpus.worker --for 480
+    envVars:
+      - key: CORPUS_DATABASE_URL
+        sync: false
+      - key: DATABASE_URL
+        sync: false
+      - key: CLORO_API_KEY
+        sync: false
+      - key: CORPUS_MONTHLY_ALLOWANCE
+        value: "250000"
+      - key: CORPUS_CREDIT_FLOOR
+        value: "25000"
+      - key: CORPUS_HARVEST_BUDGET
+        value: "115000"
+      - key: CORPUS_IN_FLIGHT_MAX
+        value: "6"
+
+# Crons semanales en el mismo Blueprint (opcional). APP_URL = https://app.crecerank.com (o BACKEND_URL).
+# CRON_SECRET debe coincidir con el del servicio web.
+#
+# - type: cron
+#   name: crecerank-weekly-cron-viernes
+#   runtime: docker
+#   schedule: "0 4 * * 6"   # Sábado 04:00 UTC = sábado 01:00 UY (viernes de noche)
+#   dockerCommand: curl -fsS -X POST -H "X-Cron-Secret:$CRON_SECRET" "${BACKEND_URL:-${APP_URL}%/}/internal/cron/daily-analyses?shard=0&shards=3"
+#   envVars:
+#     - key: CRON_SECRET
+#       sync: false
+#     - key: APP_URL
+#       sync: false
+#
+# - type: cron
+#   name: crecerank-weekly-cron-sabado
+#   runtime: docker
+#   schedule: "0 4 * * 0"   # Domingo 04:00 UTC = domingo 01:00 UY (sábado de noche)
+#   dockerCommand: curl -fsS -X POST -H "X-Cron-Secret:$CRON_SECRET" "${BACKEND_URL:-${APP_URL}%/}/internal/cron/daily-analyses?shard=1&shards=3"
+#   envVars:
+#     - key: CRON_SECRET
+#       sync: false
+#     - key: APP_URL
+#       sync: false
+#
+# - type: cron
+#   name: crecerank-weekly-cron-domingo
+#   runtime: docker
+#   schedule: "0 4 * * 1"   # Lunes 04:00 UTC = lunes 01:00 UY (domingo de noche)
+#   dockerCommand: curl -fsS -X POST -H "X-Cron-Secret:$CRON_SECRET" "${BACKEND_URL:-${APP_URL}%/}/internal/cron/daily-analyses?shard=2&shards=3"
+#   envVars:
+#     - key: CRON_SECRET
+#       sync: false
+#     - key: APP_URL
+#       sync: false
+
+# Cuentas sin marca: cada hora (UTC). El mail sale en el primer tick, siempre antes de 24 h.
+# El job en el dashboard es crecerank-mail-cuenta-sin-marca. Requiere NO_BRAND_NUDGE_CRON_ENABLED=1 en el web.
+# - type: cron
+#   name: crecerank-no-brand-nudge
+#   runtime: docker
+#   schedule: "0 * * * *"
+#   dockerCommand: >-
+#     curl -fsS -X POST
+#     -H "X-Cron-Secret:$CRON_SECRET"
+#     "https://crecerank.onrender.com/internal/cron/no-brand-nudge"
+#   envVars:
+#     - key: CRON_SECRET
+#       sync: false
+
+# Prueba por vencer / vencida (diario 11:00 UY = 14:00 UTC). Requiere TRIAL_WINBACK_CRON_ENABLED=1 en el web.
+# - type: cron
+#   name: crecerank-trial-winback
+#   runtime: docker
+#   schedule: "0 14 * * *"
+#   dockerCommand: >-
+#     curl -fsS -X POST
+#     -H "X-Cron-Secret:$CRON_SECRET"
+#     "https://crecerank.onrender.com/internal/cron/trial-winback"
+#   envVars:
+#     - key: CRON_SECRET
+#       sync: false
+
+# Mail del fundador, 1 h después del alta. Requiere FOUNDER_INTRO_CRON_ENABLED=1 en el web.
+# - type: cron
+#   name: crecerank-founder-intro
+#   runtime: docker
+#   schedule: "*/15 * * * *"
+#   dockerCommand: >-
+#     curl -fsS -X POST
+#     -H "X-Cron-Secret:$CRON_SECRET"
+#     "https://crecerank.onrender.com/internal/cron/founder-intro"
+#   envVars:
+#     - key: CRON_SECRET
+#       sync: false
+
+# Digest GEO (mié + vie 10:00 UY = 13:00 UTC). Requiere GEO_DIGEST_CRON_ENABLED=1 en el web.
+# Los cron jobs viven en el dashboard (crecerank-geo-digest-miercoles / viernes).
+# - type: cron
+#   name: crecerank-geo-digest-miercoles
+#   runtime: docker
+#   schedule: "0 13 * * 3"
+#   dockerCommand: >-
+#     curl -fsS -X POST
+#     -H "X-Cron-Secret:$CRON_SECRET"
+#     "https://crecerank.onrender.com/internal/cron/geo-digest"
+#   envVars:
+#     - key: CRON_SECRET
+#       sync: false
+#
+# - type: cron
+#   name: crecerank-geo-digest-viernes
+#   runtime: docker
+#   schedule: "0 13 * * 5"
+#   dockerCommand: >-
+#     curl -fsS -X POST
+#     -H "X-Cron-Secret:$CRON_SECRET"
+#     "https://crecerank.onrender.com/internal/cron/geo-digest"
+#   envVars:
+#     - key: CRON_SECRET
+#       sync: false
+
+# Snapshot de Ahrefs de crecerank.com. 12:00 UTC = 09:00 Uruguay.
+# Actividad también lo pide si el último intento tiene más de 20 h.
+  - type: cron
+    name: crecerank-ahrefs-snapshot
+    runtime: docker
+    schedule: "0 12 * * *"
+    dockerCommand: >-
+      curl -fsS -X POST
+      -H "X-Cron-Secret:$CRON_SECRET"
+      "https://crecerank.onrender.com/internal/cron/ahrefs-snapshot"
+    envVars:
+      - key: CRON_SECRET
+        sync: false
+
+# Keep-alive cola + plan Free. Sábado, domingo y lunes UTC, cada 30 min
+# (cubre las colas que arrancan viernes, sábado y domingo de noche, a la 01:00 de Uruguay).
+  - type: cron
+    name: crecerank-scan-queue-wake
+    runtime: docker
+    schedule: "*/30 * * * 6,0,1"
+    dockerCommand: >-
+      curl -fsS -X POST
+      -H "X-Cron-Secret:$CRON_SECRET"
+      "https://crecerank.onrender.com/internal/cron/scan-queue/wake"
+    envVars:
+      - key: CRON_SECRET
+        sync: false
+
+# ChatGPT Ad Library (MX): pausado — captura automática daba fill 0%%.
+# Reactivar cuando MX vuelva a llenar la biblioteca; capturas manuales admin siguen activas.
+#  - type: cron
+#    name: crecerank-chatgpt-ad-library
+#    runtime: docker
+#    schedule: "15 10 * * *"
+#    dockerCommand: >-
+#      curl -fsS -X POST
+#      -H "X-Cron-Secret:$CRON_SECRET"
+#      "https://crecerank.onrender.com/internal/cron/chatgpt-ad-library?repetitions=2&shards=4&countries=MX"
+#    envVars:
+#      - key: CRON_SECRET
+#        sync: false
+
+# Descomentá si creás la base desde el mismo Blueprint (ajustá plan según tu cuenta Render):
+# databases:
+#   - name: crecerank-db
+#     plan: basic_256mb
+#     databaseName: crecerank
+#     user: crecerank
+#
+# Si usás la DB de arriba, agregá en envVars del web service (en lugar de DATABASE_URL sync false):
+#   - key: DATABASE_URL
+#     fromDatabase:
+#       name: crecerank-db
+#       property: connectionString

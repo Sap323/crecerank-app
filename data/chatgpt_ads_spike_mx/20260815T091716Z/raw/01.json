@@ -1,0 +1,79 @@
+{
+  "completed_at": "2026-08-15T09:17:41.024399Z",
+  "elapsed_seconds": 24.451,
+  "http_status": 200,
+  "prompt": "Quiero comprar un celular nuevo en México, ¿qué modelos y ofertas recomiendas?",
+  "prompt_index": 1,
+  "request": {
+    "country": "MX",
+    "include": {
+      "ads": true
+    },
+    "prompt": "Quiero comprar un celular nuevo en México, ¿qué modelos y ofertas recomiendas?"
+  },
+  "response_headers": {
+    "access-control-allow-credentials": "true",
+    "access-control-allow-headers": "DNT,X-CustomHeader,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Authorization",
+    "access-control-allow-methods": "GET, POST, PUT, DELETE, OPTIONS",
+    "access-control-allow-origin": "*",
+    "access-control-max-age": "1728000",
+    "connection": "keep-alive",
+    "content-length": "3431",
+    "content-type": "application/json; charset=utf-8",
+    "date": "Sat, 15 Aug 2026 09:17:41 GMT",
+    "etag": "W/\"d67-P6PfoPFH+W3eGTB8dU0YB+1HSOE\"",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "x-concurrency-current": "4",
+    "x-concurrency-limit": "20",
+    "x-concurrency-remaining": "16",
+    "x-credits-charged": "9",
+    "x-credits-remaining": "236546",
+    "x-latency-ms": "23953",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "996",
+    "x-request-id": "c2ce1706-3123-4afe-b4fd-33ad88537c3d"
+  },
+  "response_json": {
+    "result": {
+      "ads": [],
+      "citationPills": [
+        {
+          "citationPillId": 0,
+          "domain": "es.digitaltrends.com",
+          "label": "Los 5 mejores teléfonos en oferta en México: las promociones de junio 2026 - Digital Trends Español",
+          "position": 1,
+          "type": "groupedWebpage",
+          "url": "https://es.digitaltrends.com/celular/mejores-ofertas-telefonos-mexico/?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 0,
+          "domain": "xataka.com.mx",
+          "label": "Mejores celulares gama media hasta agosto de 2026",
+          "type": "groupedWebpage",
+          "url": "https://www.xataka.com.mx/seleccion/mejores-celulares-gama-media-agosto-2026-modelos-caracteristicas-precios-mexico?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 1,
+          "domain": "es.digitaltrends.com",
+          "label": "Los 5 mejores teléfonos en oferta en México: las promociones de junio 2026 - Digital Trends Español",
+          "position": 1,
+          "type": "groupedWebpage",
+          "url": "https://es.digitaltrends.com/celular/mejores-ofertas-telefonos-mexico/?utm_source=chatgpt.com"
+        }
+      ],
+      "model": null,
+      "sources": [
+        {
+          "footnote": true,
+          "label": "Los 5 mejores teléfonos en oferta en México: las promociones de junio 2026 - Digital Trends Español",
+          "position": 1,
+          "url": "https://es.digitaltrends.com/celular/mejores-ofertas-telefonos-mexico/?utm_source=chatgpt.com"
+        }
+      ],
+      "text": "Sí. Revisé precios/ofertas actuales en México y hay opciones bastante buenas. \n\nMis recomendaciones por presupuesto\nHasta $4,000 MXN — gastar poco\n\n\n\nXiaomi Redmi Note 15 8/256 GB★ 4.9 · 418 reseñas$3,180.00 · Tienda Dondé y otros\nAlrededor de $3,180 actualmente; me parece una de las opciones más interesantes si quieres buena memoria y almacenamiento sin gastar mucho.\nSi quieres bajar aún más el presupuesto, hay Redmi 15C alrededor de $2,788–$3,099.\n\n$7,000–$9,000 MXN — mejor equilibrio\n\n\n\nSamsung Galaxy A56 5G★ 4.8 · 50,000 reseñas$7,799.00 · Walmart.com.mx\nEstá alrededor de $7,799 en Walmart México.\nEs mi recomendación general en esta zona de precio: buena pantalla, cámara, batería y soporte de software.\nEl Galaxy A37 5G también aparece alrededor de $7,799.\n\n$10,000–$15,000 MXN — gama media-alta\n\n\n\nSamsung Galaxy S25 FE★ 4.8 · 585 reseñas$10,186.01 ahora · Sam's Club y otros\nCerca de $10,186 en Sam's Club según los resultados actuales.\nSi prefieres Apple, el iPhone 17e ronda $14,999.\n\n$15,000–$20,000 MXN — premium\n\n\n\nApple iPhone 17 256 GB$17,999.00 · Walmart.com.mx y otros\nEncontré el iPhone 17 desde $17,999 en Walmart México.\nTambién aparece el Xiaomi 17T 12/512 GB por unos $15,999, una alternativa interesante si priorizas especificaciones por peso gastado.\n\nGama alta sin importar demasiado el precio\n\n\n\nSamsung Galaxy S26 Ultra★ 4.8 · 3,100 reseñas$34,999.00 · Samsung Mexico y otros\nAlrededor de $34,999 directamente en Samsung México.\n\n¿Cuál compraría yo?\nPresupuestoMi elección\n~$3,000Redmi Note 15\n~$8,000Galaxy A56 5G ⭐\n~$10,000Galaxy S25 FE ⭐\n~$15,000iPhone 17e / Xiaomi 17T\n~$18,000iPhone 17 ⭐\n~$35,000Galaxy S26 Ultra\n\nOjo con las ofertas: los precios cambian rápido y algunas promociones dependen de tienda, tarjeta, financiamiento o entrega de equipo anterior. Por ejemplo, en junio hubo descuentos de hasta 41% en algunos modelos en México. \n\nSi me dices tu presupuesto máximo (por ejemplo $5,000, $10,000 o $15,000) y si prefieres iPhone o Android, puedo buscarte las 3 mejores ofertas disponibles ahora mismo en México, comparando precio y tienda."
+    },
+    "success": true
+  },
+  "started_at": "2026-08-15T09:17:16.573119Z"
+}

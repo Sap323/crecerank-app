@@ -1,0 +1,120 @@
+{
+  "completed_at": "2026-08-15T09:21:06.939343Z",
+  "elapsed_seconds": 28.939,
+  "http_status": 200,
+  "prompt": "¿Qué refrigerador me recomiendas comprar en México con buena relación calidad precio?",
+  "prompt_index": 23,
+  "request": {
+    "country": "MX",
+    "include": {
+      "ads": true
+    },
+    "prompt": "¿Qué refrigerador me recomiendas comprar en México con buena relación calidad precio?"
+  },
+  "response_headers": {
+    "access-control-allow-credentials": "true",
+    "access-control-allow-headers": "DNT,X-CustomHeader,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Authorization",
+    "access-control-allow-methods": "GET, POST, PUT, DELETE, OPTIONS",
+    "access-control-allow-origin": "*",
+    "access-control-max-age": "1728000",
+    "connection": "keep-alive",
+    "content-length": "4987",
+    "content-type": "application/json; charset=utf-8",
+    "date": "Sat, 15 Aug 2026 09:21:07 GMT",
+    "etag": "W/\"137b-2uMCMB5/gfZqdmJqf4XQH5LkJVw\"",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "x-concurrency-current": "4",
+    "x-concurrency-limit": "20",
+    "x-concurrency-remaining": "16",
+    "x-credits-charged": "9",
+    "x-credits-remaining": "236357",
+    "x-latency-ms": "28519",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "999",
+    "x-request-id": "13215b4d-beb6-4e6f-979d-e6b4aca0c593"
+  },
+  "response_json": {
+    "result": {
+      "ads": [],
+      "citationPills": [
+        {
+          "citationPillId": 0,
+          "domain": "refrigerador.tecnoguias.net",
+          "label": "Qué Refrigerador Comprar en México 2026: Guía Completa",
+          "position": 1,
+          "type": "groupedWebpage",
+          "url": "https://refrigerador.tecnoguias.net/que-refrigerador-comprar-en-mexico-2026/?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 1,
+          "domain": "mercadolibre.com.mx",
+          "label": "Las mejores marcas de refrigeradores en México",
+          "position": 2,
+          "type": "groupedWebpage",
+          "url": "https://www.mercadolibre.com.mx/blog/mejores-marcas-de-refrigeradores?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 2,
+          "domain": "whirlpool.mx",
+          "label": "Refrigeradores top mount, french door y más - Whirlpool México",
+          "position": 3,
+          "type": "groupedWebpage",
+          "url": "https://www.whirlpool.mx/refrigeradores-y-congeladores/refrigeradores?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 3,
+          "domain": "lg.com",
+          "label": "Los mejores refrigeradores de 2025: Guía para elegir el modelo perfecto para su hogar | LG México",
+          "position": 4,
+          "type": "groupedWebpage",
+          "url": "https://www.lg.com/mx/microsite-article/hs/kitchen/article-contents/latam/best-refrigerator/?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 4,
+          "domain": "gob.mx",
+          "label": "> EL LABORATORIO PROFECO REPORTA",
+          "position": 5,
+          "type": "groupedWebpage",
+          "url": "https://www.gob.mx/cms/uploads/attachment/file/100475/RC420_Estudio_Refrigeradores.pdf?utm_source=chatgpt.com"
+        }
+      ],
+      "model": null,
+      "sources": [
+        {
+          "footnote": true,
+          "label": "Qué Refrigerador Comprar en México 2026: Guía Completa",
+          "position": 1,
+          "url": "https://refrigerador.tecnoguias.net/que-refrigerador-comprar-en-mexico-2026/?utm_source=chatgpt.com"
+        },
+        {
+          "footnote": true,
+          "label": "Las mejores marcas de refrigeradores en México",
+          "position": 2,
+          "url": "https://www.mercadolibre.com.mx/blog/mejores-marcas-de-refrigeradores?utm_source=chatgpt.com"
+        },
+        {
+          "footnote": true,
+          "label": "Refrigeradores top mount, french door y más - Whirlpool México",
+          "position": 3,
+          "url": "https://www.whirlpool.mx/refrigeradores-y-congeladores/refrigeradores?utm_source=chatgpt.com"
+        },
+        {
+          "footnote": true,
+          "label": "Los mejores refrigeradores de 2025: Guía para elegir el modelo perfecto para su hogar | LG México",
+          "position": 4,
+          "url": "https://www.lg.com/mx/microsite-article/hs/kitchen/article-contents/latam/best-refrigerator/?utm_source=chatgpt.com"
+        },
+        {
+          "footnote": true,
+          "label": "> EL LABORATORIO PROFECO REPORTA",
+          "position": 5,
+          "url": "https://www.gob.mx/cms/uploads/attachment/file/100475/RC420_Estudio_Refrigeradores.pdf?utm_source=chatgpt.com"
+        }
+      ],
+      "text": "Sí. Si buscas la mejor relación calidad-precio en México, yo empezaría por Mabe, Whirlpool y LG, especialmente en formato Top Mount (congelador arriba), No Frost y de 13–18 pies³. Para la mayoría de hogares, no veo necesario pagar de más por un French Door o un refrigerador “inteligente”. Una guía reciente para México también coloca ese rango como el punto más equilibrado entre capacidad y precio. \n\nMis opciones favoritas ahora\nMabe 14 pies Top Mount RME360PVMRE0$8,499.00 ahora · ElektraWhirlpool 14 pies WT1431D★ 4.5 · 4 reseñas$10,199.00 ahora · Whirlpool MX y otrosLG 14 pies VT40BP★ 4.8 · 58 reseñas$8,999.00 · LG Electronics Mexico y otrosWhirlpool 13 pies WT1333A★ 4.8 · 49 reseñas$9,999.00 ahora · Whirlpool MX y otrosMabe 510 L Inoxidable★ 4.7 · 66 reseñas$14,099.00 · Mabe y otros🥇 Mejor compra: Mabe 14 pies RME360PVMRE0\nMe parece el punto dulce: alrededor de $8,500 MXN actualmente, buena capacidad para una familia pequeña/mediana y una marca con buena disponibilidad de servicio y refacciones en México. \n\n🥈 Si puedes gastar un poco más: Whirlpool 14 pies WT1431D\nEstá alrededor de $10,199 MXN en la tienda de Whirlpool. Es una alternativa muy interesante si priorizas eficiencia y construcción. Whirlpool ofrece modelos con Xpert Energy Saver y No Frost. \n\n🥉 LG 14 pies VT40BP\nAlrededor de $8,999 MXN en los resultados actuales. LG es una buena elección si valoras especialmente eficiencia, distribución del frío y funcionamiento silencioso; sus modelos actuales incorporan Smart Inverter/Multi Air Flow según el modelo. \n\nPara una familia más grande: Mabe de 510 L por unos $14,099 MXN me parece una opción bastante atractiva antes de saltar a refrigeradores mucho más caros.\n¿Qué compraría yo?\nPresupuestoMi elección\n$7–9 milMabe 14 pies\n$9–11 milWhirlpool 14 pies o LG 14 pies\n$11–15 milMabe/Whirlpool de 18–20 pies\n$15–20 mil+Ya consideraría French Door si realmente necesitas el espacio\n\nAdemás, vale la pena comparar consumo energético, no solamente el precio inicial: Profeco ha encontrado diferencias importantes de eficiencia entre modelos, y recomienda considerar el consumo durante la vida útil del aparato. \n\nSi me dices tu presupuesto máximo (por ejemplo $10,000, $15,000 o $20,000), cuántas personas son en casa y el espacio disponible (ancho × alto × fondo), te puedo buscar 3–5 modelos concretos que estén a la venta en México ahora mismo y decirte cuál compraría yo."
+    },
+    "success": true
+  },
+  "started_at": "2026-08-15T09:20:37.999929Z"
+}

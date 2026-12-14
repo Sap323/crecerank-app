@@ -1,0 +1,657 @@
+company_id,celda,nombre,host,cohorte,menciones,psi_score,psi_lcp_ms,psi_tbt_ms,psi_cls,psi_motivo,crux_disponible,crux_lcp_p75,crux_inp_p75,crux_cls_p75,crux_motivo
+20ec9fb7-20db-41ad-8c78-c026da7372c9,montevideo-clinicas-dentales,AM Estética Dental Montevideo,amesteticadental.uy,A,0,0.92,2930.896177037487,4,0,,False,,,,sin_cobertura
+37a27444-e088-4b4a-b174-b0753d3881f3,montevideo-clinicas-dentales,Advance Dental & Facial,dentaladvanceuy.com,B,4,0.95,2536.0477193147,94.5334898763681,0.00426697458852044,,False,,,,sin_cobertura
+db340394-06ba-417f-ac20-7b7054fa325d,montevideo-clinicas-dentales,5 estrellas,sofiacampanella.uy,B,9,0.57,18158.503276943928,99,0.0006215926896004289,,False,,,,sin_cobertura
+7bbf3a43-27f0-43f1-ac0b-6587f4a6b00a,montevideo-clinicas-dentales,Artis Dental and Beauty Center,artisbienestar.com,A,0,0.6,7009.288574989198,338.5,0,,False,,,,sin_cobertura
+6c147a3c-ad16-4b93-8b3b-667069ba9560,montevideo-clinicas-dentales,Arte Dental Montevideo,artedentalmvd.com,B,1,0.53,10832.135247732866,333.9999999999991,0.03087790423856059,,False,,,,sin_cobertura
+8e1797bb-b542-40dd-9dce-955d08d54a40,montevideo-clinicas-dentales,Asociación Española,asesp.com.uy,B,3,0.66,12238.19726267548,187.99999999999955,0.08123826272018472,,True,1699,94,,
+6d0e072a-5803-44ca-8357-49401e69ada4,montevideo-clinicas-dentales,AURUM,aurum.com.uy,A,0,0.68,4982.002077723016,0,0.002605490495526783,,False,,,,sin_cobertura
+6c1ac860-150a-49c5-be11-8b56c506bdee,montevideo-clinicas-dentales,Banco de Prótesis,bancodeprotesis.com,B,1,0.72,5502.025923748004,115,0.01117191661186235,,False,,,,sin_cobertura
+156ec0ca-fe58-40ad-a473-a7c735ebf8bc,montevideo-clinicas-dentales,Asociación Odontológica Uruguaya,aou.org.uy,A,1,0.5,14535.72902767971,296.5,0.0003846513253866519,,False,,,,sin_cobertura
+32468a4f-85f8-4481-beda-14f8b6487252,montevideo-clinicas-dentales,Bioclinic,bioclinic.uy,A,0,0.62,6631.026300103527,188.5,0.009797636676814226,,False,,,,sin_cobertura
+acf5b60a-3068-4bc9-95eb-b0753f7f61ce,montevideo-clinicas-dentales,Banco de Prótesis dental del Uruguay,protesisdentaluruguay.com,B,1,0.6,10501.05724212683,0,3.975405994709057e-05,,False,,,,sin_cobertura
+2008958d-8cb0-4668-a42e-adf80b8f0643,montevideo-clinicas-dentales,Bienestar Dental - Consultorio Odontológico,bienestardentaluy.com,B,18,0.44,12826.082877037225,561.5,0,,True,4803,244,,
+a5be9267-640c-4129-b88e-0e9bd811bfc6,montevideo-clinicas-dentales,Borgia Clínica Odontológica,clinicaborgia.com,A,0,0.39,8457.647204696017,146,0.5260706506985383,,False,,,,sin_cobertura
+5988750c-1dc3-48f6-8374-e7894ef4dfe8,montevideo-clinicas-dentales,Brackets Montevideo,bracketsmontevideo.com.uy,A,16,0.71,7686.259805817674,0,0.003601631641387939,,False,,,,sin_cobertura
+823354c4-6b2c-4b95-9f0c-fbc7baa1cea4,montevideo-clinicas-dentales,Brackets Up!,bracketsup.com.uy,B,4,0.6,12677.033894700024,100.5,0,,False,,,,sin_cobertura
+36144ca7-1a03-40ee-8396-8d02ecd9734e,montevideo-clinicas-dentales,Bucodent,bucodent.uy,A,0,1,903,0,0,,False,,,,sin_cobertura
+20b2dc44-b03b-4dc4-9147-04b2a56eae6f,montevideo-clinicas-dentales,Campus Odontología,campus.com.uy,A,0,1,903,0,0,,False,,,,sin_cobertura
+bf39351c-e74c-42dd-af2e-7b5f3ebf6faa,montevideo-clinicas-dentales,Centro Dental - La Teja,centrodental.com.uy,A,0,0.61,9446.001053446245,67.5,0,,False,,,,sin_cobertura
+ecf3fed5-d5be-4c86-9199-31adcdae33a5,montevideo-clinicas-dentales,CASEFCASMU Servicio Odontologico,casefcasmu.uy,A,0,0.58,8431,0,0.048239528488109654,,False,,,,sin_cobertura
+7e388ba3-396f-4e8a-93bd-7db0ab5c6501,montevideo-clinicas-dentales,Centro Dental MVD - Dra. Natalia Areosa / Dra. Cecilia Cantero,centrodentalmvd.com.uy,A,9,0.67,7034.627558743251,0.5,0,,False,,,,sin_cobertura
+bbecc278-775b-4712-8b88-46dcfa49f3c6,montevideo-clinicas-dentales,Casmu Odontología,casmu.com.uy,A,0,0.5,17342.220509094877,230.5,0.06080422663051114,,True,2380,147,,
+3d97b514-cca8-4f1e-aa04-782aff972177,montevideo-clinicas-dentales,Centro Dental - Paso Carrasco,centrodental.com.uy,A,2,0.48,8175.396654041372,303,0.3432858145746011,,False,,,,sin_cobertura
+914d8915-340c-4f0f-b491-48eab54cf5b8,montevideo-clinicas-dentales,Centro de Salud Claveaux odontología emergencia,asse.com.uy,B,1,0.8,2226.600430599085,90,0.23084596356473713,,False,,,,sin_cobertura
+f31c4045-d01e-4249-9d7e-1f3f711e85ed,montevideo-clinicas-dentales,Centro Estético Dental,centroesteticodental.com.uy,A,2,0.46,19081.502071178656,215,0.1515806941678268,,False,,,,sin_cobertura
+a1114193-52ed-4870-9ef1-3bdd62db74b5,montevideo-clinicas-dentales,Centro de Rehabilitación Oral e Implantología,odontologiaonline.com,A,0,0.55,16365.90478838318,118.5,0,,False,,,,sin_cobertura
+6fe72476-9d78-4454-a7fa-ed236103a98a,montevideo-clinicas-dentales,Cleo Malvin,cleomalvin.uy,A,0,0.73,11252,0,0,,False,,,,sin_cobertura
+c728a685-5d08-4a8c-82d2-367f5b58cb7f,montevideo-clinicas-dentales,Centro Odontológico Dr. Andrés Cousillas,centroodontologico.com.uy,B,17,0.5,15515.381959461927,296,0.0001343369193732085,,False,,,,sin_cobertura
+6021608d-da9a-4322-b473-7ce3a5a56d88,montevideo-clinicas-dentales,Clínica Berro,clinicaberro.com.uy,A,31,0.51,17534.95371418768,336.5,6.734584118225548e-05,,False,,,,sin_cobertura
+4da4a3db-9a90-4b7c-b36e-1645e09de4cc,montevideo-clinicas-dentales,Clínica Brackets del Uruguay,bracketsdeluruguay.com,B,4,0.65,4762.695586484956,0,0.2242190795779545,,True,1826,,,
+7c482579-8c4f-463f-a16d-61fbbc5dddea,montevideo-clinicas-dentales,Clínica Carrasco odontología,clinicacarrasco.com.uy,A,6,0.87,2278.144244879097,73.5,0.0008194380075466904,,False,,,,sin_cobertura
+31d051c9-5687-4137-aa6a-8ef3d0fe2989,montevideo-clinicas-dentales,Clínica de Brackets,instagram.com,C,6,0.65,14138.000875996355,383,0.0556598049101692,,True,3748,304,,
+4465c67f-1535-4690-99cd-c80642e91f0f,montevideo-clinicas-dentales,Clínica Deauville – Periodoncia en Montevideo,odontologo.com.uy,B,3,0.59,9556.169026215064,151,0.002133407562173791,,False,,,,sin_cobertura
+f425bbe8-bf96-4341-a257-2e35a4339988,montevideo-clinicas-dentales,Clínica Dental Dra. Olga Viera Trinidad,instagram.com,C,3,0.65,14138.000875996355,383,0.0556598049101692,,True,3748,304,,
+cff13d1d-976b-477c-bb27-b63f97f4f5e8,montevideo-clinicas-dentales,Clínica de Implantes Bicon - Pocitos,bicon.com.uy,B,14,0.71,5234.030739617547,208.5,0.01123746335506439,,False,,,,sin_cobertura
+2f0d423b-b430-460b-9bd6-5d88d1552b16,montevideo-clinicas-dentales,Clínica Dental MiO Brackets Montevideo,instagram.com,C,2,0.65,14138.000875996355,383,0.0556598049101692,,True,3748,304,,
+042cf4d3-1e5a-448e-bd37-a1dca41992e1,montevideo-clinicas-dentales,CLINICA DENTAL BK,dentalbk.uy,A,0,0.92,2597,0,0.0001632626452903163,,False,,,,sin_cobertura
+981aec15-18c2-4ada-83d4-34514af6dfc3,montevideo-clinicas-dentales,Clínica Dental Sanguinetti Fernandez - desde 1971,sanguinettifernandez.com,A,1,0.57,15679.650328114129,3,0.12395254927812037,,False,,,,sin_cobertura
+373918d4-3cb4-433a-9811-3368166b8c3d,montevideo-clinicas-dentales,Clínica Dental LC,clinicadentallc.uy,B,1,0.34,22068.99761876568,671.9999999999982,0.12065768306913477,,False,,,,sin_cobertura
+1a4d52c8-eae0-49d4-9eb1-0de3553a0748,montevideo-clinicas-dentales,Clínica Dental Tres Cruces,clinicadentaltrescruces.com.uy,A,0,0.93,1469.5,0,0,,False,,,,sin_cobertura
+3bd63d4a-7ad4-47df-b645-268a499a28a7,montevideo-clinicas-dentales,Clínica Diamond,clinicadiamond.uy,A,9,0.8,4931.499930206157,0,0.01370822921995129,,False,,,,sin_cobertura
+8cc685cd-641c-40dd-9512-470d2f09a489,montevideo-clinicas-dentales,Clinica de Ortodoncia,clinicadeortodoncia.com.uy,A,0,0.53,16030.018446342408,195.5,0.014441937093297384,,False,,,,sin_cobertura
+e069e4f9-6655-4f8a-8881-37c10d69adbb,montevideo-clinicas-dentales,Clínica Di Pascua,doctordipascua.com,B,2,0.7,10633.875774123007,0,0,,False,,,,sin_cobertura
+3d1b3218-6c95-415c-add0-027990c7a521,montevideo-clinicas-dentales,Clínica Fontana,1a1619167d80ef2cb4926f4fc200fa702c5bdd94.agenda.softwaredentalink.com,B,1,1,754,0,0,,False,,,,sin_cobertura
+0522b73f-b04f-42e6-a818-0ae76ea52569,montevideo-clinicas-dentales,Clínica Dr. Andrés Alayón Montevideo,iduimplantes.com,B,4,0.49,7531.051817810511,398.00244397842835,0.15740081396534047,,False,,,,sin_cobertura
+b118f023-7187-4d22-9eee-d2d4bd9c373e,montevideo-clinicas-dentales,Clínica Eiraldi - Implantes - Estética dental - Diseño de sonrisa - Alineadores Invisibles,clinicaeiraldi.my.canva.site,A,3,0.54,41326,145,0,,False,,,,sin_cobertura
+b5308e77-e9ac-4da1-8c4b-082f59d1798e,montevideo-clinicas-dentales,Clínica Gabriela Fraenkel,clinicagabrielafraenkel.com,A,1,0.63,7908.531248351355,68.5,0,,False,,,,sin_cobertura
+d50eb494-11f7-43bc-9435-e4d6f3fab470,montevideo-clinicas-dentales,Clínica LeBlanc,clinicaleblanc.uy,A,1,0.91,1092.5,0,0,,False,,,,sin_cobertura
+2b98b5a4-2eac-4208-ba81-0f5240083438,montevideo-clinicas-dentales,Clínica Médica Tu Salud . ClinMeTS,clinmets.uy,A,0,0.48,3901.035550221517,1220.9997716737184,0,,True,3691,125,,
+6a54c89f-3f75-4b4b-a2c0-9718b21d80d9,montevideo-clinicas-dentales,Clínica Migliorisi,clinicamigliorisi.com.uy,A,0,0.59,5881.059977755267,146.5,0.01695805441496666,,False,,,,sin_cobertura
+c8cf78bd-d9bd-43a5-ae97-d119e437fbdd,montevideo-clinicas-dentales,Clínica Morena | Odontología,clinicamorena.uy,B,3,0.77,3334.6986488279326,0,0.04555913456865486,,False,,,,sin_cobertura
+98ec6337-7c13-46d5-b7dd-d8e35e232dee,montevideo-clinicas-dentales,Clinica Nappa Severino (Ortodoncia),nappaseverino.com,A,5,0.74,4974.32673817507,86,0,,True,1781,113,,
+04e32c59-6d2d-473d-91d4-618a91f78d1f,montevideo-clinicas-dentales,"Clínica Odontología Cavalleri Tres Cruces - Dental, Health & Beauty",odontologiacavalleri.com.uy,A,2,0.55,13831.140498495715,304.4999999999982,0.008242875101338587,,False,,,,sin_cobertura
+003e99cf-340d-4252-9e9c-0e0eb08143f1,montevideo-clinicas-dentales,"Clínica Odontología Cavalleri Pocitos - Dental, Health & Beauty",odontologiacavalleri.com.uy,A,17,0.44,13981.147708094417,710.5,0.00609766450277487,,False,,,,sin_cobertura
+db4ee8d4-0ed9-40f4-acfd-7bb193c935cf,montevideo-clinicas-dentales,Clinica Odontológica Biosmile,biosmile.uy,A,47,0.57,18331.803248230433,109,0.001521825728750911,,False,,,,sin_cobertura
+81eb6b19-ebee-42b9-9145-add025901191,montevideo-clinicas-dentales,Clínica Odontológica MG,clinicamg.com.uy,A,0,0.89,3343.5313031378,60,0,,False,,,,sin_cobertura
+925136bb-61b3-42da-8347-a6ae7051d0e3,montevideo-clinicas-dentales,Clinica Odontológica Digital Lhasa,lhasa.uy,B,19,0.58,31789.178882889806,102.5,0,,False,,,,sin_cobertura
+8017b8d5-5078-4f81-9cce-3739381c14e0,montevideo-clinicas-dentales,Clínica RadioDental,clinicaradiodental.carrd.co,A,1,0.87,3057.6730450669875,0,0,,False,,,,sin_cobertura
+b6ae948f-2808-44de-a0b8-750fe8efa259,montevideo-clinicas-dentales,Clínica Odontológica Soler San Martín,clinicasolersanmartin.com.uy,B,3,0.56,12569.064382899742,190.5,0.000560052508936193,,False,,,,sin_cobertura
+ec9506ca-eabc-4092-b0f5-8e9ae555422a,montevideo-clinicas-dentales,Clínica Odontológica Las Torres,odontolastorres.com,B,1,0.44,2815.5508254932865,778.4999999999995,0.4180197157127015,,False,,,,sin_cobertura
+be8e81f9-a591-471e-a1dd-e072ca74284b,montevideo-clinicas-dentales,Clinica Sofia,clinicasofia.com.uy,A,24,0.59,4911.0013565028985,0,0.2221255291003338,,False,,,,sin_cobertura
+4ac0b173-11c0-430d-8067-47626cdf3d1b,montevideo-clinicas-dentales,Consultorio Dental Brilliant,dentalbrillianthomepage.gr-site.com,B,2,1,785,0,0,,False,,,,sin_cobertura
+26920ce0-b386-4b85-825e-8f2824ed37b8,montevideo-clinicas-dentales,Consultorio Denta,consultoriodental.net,A,0,0.87,4006,19.5,0,,False,,,,sin_cobertura
+b8cef2ac-4c7b-4237-889e-40001fb7f8a8,montevideo-clinicas-dentales,Consultorio de Implantología y Estética Dental Dr. German Barrios,germanbarrios.com.uy,A,8,0.58,5028.650760003481,447.5,0,,False,,,,sin_cobertura
+c455d6e4-a7cb-4ce6-9abb-9bf34778363c,montevideo-clinicas-dentales,Consultorio de RedDentis 1,facebook.com,A,0,,,,,HTTP Error 429: Too Many Requests,True,3487,274,,
+5795d4d5-3bca-4b63-a82e-8ada0cf8ab60,montevideo-clinicas-dentales,Consultorio Dental UY - Odontólogo,dental.uy,A,0,,,,,HTTP Error 400: Bad Request,False,,,,sin_cobertura
+3aa8cb41-cb46-4124-b56f-2869aa67fb77,montevideo-clinicas-dentales,Consultorio Dental Dr. Ana Gabriela Ruggiero,draanaruggiero.com,A,1,0.65,11056.136917457972,93,0.06764288273429728,,False,,,,sin_cobertura
+cec97439-116f-4d9d-b8e3-6fe5e98f26e6,montevideo-clinicas-dentales,Consultorio de RedDentis 14,facebook.com,A,0,,,,,HTTP Error 429: Too Many Requests,True,3487,274,,
+d8f3a4a7-c559-4f98-a8e9-e6bc527ee759,montevideo-clinicas-dentales,Consultorio de RedDentis 18,facebook.com,A,0,,,,,HTTP Error 429: Too Many Requests,True,3487,274,,
+d7e8a97c-0bc7-43a5-bc3f-0667042e6e10,montevideo-clinicas-dentales,Consultorio de RedDentis 35,facebook.com,A,0,,,,,HTTP Error 429: Too Many Requests,True,3487,274,,
+ce74dfb3-6508-41f2-a4c2-d760029748b4,montevideo-clinicas-dentales,Consultorio de RedDentis 82,facebook.com,A,0,0.84,3573.659482737661,0,0,,True,3487,274,,
+de57ef90-5780-4d67-8e2b-7cd5d535c2d4,montevideo-clinicas-dentales,Consultorio de RedDentis 9,facebook.com,A,0,,,,,HTTP Error 429: Too Many Requests,True,3487,274,,
+ec901bc8-8542-411e-a96a-604db839ebc1,montevideo-clinicas-dentales,Consultorio de RedDentis 27,facebook.com,A,0,0.84,3581.1384817828834,14,0,,True,3487,274,,
+028490e2-2fe7-4ae1-8287-ec6d9832ff02,montevideo-clinicas-dentales,Consultorio Dr. Sartori,sartoridentists.com,A,3,0.89,3714.6849559963975,26,0,,False,,,,sin_cobertura
+8bd61c95-926d-4ae9-ade8-7040f500219a,montevideo-clinicas-dentales,Consultorio Odontología Dra Mariana Ourens,mourensodontologia.com.uy,A,0,0.96,1797,8,0,,False,,,,sin_cobertura
+01cfbfc8-0497-4159-b73f-19bbb0a5193f,montevideo-clinicas-dentales,Consultorio Odontológico Dra. Flavia Cuña,instagram.com,C,1,,,,,HTTP Error 500: Internal Server Error,True,3748,304,,
+90438ea6-91a4-4434-b1c6-e0c46611a2c3,montevideo-clinicas-dentales,Consultorio odontológico Centro Cuatro Vientos Malvín,facebook.com,B,2,,,,,HTTP Error 429: Too Many Requests,False,,,,sin_cobertura
+39a8a94a-457a-4b6d-826c-ec9a97d88cb5,montevideo-clinicas-dentales,Consultorio Odontológico Dra. Gabriela López,facebook.com,B,2,,,,,HTTP Error 429: Too Many Requests,True,3487,274,,
+ef5d2e28-23af-447e-9187-065aba5a82ad,montevideo-clinicas-dentales,"Consultorio Dr. Sagradini - Implantes, Ortodoncia, Estetica Facial",implantesyortodoncia.com.uy,B,3,0.32,6901.2231560992905,1785.5,0.004655751825413263,,True,2959,,,
+79f68df7-ee25-48fa-b65e-9b7812e3977e,montevideo-clinicas-dentales,Consultorio Odontológico Dra. Juliana Methol,drajulianamethol.com,A,0,0.63,7076.099999512702,265.5,0.005268051147460937,,False,,,,sin_cobertura
+d8b82220-8e8a-4664-82b7-0f402c0f2eb0,montevideo-clinicas-dentales,Consultorio Odontológico Dra. Lucia Moreira Giribaldi,consultorio-odontologico-blond.vercel.app,A,0,0.9,2932.1349344171267,0,0.003355023620263299,,False,,,,sin_cobertura
+34923867-1655-4cfe-a595-5d6ac2977bc9,montevideo-clinicas-dentales,Consultorio Odontológico / Dra. Laila Zaidán,odontologia-uy.com,B,5,,,,,HTTP Error 400: Bad Request,False,,,,sin_cobertura
+f9bf22f9-8850-49ae-8760-179eadd1bcf8,montevideo-clinicas-dentales,Consultorio odontológico Dra. San Román,clinicasanroman.com.uy,A,0,1,751,0,0,,False,,,,sin_cobertura
+7960e110-ea1b-4427-a612-8d8bf6139266,montevideo-clinicas-dentales,Consultorio Odontológico Dra. Victoria Denez,dravictoriadenez.com,A,11,0.67,6918.512153568781,3,0.0007482273998379728,,False,,,,sin_cobertura
+f953c087-b821-4280-b74b-971b7683fa88,montevideo-clinicas-dentales,Consultorio Odontológico Dr. Ignacio Llaguno,facebook.com,A,0,,,,,HTTP Error 429: Too Many Requests,True,3487,274,,
+4375d4c7-e47e-4501-a6f5-17962896ba51,montevideo-clinicas-dentales,Consultorio Odontológico Franca,clinicafrancadental.com,A,1,0.83,3918.004806660026,49,0,,False,,,,sin_cobertura
+272f371b-483d-4e99-a46c-a05946f0c1b9,montevideo-clinicas-dentales,Consultorio Odontológico Malvin Dres Brunello-Beretta,instagram.com,C,1,,,,,HTTP Error 500: Internal Server Error,True,3748,304,,
+c15935df-e59f-4b40-b555-7e9ef02cd96e,montevideo-clinicas-dentales,Consultorio odontológico Johan Mendoza,drjohanmendoza.uy,A,0,0.63,7561.13340525865,39.36587173698899,0,,False,,,,sin_cobertura
+d65cb089-00aa-45d7-958d-6124c7c0bc5f,montevideo-clinicas-dentales,Consultorio Odontológico Happy Teeth,happyteeth.uy,A,2,0.6,3291.3424980809914,72,0.5618621352457719,,False,,,,sin_cobertura
+8be2d733-e085-477e-ab1f-998fbf231671,montevideo-clinicas-dentales,Consultorio Odontológico Prof. Dr. Luis Bueno (Montevideo),drluisbueno.com,A,0,0.95,2402.5,0,0,,False,,,,sin_cobertura
+9563cdf4-df2e-4e9a-9168-182cfd23f32a,montevideo-clinicas-dentales,Del Prado Odontología Integral,odontologiadelprado.com,B,10,0.68,10291.121153977936,64,0.04329465865471838,,False,,,,sin_cobertura
+ac2e56af-1777-460f-99dd-abf35f8eaee3,montevideo-clinicas-dentales,CPSS CORDÓN,bps.gub.uy,A,0,0.57,15865.679090648959,181.5,0.01322138778781366,,True,1573,185,,
+85406cb6-e16f-493b-b094-7308cb17a859,montevideo-clinicas-dentales,Consultorio Trinidad,consultoriotrinidad.com.uy,A,0,0.44,12081.633294793777,50,0.3208985803318581,,False,,,,sin_cobertura
+fd08c06a-461b-4879-b2c8-b3fa1e1cca3c,montevideo-clinicas-dentales,DENTAL CERRO,facebook.com,A,1,,,,,HTTP Error 429: Too Many Requests,True,3487,274,,
+5afe6ce1-6d58-4204-955c-0947977566a8,montevideo-clinicas-dentales,Dental Brackets,dentalbrackets.uy,A,6,0.86,3139.6276580955273,85,0,,False,,,,sin_cobertura
+b75c9afd-8a47-4b6b-a7ba-6442556fdde9,montevideo-clinicas-dentales,Dental Clinic,dentalclinic.com.uy,A,0,0.73,9502.05053296834,0,0,,False,,,,sin_cobertura
+e12aa1ca-98a7-4061-ac62-e6dfd30c301a,montevideo-clinicas-dentales,Dentalessence,dentalessence.com.uy,A,98,0.71,46536.519394723386,142,0.01274985939560111,,False,,,,sin_cobertura
+56783a72-537e-4819-8747-4f7df2dfa228,montevideo-clinicas-dentales,Dental House,soldent.com.uy,A,0,0.69,8337.105852370718,0,0,,True,1709,158,,
+33f690cc-f499-4de5-a346-a4e0a9e91da1,montevideo-clinicas-dentales,Dental Latina,dentallatina.com.uy,A,0,0.79,3364.2157828599256,0,0.01600045593136272,,False,,,,sin_cobertura
+5ac76743-c4fc-42e5-8ec9-33bc90f6653d,montevideo-clinicas-dentales,Dentalix Consultorio Odontológico,dentalix.com.uy,A,0,0.42,19831,0,0.4990279279030438,,False,,,,sin_cobertura
+d2300031-7c99-4511-ace8-1cd17a189d30,montevideo-clinicas-dentales,Dental Paso de la Arena,facebook.com,A,0,,,,,HTTP Error 429: Too Many Requests,True,3487,274,,
+822605d0-786d-4b4d-8c23-093f5cd89b32,montevideo-clinicas-dentales,Dental Sayago,instagram.com,C,1,,,,,HTTP Error 500: Internal Server Error,True,3748,304,,
+1c9fa724-1767-4ac3-8687-d5da35ac9cd6,montevideo-clinicas-dentales,Dental Mood - Clínica Odontológica en Carrasco,dentalmood.com,B,6,0.59,6419.012922993851,171,0.0161136380916807,,False,,,,sin_cobertura
+19fb8f20-b8dc-4ac1-b5fd-0b5b8c61bdd9,montevideo-clinicas-dentales,Dental Star Odontología,dentalstaruy.com,A,0,0.75,3751.0771494163473,18.5,8.779488168596905e-05,,False,,,,sin_cobertura
+d32319f8-6365-4d57-a1f6-1563c02d275d,montevideo-clinicas-dentales,Dentalup,dentalup.uy,A,0,0.43,12043.395243938903,1035,0.03389649518460483,,True,3838,138,,
+57f7c328-7f84-464a-bab1-5710f2a90a39,montevideo-clinicas-dentales,Dental Pro Carrasco,dentalprocobertura.com.uy,A,4,0.5,15750.900632098585,310.5,0.02433588117185655,,False,,,,sin_cobertura
+32d82fda-76eb-47c5-8bb9-171151d434de,montevideo-clinicas-dentales,DENTISLAY URGENCIAS 24/7,laymaeliza.wixsite.com,B,8,0.87,3662.51489,0,0.02017040463349421,,False,,,,sin_cobertura
+06c72abc-d0c7-4713-ac60-8dfb72f904db,montevideo-clinicas-dentales,DENTA Odontología,denta.com.uy,A,0,0.67,8755.376838819266,72.5,0,,False,,,,sin_cobertura
+8cb7fe2d-24f8-49f7-88ba-19c341e99c7d,montevideo-clinicas-dentales,Dentista,odontointegraluy.com,A,0,0.69,11928,0,0.0010573850374938614,,False,,,,sin_cobertura
+6e17ee89-3f93-46c8-9f68-48c4f832b8da,montevideo-clinicas-dentales,DişDental,disdental.site,B,2,,,,,HTTP Error 400: Bad Request,False,,,,sin_cobertura
+0399c8e9-1393-460e-ac97-799686d8fba1,montevideo-clinicas-dentales,Dentista Dra. Gelina Da Cruz Laszczuk,gelinaodontologa.com,B,5,0.62,8251.082249743446,173.99999999999955,0.01174867523257079,,False,,,,sin_cobertura
+b5e7a995-02a5-483c-90b7-db283efc7dd0,montevideo-clinicas-dentales,Dra. Adriana Mazzullo Clínica Dental,clinicamazzullo.com,A,0,0.89,3168.514768069658,0,0,,False,,,,sin_cobertura
+241c7cf0-d131-4d93-80ba-245929baf62a,montevideo-clinicas-dentales,Doctora Caplan,dracaplan.com,A,7,0.56,7031.130880597817,272.99999999999955,0.019950063444881667,,False,,,,sin_cobertura
+2e9d64a8-fc3a-491f-a392-717cc00b9db2,montevideo-clinicas-dentales,Dra. Andrea Maurizio,fb.me,B,1,0.73,4668.591519183111,0,0,,False,,,,sin_cobertura
+9b324022-7884-4f0b-a299-2c8044a0c18f,montevideo-clinicas-dentales,Dra. Claudia Morales odontología,draclaudiamorales.com,A,1,0.96,1953,2,0,,False,,,,sin_cobertura
+eda4a605-6edb-49ca-8d53-c0fcd7a9cbb5,montevideo-clinicas-dentales,Dra. Cinthya Nuñez Tuckschewitz- Ortodoncia,dracinthyanunez.com,A,0,0.73,4596.988646268992,109,0.02606841461665379,,False,,,,sin_cobertura
+966537b7-2a3f-4427-8b40-92dc3650b9c3,montevideo-clinicas-dentales,Dra. Carla Figoli,dentista.com.uy,A,1,0.52,7411.075033407043,423,0.040810062719122575,,False,,,,sin_cobertura
+ecdcee73-c3ff-4689-88bd-00edd4dfc122,montevideo-clinicas-dentales,Dra. Leticia Machado Giacri,draleticiamachado.com.uy,A,0,0.75,5249.485819314657,43,0,,False,,,,sin_cobertura
+171acc9d-de9a-4660-a00b-a667a6c35646,montevideo-clinicas-dentales,Dra. Mariajosé Fajardo Rossi,drafajardo.com,A,0,0.49,8598.027140784885,451,0,,False,,,,sin_cobertura
+1d980615-8d66-468c-8cd9-5991b11aa274,montevideo-clinicas-dentales,Dra. Mariana Landaberry,odontologiapocitos.com,B,10,0.56,14539.174959710355,238.5,4.94384765625e-06,,False,,,,sin_cobertura
+08d09629-0841-4140-872b-cfccb69d1490,montevideo-clinicas-dentales,Dra. Natalia Asquino,dranataliaasquino.com.uy,A,0,0.82,3464.2877140927244,0,0,,False,,,,sin_cobertura
+330bf596-40d6-496c-8ffa-3a9169646e05,montevideo-clinicas-dentales,Dra. Lozada y equipo,linktr.ee,A,0,0.44,6789.672340843033,775.4999999999991,0.10360876139955619,,True,2860,268,,
+47c77b73-8170-4946-a61b-da2cdb0c7321,montevideo-clinicas-dentales,Dra Rafaella Macchia,tinyurl.com,A,0,0.38,19765.46934224218,700.7992786409923,0.0003817859535306063,,True,4421,128,,
+6d334fda-6d0d-44c0-938a-ce93c3f60c2e,montevideo-clinicas-dentales,Dra Sofía Fuchineco,drafuchineco.com.uy,A,0,0.7,5678.505107325833,45.5,0,,False,,,,sin_cobertura
+d1b52131-fdc9-4f4f-809e-13e0d9a9158d,montevideo-clinicas-dentales,Dres. Castagnetto-Barreto,castagnetto-barreto.com.uy,A,0,0.9,3310.0160756499254,0,0.004784759211750879,,False,,,,sin_cobertura
+f8e078f1-929a-41dd-b7f6-21c69c532761,montevideo-clinicas-dentales,Dras. Pérez Vázquez,instagram.com,C,2,0.5,14271.506375730309,853,0.0556598049101692,,True,3748,304,,
+6baee81b-b4fa-4aaf-ba04-b1b22bf3c1dc,montevideo-clinicas-dentales,Dr.GUSTAVO BRUNELLO,prosmile.com.uy,A,0,0.63,4706.192969019595,309.5,0,,False,,,,sin_cobertura
+7773c1a4-f96f-4721-bfa3-7478b2b2b1e1,montevideo-clinicas-dentales,Enfoque Dental Clínica Odontologica,enfoquedental.com.uy,A,0,0.8,3650.0019085510767,0,0.0009140320652995538,,False,,,,sin_cobertura
+cf0dbb6d-d553-4345-9da9-3610f4daa52f,montevideo-clinicas-dentales,Endo - Clínica: Especialista en Endodoncia,endo-clinica.com,B,5,0.59,32086.298640046618,68,0.0001292956566388476,,False,,,,sin_cobertura
+f92f36b5-4b6a-4bef-abb4-60532fd4eba7,montevideo-clinicas-dentales,ESTETICA DENTAL,m.facebook.com,A,0,0.93,2793.1649459808377,0,0,,True,3652,268,,
+b11b4499-d985-4cea-9524-b1dc6ed78136,montevideo-clinicas-dentales,Ergon Dental S.A.,ergondental.com,A,0,0.65,6191.002881029322,0,0.00011087552897491252,,False,,,,sin_cobertura
+a87fcdd2-2093-41fa-9648-8b6918273090,montevideo-clinicas-dentales,Estudio Odontológico . Dra Mariana Ourens,mourensodontologia.com.uy,A,0,0.96,1790,0,0,,False,,,,sin_cobertura
+0473cfda-5050-4383-9860-4e56d2452f49,montevideo-clinicas-dentales,Espacio Dental,espaciodental.uy,B,4,0.32,16790.17779370558,197,0.5156120585417131,,True,8642,161,,
+732392c5-7dbb-4b4a-a421-a4f62096a338,montevideo-clinicas-dentales,Eugenia Guedikian - Odontopediatra,instagram.com,C,1,0.41,14789.001702601605,1155,0.0556598049101692,,False,,,,sin_cobertura
+12a661e2-6bea-4549-82d0-b0c5e5f8c39e,montevideo-clinicas-dentales,Evident Centro,evidentuy.com,B,6,,,,,HTTP Error 400: Bad Request,False,,,,sin_cobertura
+0e85d27a-0b3d-4a9b-997c-e73474144e82,montevideo-clinicas-dentales,HC odontología integral,instagram.com,C,2,0.49,14477.007197421322,1017,0.0556598049101692,,False,,,,sin_cobertura
+f713fb7a-1bee-46b2-9a9c-3e79daa6e1fc,montevideo-clinicas-dentales,Guzzetti - Arámbula Odontólogos,guzzettiarambulaodontologos.com,A,0,0.65,7381.086583905013,161,0.0006582793598769822,,False,,,,sin_cobertura
+e1febc80-22e3-4db0-82b5-7bd0fa846b74,montevideo-clinicas-dentales,Facultad de Odontología de la Universidad de la República,odon.edu.uy,A,18,0.56,19210.931449999996,0,0.02674530061232665,,False,,,,sin_cobertura
+29212f3f-8d59-4cc8-af0d-3ea3184a7319,montevideo-clinicas-dentales,HS Dental - Haskel Socolovsky Odontología,hsdental.com.uy,A,0,0.59,9573.178447417513,203,0,,False,,,,sin_cobertura
+fabac9f7-41fa-40d1-a7a0-c985286a5e4c,montevideo-clinicas-dentales,Hs odontologia integral,hsodontologiaintegral.com,B,1,0.68,6894.841109127338,136.5,0.004303722381591797,,False,,,,sin_cobertura
+b91e5c94-7b9e-4739-8b9a-cf342c3b3743,montevideo-clinicas-dentales,Implantes Dentales Montevideo (Salud Bucal Odontología),implantesdentalesmontevideo.com,A,11,0.71,5406.725908710419,0,0,,False,,,,sin_cobertura
+9545da07-ec71-4f70-b033-3d1b22abd2da,montevideo-clinicas-dentales,Hospital de la Mujer Doctora Paulina Luisi,pereirarossell.gub.uy,A,0,0.36,21086.07719679755,514.4999999999982,0.14807905623067946,,True,5775,181,,
+059d1c05-677c-4674-a3c4-d13964d9bf8e,montevideo-clinicas-dentales,Implantes dentales en carrasco,instagram.com,C,1,0.65,14127.000728646135,372.5,0.0556598049101692,,True,3748,304,,
+57368e33-636c-4472-958e-3c1bf5f02504,montevideo-clinicas-dentales,Invisalign Montevideo,oralead.uy,A,0,1,1052,0,0,,False,,,,sin_cobertura
+c9df8971-3750-45cb-86b0-695be5986201,montevideo-clinicas-dentales,LUBA - consultorio odontológico,luba-dental.com,A,0,0.64,18121.84282811032,2,0,,False,,,,sin_cobertura
+be900749-b51e-47d7-93bc-f61575ac12f6,montevideo-clinicas-dentales,JOY Odontologia,joyodontologia.uy,B,1,0.43,15527.047774555875,476.5,0.14958079888024475,,False,,,,sin_cobertura
+f9fd66ef-6408-4b60-91cd-4f0b92125682,montevideo-clinicas-dentales,Lucero Consultorios Médicos,luceroconsultorios.com.uy,A,1,0.7,13456,8,0.003915379379887765,,False,,,,sin_cobertura
+ba76ca19-d4bb-4e1d-9e55-7358f958ff71,montevideo-clinicas-dentales,Medicina Odontológica UCM,ucmodontologia.com,A,13,0.76,7272.287633052345,29,0.0011880844603819104,,False,,,,sin_cobertura
+e046ccb2-a3dc-4f1b-9142-753f749c3415,montevideo-clinicas-dentales,MÁXIMA COBERTURA ODONTOLÓGICA,1122.com.uy,A,1,0.56,8320.654058773296,596,3.487270931865768e-06,,True,1341,172,,
+bec03413-cad3-4ef3-b631-4ee41a39c77d,montevideo-clinicas-dentales,Lura Clinica,lura.uy,A,0,0.56,5358,267.5,0.07411907654921021,,False,,,,sin_cobertura
+9a2b7c66-9338-42ab-b859-bca20883456e,montevideo-clinicas-dentales,MVD Clínica Odontológica,clinicaodontologicamontevideo.com.uy,A,17,0.69,5393.938985613065,62.5,0.003208645812040089,,False,,,,sin_cobertura
+1ba9a7f5-a4ce-4d76-a396-103be24c1514,montevideo-clinicas-dentales,MiVet Clinica Veterinaria,mivet.uy,A,0,0.5,16831.0807639248,379,0.00300545172530703,,False,,,,sin_cobertura
+a7868b5e-1568-416d-825f-de4f5d833258,montevideo-clinicas-dentales,Nexo Dental,nexodental.com.uy,A,0,0.36,22231.48236146757,915.9999999999982,0,,False,,,,sin_cobertura
+2ab5f8bf-cb10-48ba-9756-20257e29aba5,montevideo-clinicas-dentales,ODONCLINIC,facebook.com,B,3,,,,,HTTP Error 429: Too Many Requests,False,,,,sin_cobertura
+c354751b-ed89-4b74-bf69-7971db82de07,montevideo-clinicas-dentales,Odontdental,facebook.com,A,0,,,,,HTTP Error 429: Too Many Requests,True,3487,274,,
+217e25e2-4f80-4b3f-8edd-c070d49060bb,montevideo-clinicas-dentales,MVD Smile odontología,mvdsmile.com,A,5,0.69,4201.232423736495,157,0.0322443007755463,,False,,,,sin_cobertura
+3b73eb99-fd3c-4371-a63a-99259683869b,montevideo-clinicas-dentales,Odonto Canclini,odontocanclini.uy,B,3,,,,,HTTP Error 400: Bad Request,False,,,,sin_cobertura
+a016e385-0195-4b2c-bbb0-3e7c924cd657,montevideo-clinicas-dentales,Nova Dental,novadental.uy,A,9,0.54,11551.210017449059,436,0,,True,4384,,,
+ce3946c6-8af2-49d2-96e1-a13887028f09,montevideo-clinicas-dentales,Odontoestética Consultorio Tres Cruces,odontoestetica.uy,A,0,0.82,2957.2047261862363,0,0.0003353450927255139,,True,2846,,,
+55937fdf-a710-45eb-82da-a49e5a1cf399,montevideo-clinicas-dentales,Odontología Central,odontologiacentral.com.uy,A,0,0.76,4201.069209452034,0,0.0073041086198562906,,False,,,,sin_cobertura
+92c16b82-2543-44b1-8bf3-176431035319,montevideo-clinicas-dentales,Odonto Haus,odontohaus.uy,A,0,0.67,6555.4397979816495,162.5,0.0157373046875,,False,,,,sin_cobertura
+c1a39bf2-8680-475f-8587-e851a7ba573e,montevideo-clinicas-dentales,Odontología Integral,clinicasmile.com.uy,A,0,0.71,7989.694511963959,30,9.73752741834155e-05,,False,,,,sin_cobertura
+b7a98a7c-6dfd-418b-8548-980f5eb87150,montevideo-clinicas-dentales,Odontología Lamarthée,odontologialamarthee.uy,B,2,0.98,1674,0,0.001104505300782613,,False,,,,sin_cobertura
+98523f3d-0822-4ebf-97cc-09c695c9fa80,montevideo-clinicas-dentales,Odontología NL,odontologianl.com,A,9,0.82,4333.5,24,0,,False,,,,sin_cobertura
+a30f9954-655e-4683-82ed-f53b92aeb4d2,montevideo-clinicas-dentales,ODONTOLOGOS HECTOR CARDOSO MEGA Y RITA VIVIENN DIAZ DUTRA,1122.com.uy,A,0,0.65,6897.679668282255,308,3.487270931865768e-06,,True,1341,172,,
+989d18c2-87de-4656-809b-ddf53ecda15e,montevideo-clinicas-dentales,Odontologos Asociados,1122.com.uy,A,1,0.65,6897.679668282255,308,3.487270931865768e-06,,True,1341,172,,
+92ca9625-57ef-439a-870c-c7117d65c3bb,montevideo-clinicas-dentales,Odonto Radiología Integral,odonto.com.uy,A,4,0.55,15507.496297261643,169.5,0,,False,,,,sin_cobertura
+d14abe4e-0a91-49f1-9caf-416fe8a9c4da,montevideo-clinicas-dentales,Odontoplace,odontoplaceuy.com,A,17,0.66,6332.041210830164,74,0.012715403376020666,,False,,,,sin_cobertura
+7715e57b-2230-4d86-8336-767943bd0782,montevideo-clinicas-dentales,Odontologos.uy,odontologos.uy,A,1,0.33,21930,1.5,0.5482657316208367,,False,,,,sin_cobertura
+068dcfad-38fa-4269-826d-8f969c542977,montevideo-clinicas-dentales,OdontoSanti - Ortodoncia,odontosanti.com,B,2,0.9,3332,0,0,,False,,,,sin_cobertura
+27f10f56-4e01-433d-97c9-7297fdabcbf4,montevideo-clinicas-dentales,Odonto Radiología Integral,odonto.com.uy,A,0,0.5,17689.17296866252,304.5,0,,False,,,,sin_cobertura
+813aa015-20d4-46e6-b137-a5ba511fa708,montevideo-clinicas-dentales,OdontoRed,odontored.com.uy,A,0,0.7,4128.009964087945,338.50000000000273,0.0005129671284352543,,False,,,,sin_cobertura
+be61b229-4f3a-4cbb-adf1-451709829efa,montevideo-clinicas-dentales,OdontoSmile,odonthia.com,A,0,0.82,2701.0891248533517,557,0,,True,1986,152,,
+e613da8a-9926-4f59-808c-9f1c9145f3ba,montevideo-clinicas-dentales,Odontos Clínica Odontológica,odontos.com.uy,A,12,0.29,15631.338090150173,1487.4999999999973,0.12743386046049213,,False,,,,sin_cobertura
+d19c933f-855d-475d-8b72-6d23484af2e8,montevideo-clinicas-dentales,OdontoVita | Implantes Dentales en Montevideo,odontovita.com.uy,B,10,0.52,17921.091167461604,437,0,,False,,,,sin_cobertura
+4be663f0-5c88-4396-b472-410ec8321b05,montevideo-clinicas-dentales,Patricia Burgos,burgosdental.uy,A,0,0.69,5701.563741082446,28,0.03273730621465781,,False,,,,sin_cobertura
+05f7c06d-6642-4423-8027-0e7bb82a127e,montevideo-clinicas-dentales,Oie Odontologia - Dra Evelyn Borecki - Odontopediatria,oieodontologia.com,A,5,0.4,17004.03858432362,872,6.811449433007753e-05,,False,,,,sin_cobertura
+3bd7902e-65eb-4ed2-960b-0bfb8f35911b,montevideo-clinicas-dentales,Policlínica José Pedro Varela,facebook.com,B,1,0.84,3569.1953792190034,20.000000000000455,0,,True,3487,274,,
+e91951ec-38c0-412a-9b70-3bd17401bc20,montevideo-clinicas-dentales,OneOrthodontics,oneorthodontics.com,A,0,0.55,9633.013160586936,169,0.04914507429342644,,False,,,,sin_cobertura
+7d2eba56-dda5-430e-8e56-cc8dd44425ce,montevideo-clinicas-dentales,Porto Dent,portodent.uy,A,1,0.86,2704,0,0.0033085841592490504,,False,,,,sin_cobertura
+33897c57-352d-4d30-96a0-a15effb97e10,montevideo-clinicas-dentales,ProaMedical,proamedical.com.uy,A,0,0.91,2441.025545808403,21.5,0.014557248895404213,,False,,,,sin_cobertura
+5704075b-74c1-4126-8fe5-fba43ed1fa5e,montevideo-clinicas-dentales,PUNTO Odontológico UNIÓN,puntoodontologico.com,A,8,0.83,1523.0272752856981,540.5,0,,True,3348,,,
+cd58e40b-e628-484b-a8c5-30a2f310050a,montevideo-clinicas-dentales,PUNTO Odontológico PARQUE RODÓ,puntoodontologico.com,A,5,0.83,1523.0272752856981,540.5,0,,True,3348,,,
+400b23a9-29be-4a69-a576-27f075f2c617,montevideo-clinicas-dentales,PUNTO Odontológico CORDÓN,puntoodontologico.com,A,26,0.83,1523.0272752856981,540.5,0,,True,3348,,,
+5cb0932a-70c2-46a5-82d8-942bbfdf4467,montevideo-clinicas-dentales,Riva - Odontología Especializada,rivaodontologia.com.uy,A,0,0.66,7651.940042886428,75,0.0003216517787809217,,False,,,,sin_cobertura
+7af6a42d-75f7-477c-a968-b13d4507812c,montevideo-clinicas-dentales,Salud y Estetica,facebook.com,B,8,,,,,HTTP Error 429: Too Many Requests,True,3487,274,,
+c62a492d-ac8e-4761-b4b4-64e4cad4a028,montevideo-clinicas-dentales,Red Odontológica,reddentis.com.uy,A,1,0.59,16045.465497413441,106.5,0.04780165840267182,,False,,,,sin_cobertura
+89c7299c-427c-4ce5-a3fb-ac64799fee99,montevideo-clinicas-dentales,Soldent - Soluciones Dentales,soldent.com.uy,A,0,0.64,6020.606796308131,0,0,,False,,,,sin_cobertura
+f2fdb521-f6d6-4846-a2c3-4e6d528614ee,montevideo-clinicas-dentales,Soldent - Paso Molino,soldent.com.uy,A,1,0.64,6020.606796308131,0,0,,False,,,,sin_cobertura
+8b6c59c7-459b-4101-afe0-3eeedfeb344a,montevideo-clinicas-dentales,Saludent,saludent.com.uy,A,0,0.61,7213.781946005276,20,0,,False,,,,sin_cobertura
+41ce0fc7-97a6-4366-9357-b390af2927fd,montevideo-clinicas-dentales,Sonrisas,sonrisasuruguay.com.uy,A,14,0.49,8426.13282562614,238,0.19044222916402423,,False,,,,sin_cobertura
+ca6e2f04-ffc9-4240-81f3-f8e11603e999,montevideo-clinicas-dentales,Sonrisa Alineadores,sonrisa.com,A,3,0.41,8026.913038079474,528.0000000000009,0.1619254282333318,,False,,,,sin_cobertura
+53ca3204-da00-423a-bdd6-d6c3ca347caa,montevideo-clinicas-dentales,Sonrisas Uruguay Sucursal Paso Molino,sonrisasuruguay.com.uy,A,2,0.34,8898.713526181033,206,0.6503089938733257,,False,,,,sin_cobertura
+58c8e207-9699-44de-8e55-0a3146be1a71,montevideo-clinicas-dentales,Sorrifácil Clínica Odontológica,sorrifacil.com.uy,B,8,0.53,7951.044626646013,418,0.02052695219014689,,True,1841,126,,
+29f9df14-1467-46bd-902e-bc92de47fbd1,montevideo-clinicas-dentales,Trevo Estudio Dental - Dra Maria Laura Michalek,trevo-estudio-dental.com,A,0,0.83,2964.306805,0,0.1560119136068765,,False,,,,sin_cobertura
+f1811169-4b39-4026-b73a-d908d42fb2cb,montevideo-clinicas-dentales,Unident Clinica Dental y Ortodoncia,unident.com.uy,B,1,0.63,7115.732093379342,160,0.03381786031023028,,False,,,,sin_cobertura
+d07ceb29-da82-46f7-a1cb-f9e555523774,montevideo-clinicas-dentales,Tu Clínica Dental. Dra. Karla García,tuclinicadental.com.uy,B,1,0.59,17893.30364290431,215,0.08353270660755567,,False,,,,sin_cobertura
+fb1dc887-3967-4e3e-9599-4a1ad464691e,montevideo-clinicas-dentales,Tu Dentista,dentistamontevideo.com.uy,B,3,,,,,HTTP Error 400: Bad Request,False,,,,sin_cobertura
+e4943b68-9c40-4c9a-8cec-3db2ab42eed7,montevideo-clinicas-dentales,Urgencias Odontológicas,wa.me,B,10,0.95,2417.0369121718154,31,1.583891334906054e-05,,True,4911,139,,
+5f68fb5c-c956-4de4-a7f1-03fd581d9504,montevideo-clinicas-dentales,Yoel Haskel Clínica Dental,clinicayoelhaskel.uy,A,0,0.61,10682.814719219243,57,0,,False,,,,sin_cobertura
+5d9235d6-f061-4418-b86e-5381682730cf,montevideo-despachos-abogados,Abogada Dra. Lucía Palma,draluciapalma.com.uy,A,0,0.74,3841.3861711682475,0,0.114271946314125,,False,,,,sin_cobertura
+55a8a75b-0d0f-45d1-9d95-2fd1ad1036fc,montevideo-clinicas-dentales,UruSmile Clínica de Estética Dental,urusmile.com.uy,A,1,0.38,10006.558425258481,394.4999999999991,0.23462916931801234,,False,,,,sin_cobertura
+e89e887c-bde4-4f0d-9973-7452bb0dc32d,montevideo-despachos-abogados,Abogada Elizabeth F. Hambrook,drafrogge.wixsite.com,B,22,0.82,4367.262437056011,0,0.02017040463349421,,False,,,,sin_cobertura
+0522dc97-4642-44be-8c88-203719847d46,montevideo-despachos-abogados,Abogada Fabiana de Leon,drafabianadeleon.com.uy,A,0,0.9,2603.5826137845465,172,0.008431757166574353,,False,,,,sin_cobertura
+6f0d116d-67ed-406e-94d6-ca294fc0fc37,montevideo-despachos-abogados,Abogada Tania Barrios Facciolo,instagram.com,C,2,,,,,HTTP Error 500: Internal Server Error,True,3748,304,,
+a470edc3-b270-445e-9c5d-e3d64a49d19e,montevideo-despachos-abogados,Abogada Familia y Laboral Dra. Cal,fcabogada.com,A,18,0.83,3621.78613833829,0,0,,False,,,,sin_cobertura
+6f707025-e3de-4d4b-a1a5-7916ed119dc0,montevideo-despachos-abogados,Abogado Aguirre Ramírez - Estudio Jurídico.,zoiloaguirreramirez.uy,A,0,0.61,7081.0366394619805,0,0.003614506040391781,,False,,,,sin_cobertura
+2706c536-3a11-4e4f-9b87-257010903158,montevideo-despachos-abogados,Abogada Experta de familia - Dra. Katiana Hidalgo,abogadahidalgo.com,A,7,0.49,5483.073559475526,1126.5,0,,False,,,,sin_cobertura
+53701396-ba63-49d7-97f5-7b4b22531794,montevideo-despachos-abogados,Abogado Dr. Javier Estrade,estradeabogado.uy,A,0,0.64,7531,0,0.0002775034954188344,,False,,,,sin_cobertura
+c9ea9eb8-0bda-4e17-9280-1dfe14290af9,montevideo-despachos-abogados,ABOGADO PENALISTA,lcpenalistas.uy,A,1,0.57,14124.389263978264,1.5,0,,False,,,,sin_cobertura
+e6f5955e-a3a8-4721-a332-4f9f09a492e3,montevideo-despachos-abogados,Abogado Martha Valfre & Asociados,valfre.uy,B,6,0.61,9751.07078994529,114,0.01538690946349558,,False,,,,sin_cobertura
+b2c8616c-bcaf-421b-8697-ca661a17193a,montevideo-despachos-abogados,Abogados Desalojos - Abogados Especialistas en Desalojos Uruguay,abogadosdesalojos.com.uy,B,2,0.56,19576.218399650297,270.0000000000018,0.02101788941029174,,False,,,,sin_cobertura
+a091e994-8c0e-46ac-b778-85c294d0b9a5,montevideo-despachos-abogados,Abogados Ya!,abogadosya.com.uy,B,7,0.93,1118,0,0,,False,,,,sin_cobertura
+5f8c048d-7751-454e-a4c7-8b9154cbc7aa,montevideo-despachos-abogados,Abogado y Escribano Publico Gonzalo Frid,legalsignmontevideo.com.uy,A,20,0.67,8399.804907899972,0,0.00013577724815923514,,False,,,,sin_cobertura
+96e3b20f-ee7a-48ac-bdf1-46db7f97961f,montevideo-despachos-abogados,"Abreu, Abreu & Ferres",aaf.com.uy,A,1,0.86,3589.730223292775,0,0,,False,,,,sin_cobertura
+80c9cd00-c548-4a21-b07a-295dc116f98a,montevideo-despachos-abogados,Alejandro Aquino Abogado,alejandroaquino.publicvm.com,A,0,,,,0,sin_auditorias,False,,,,sin_cobertura
+44da6d67-8474-430b-9c98-f9d6d46a3a2a,montevideo-despachos-abogados,Adders,adders.com.uy,A,0,0.5,11105.520149898328,27,0.2304391795304205,,False,,,,sin_cobertura
+f89ad8e3-10b8-4bc2-a819-f449884b2f5a,montevideo-despachos-abogados,ALS Abogados,alsuruguay.com,B,1,0.63,6217.04368533843,0,0.01652654212354705,,False,,,,sin_cobertura
+684a88d9-6932-4755-8375-62c77135be94,montevideo-despachos-abogados,ANTILUR S. A.,faith.com.uy,A,0,0.57,15545.01919362619,256,0.002540993956601692,,True,3752,77,,
+f41982f0-7fc8-4d5f-94ad-2b4af2deb0cc,montevideo-despachos-abogados,Aroztegui,aroztegui.com,A,0,0.67,4690.538179755831,79,0,,False,,,,sin_cobertura
+7f8a5d60-b9b9-4988-b804-5b0de816ddb2,montevideo-despachos-abogados,ANDA,anda.com.uy,A,0,0.21,18588.027852499305,760,0.37024555021003974,,False,,,,sin_cobertura
+ff03647b-001f-41de-ab8b-b59bf24537ea,montevideo-despachos-abogados,Arrighi-Mantero-Santi abogados,amsabogados.com.uy,A,0,0.65,10616.761903851231,129.5,0,,False,,,,sin_cobertura
+e254bb35-7bd4-4d4f-baaa-a5bfa4abf0e2,montevideo-despachos-abogados,Asesur Consultores,asesur.com.uy,A,0,0.59,25362,0,0,,False,,,,sin_cobertura
+b3cf9b86-b6a4-483c-8c7c-736efe0206f7,montevideo-despachos-abogados,Bajac Benia & Asoc.,bajacbenia.com.uy,A,0,0.8,4072.916976028334,46,0.00017794141198852656,,False,,,,sin_cobertura
+826dbb4d-309c-4d1c-8bd1-be1d06a319d5,montevideo-despachos-abogados,"Bado, Kuster, Zerbino & Rachetti",bkzr.com.uy,A,1,0.57,10692.45994167821,76,0.001546469662453549,,False,,,,sin_cobertura
+4c6284dc-2970-4d6a-9782-b13dcf3f130e,montevideo-despachos-abogados,ASSERTUS Estudio Jurídico Notarial,assertus.uy,A,0,0.54,25552.692740799208,204,2.287818154138198e-06,,False,,,,sin_cobertura
+41e1a0f5-c3e8-4645-ab9b-dd95200d4e07,montevideo-despachos-abogados,BDR & Asoc. Abogados.,bdrasociados.com,B,5,0.82,3640.2118437389327,0,0.01608473481840872,,False,,,,sin_cobertura
+4428368f-9bf0-45a4-8b50-9d5dcc812843,montevideo-despachos-abogados,Baygarde,bgd.com.uy,B,12,0.72,6207.705237756998,23.5,0,,True,2472,,,
+7291a9b1-91eb-456f-9b61-9700018e289b,montevideo-despachos-abogados,Baldomir,baldomir.uy,A,0,0.74,3271.1442547961656,461.5,0.03267703995564416,,False,,,,sin_cobertura
+baf5e398-d117-49fd-8fff-b4c17d5b15ea,montevideo-despachos-abogados,Bosdandjian&Rodriguez estudio jurídico - Notarial,bosdandjianrodriguez.com.uy,B,3,0.63,15290.971969608025,26,0,,False,,,,sin_cobertura
+57a52895-6610-41c6-bcef-1b496866e534,montevideo-despachos-abogados,Bergstein Abogados,bergsteinlaw.com,A,6,0.56,10576.134970282968,49,0.05713619230831693,,True,3288,,,
+d7cb94cd-f398-4a95-9cd9-43c045a403b6,montevideo-despachos-abogados,Blanco & Etcheverry,blancoetcheverry.com,A,1,0.55,19306,0,0,,False,,,,sin_cobertura
+ac4ce004-7b8d-4a22-adf7-dd5d11cc9325,montevideo-despachos-abogados,BOTALI & BARAVRÁN - ABOGADOS,botalibaravranabogados.com,A,3,0.61,5251.047907452611,182.5,0.11318216714896279,,True,5395,,,
+543acf0d-ad28-4b9e-bd01-8a72bbade629,montevideo-despachos-abogados,BRAGARD Legal/tax/accounting/notarial,bragard.com.uy,A,1,0.76,5870.690094297085,75,0.008884426344731269,,True,1066,74,,
+4a12adfd-eecc-40ca-a190-7a3543fc41a6,montevideo-despachos-abogados,BRANAVI,estudiobranavi.com,A,0,0.68,4954.512100983362,474.5000000000009,0,,False,,,,sin_cobertura
+e264d73b-614e-485d-89cb-6f24d931fe46,montevideo-despachos-abogados,CALO Y ASOCIADOS ESTUDIO JURÍDICO NOTARIAL,caloyasociados.com,A,0,0.66,7219.08803252844,2,0.03282009186082391,,False,,,,sin_cobertura
+bbe7ec4b-e00d-45ce-8504-c28f48313d07,montevideo-despachos-abogados,Bw asesora laboral,bwasesoralaboral.com,A,0,0.44,27912.56829869963,716,0.053529140490115035,,False,,,,sin_cobertura
+3939f9a5-979a-4db8-bfe0-22b24ab7f1e7,montevideo-despachos-abogados,Castellan Abogados,castellan.com.uy,B,6,,,,,HTTP Error 400: Bad Request,False,,,,sin_cobertura
+89c6f6b2-09b4-43e4-a7ff-9fef9a1ed6f6,montevideo-despachos-abogados,Cero Deudas,cerodeudas.uy,B,5,0.9,2705.716456722017,0,0.0006249372938495549,,True,2440,329,,
+3686c2ca-0e78-4fce-a961-85a9757e6bd8,montevideo-despachos-abogados,CEPAX Estudio Jurídico-Notarial,cepax.com.uy,B,5,0.61,5479.119861586144,181.5,0.0006760922582731339,,False,,,,sin_cobertura
+8196e0c9-7040-4caf-b37e-c4494a26170d,montevideo-despachos-abogados,Cervieri Monsuárez,cervierimonsuarez.com,A,1,0.62,12595.158142208795,116,0.0174508990461061,,False,,,,sin_cobertura
+fa07061f-4686-4dd6-9386-fe1ae6e4b349,montevideo-despachos-abogados,Cikato Lawyers / Abogados,cikato.com,A,2,0.8,3196.6989334990158,342,0,,False,,,,sin_cobertura
+e4fecd4e-2544-4c3a-a0c5-997226a687fd,montevideo-despachos-abogados,Citadelle - Legal & Tax & Accounting -,citadelle.uy,A,0,0.55,21451,0,0.0002596807984867803,,False,,,,sin_cobertura
+329ffe89-63fc-48ff-a93b-e1668e4659a8,montevideo-despachos-abogados,CMD Estudio Jurídico y Notarial,cmdestudiojuridico.com,A,9,0.62,7776.136912650923,291.95420291746996,0,,False,,,,sin_cobertura
+d4ea4ca2-8ed9-430d-93e9-745774e8f582,montevideo-despachos-abogados,Colegio de Abogados del Uruguay,cau.org.uy,A,25,0.42,79876.8793267906,543,0.061431603031909164,,True,5354,112,,
+bcad8c49-f097-449c-b215-fe4eec64ac41,montevideo-despachos-abogados,Cousillas | Denis | Rodríguez de Almeida,estudiocdr.com.uy,A,0,0.6,7831,0,0.005290913751497942,,False,,,,sin_cobertura
+5a05d00c-4a48-4763-9d26-65b9ec984fa8,montevideo-despachos-abogados,Consultorio Jurídico - Facultad de Derecho,fder.edu.uy,A,9,0.56,18020.5,14,0,,True,1141,144,,
+18cddbd8-171b-4d9f-9e98-6c3487b2d870,montevideo-despachos-abogados,Curbelo - Cianci & Asoc.,curbelo-cianci.com.uy,A,0,0.89,2808.0939488412596,187,0,,False,,,,sin_cobertura
+af5d4bae-60ac-449c-ac19-e43515ea0069,montevideo-despachos-abogados,CS Consultores SRL,csconsultores.com.uy,A,0,0.49,7620.086243088286,457,0.03243855322233949,,False,,,,sin_cobertura
+4f162888-5fd4-4939-a066-6b97e0e4a428,montevideo-despachos-abogados,"Dauber Ferrari Grasso ( Tax, Contable y Legal)",estudiodfg.com,A,0,0.49,42938.06340000601,267,0.09398091621649153,,False,,,,sin_cobertura
+e5fc7a2b-2ec2-4747-b97c-bdb45f93399c,montevideo-despachos-abogados,Defensoría de Oficio de Familia,agenda.poderjudicial.gub.uy,B,7,0.56,7900.5,0,0,,True,1425,206,,
+2c0fb467-4209-4078-9a79-ae47a3c7b22b,montevideo-despachos-abogados,Della Valle & Balbi Abogados,dellavallebalbi.com.uy,B,1,0.96,2412,0,0,,False,,,,sin_cobertura
+57b5e86c-3740-4423-8a34-351213119644,montevideo-despachos-abogados,Delpiazzo Abogados,delpiazzo.com,A,0,0.59,10616.5,37,0.001454904528118852,,False,,,,sin_cobertura
+52a371ec-e0c0-4e46-afca-57e396812ba3,montevideo-despachos-abogados,Dentons Jiménez de Aréchaga,dentons.com,B,19,0.57,14232.576243861076,228,0,,True,2584,96,,
+38a75c3e-9f96-43ce-9d97-5884c5196213,montevideo-despachos-abogados,Desalojo .Uy,desalojo.uy,B,3,0.64,5776.03768347261,425,0.01095920932259232,,False,,,,sin_cobertura
+3032fe06-aa41-4aef-a3d8-9add5cb42cd8,montevideo-despachos-abogados,doctor transito,doctortransito.com,A,0,0.84,3452.3273368058735,22.5,0,,True,3121,191,,
+a87f7a89-fb6b-4f48-b746-8d2ce7e16275,montevideo-despachos-abogados,DivorciosYA - Abogado de Familia Divorcio Uruguay,divorciosya.com.uy,B,5,0.61,12526.161041408737,155,0.005484621511678217,,False,,,,sin_cobertura
+4b3c4dd3-43d1-4a04-999e-e7eaca79ce31,montevideo-despachos-abogados,Dra. Andrea Ramírez Ponzo,dra.ramirezponzo.uy,B,5,,,,,HTTP Error 400: Bad Request,False,,,,sin_cobertura
+11681abf-db0a-48fb-87ac-3424062b6b72,montevideo-despachos-abogados,Dra. Natalia Pérez Rodríguez,nataliaperezabogada.com,B,11,,,,,HTTP Error 400: Bad Request,False,,,,sin_cobertura
+d504b73b-4043-4801-899b-f6aaed652ec1,montevideo-despachos-abogados,DRA GIANINA PASTORINI LLAMBIAS,gplabogados.com.uy,A,11,0.7,6507.188251160487,71.5,0,,False,,,,sin_cobertura
+7c1c6ade-dca1-45a5-8469-b327b78f0e0e,montevideo-despachos-abogados,Dra. María Eugenia Vargas Cónsul,linktr.ee,A,0,0.44,7016.028533263664,744.5,0.1045527035236938,,True,2860,268,,
+63eb62b0-c543-4b28-bb7e-f949b8467257,montevideo-despachos-abogados,Dufey Asociados,dufeyasociados.com,B,1,,,,,HTTP Error 400: Bad Request,False,,,,sin_cobertura
+6f81b1b6-c759-4af6-b938-9df890592b8b,montevideo-despachos-abogados,Eightroom,eightroom.com,A,0,0.65,11747.497872172715,187,0.002404145252539433,,False,,,,sin_cobertura
+ade8ffea-c502-445c-a1be-3475aa9098f4,montevideo-despachos-abogados,Escribana Pública,escribanabercovich.com.uy,A,1,0.65,15426.937378922326,115,0.003148152450960037,,False,,,,sin_cobertura
+93e943c5-a3e8-4d79-85ad-b08ea6fb2430,montevideo-despachos-abogados,Dr. Marcos Valdés Herrera,valdesherrera.com.uy,A,0,0.56,12622.036805136173,34,0.01371268615399606,,False,,,,sin_cobertura
+f4335016-64f3-4402-9feb-a0e2857ee33c,montevideo-despachos-abogados,Escribanos y Abogados ESTUDIO IVANIER & ASOCIADOS,estudioivanier.com,A,0,0.68,8931.874241203526,62,0,,False,,,,sin_cobertura
+05e332c1-be54-44dc-9048-f23aaa322eb6,montevideo-despachos-abogados,Escritorio Juridico Echeverria y Asociados,echeverriayasociados.com.uy,A,0,0.6,7964.459074359005,68.5,0.041526463018566925,,False,,,,sin_cobertura
+0884e1aa-3797-4b70-8d8a-978285e2d7ce,montevideo-despachos-abogados,Estudio Aquiles Lanza,estudioaquileslanza.com.uy,A,0,0.67,6434.755211251018,27,0.01602798768956653,,False,,,,sin_cobertura
+0b920060-0c0e-4313-ac7e-62b1c40e3e65,montevideo-despachos-abogados,Estudio Bachechi & Asociados,estudiobachechi.com,A,0,0.87,3210.0251270158956,0,4.214154320926514e-06,,False,,,,sin_cobertura
+ae3211cb-4676-45f7-abd1-28cee10f5c58,montevideo-despachos-abogados,Estudio Bustamante & Asoc.,estudiobustamante.com,B,4,0.58,8887.60588000548,69,0.0648195342791138,,False,,,,sin_cobertura
+c2f54354-fdf2-4d72-8057-7b5bd7f909cc,montevideo-despachos-abogados,Estudio Cavallo,estudiocavallo.com.uy,A,1,0.65,8469.880464943668,41,0,,False,,,,sin_cobertura
+471a1897-4019-4e6a-be3e-cfc8f212bfa7,montevideo-despachos-abogados,Estudio Contable GRO Contadores & Asociados,gro.com.uy,A,0,0.6,11657.076860088397,241.5,0.009497451782226562,,False,,,,sin_cobertura
+47104b38-a7e8-4b82-96f4-65475da74171,montevideo-despachos-abogados,ESTUDIO D´ANGELO,estudiodangelo.com.uy,A,0,0.61,10127.150420434578,300,0,,False,,,,sin_cobertura
+e998c246-e291-4038-896b-c0e2b3a769cc,montevideo-despachos-abogados,Estudio de los Doctores Arispe & de Pazos,arispedepazos.com.uy,B,1,0.69,9266.503337477803,126.5,0,,False,,,,sin_cobertura
+d63a8271-6341-44de-9638-cd6ce8896d0f,montevideo-despachos-abogados,Estudio dra Silvia Romero,estudio-juridico-dra-silvia-romero.webnode.com.uy,A,0,0.68,5609.342788202248,41,0,,False,,,,sin_cobertura
+cba8ce72-a869-430b-9859-f88a48f0fc3a,montevideo-despachos-abogados,Estudio Díaz Marshall & Asociados,diazmarshall.com.uy,A,1,0.76,3203.0201201563364,253.5000000000009,0,,False,,,,sin_cobertura
+9b90384f-3944-4b65-abec-3da6aa64b207,montevideo-despachos-abogados,Estudio Dufrechou,estudiodufrechou.com,A,1,0.65,4835.037618587416,61,0.0006546411914922186,,False,,,,sin_cobertura
+94f8936f-caa3-4873-a7c8-8d5aa18cd6a3,montevideo-despachos-abogados,Estudio Illarramendi Lueiro,estudioil.com,B,2,0.72,8002.555524774653,2.5,0,,False,,,,sin_cobertura
+8b439b7c-bab1-4239-8c2a-a65e5af15330,montevideo-despachos-abogados,"Estudio Echevarría Leunda & Echevarría Petit, Abogados",echevarriaabogados.com.uy,A,0,0.52,14605.004881915429,32,0.11687809168779993,,False,,,,sin_cobertura
+7e8e6677-1731-4341-bd4e-e7a014bdb932,montevideo-despachos-abogados,Estudio Jurídico Acuña Dela Hanty & Asociados,adhestudiojuridico.my.canva.site,A,3,0.58,21301.5,188,0,,False,,,,sin_cobertura
+2c182bfc-02b8-4f88-8a59-f246834eb951,montevideo-despachos-abogados,Estudio Jurídico Cabillón,estudiocabillon.com,A,0,0.79,4959.885313817986,121,0,,False,,,,sin_cobertura
+d94bcd6b-3b22-454a-85af-7aaae74c431b,montevideo-despachos-abogados,Estudio Juridico Dra. Daniela Volz,danielavolzabogada.com.uy,A,5,0.66,8688.388315700206,0,0,,False,,,,sin_cobertura
+76039b4a-66fa-4bb5-80d8-32b05166a5a9,montevideo-despachos-abogados,Estudio Jurídico Diaz Araujo Y Co.,estudiodiazaraujoyco.com.uy,A,14,0.93,2372,0,0,,False,,,,sin_cobertura
+149f9435-f973-4dee-921f-e3c936029530,montevideo-despachos-abogados,Estudio jurídico Dra. Gisella Aguilar Scarlatino & Asociados,linkpad.bio,A,5,0.52,8441.13176515282,339,0,,True,3144,168,,
+87de098a-cf29-4ffe-a47a-1deeceaf9a9d,montevideo-despachos-abogados,Estudio Jurídico González Angelotti,facebook.com,A,0,,,,,HTTP Error 429: Too Many Requests,True,3487,274,,
+82e6b45f-27d3-454e-88e4-14e1f5e8473f,montevideo-despachos-abogados,Estudio Jurídico - Dr. Alfonso Gimenez Robayna - Abogado,sites.google.com,A,0,0.64,3670.994568151429,653.5,0.0001359555255210261,,True,2751,145,,
+3a080967-4a21-4011-b650-46eb908ecdc6,montevideo-despachos-abogados,Estudio Jurídico Flores & Flores,floresyflores.com.uy,B,1,0.71,7319.735176090535,54.5,0,,False,,,,sin_cobertura
+f6b89520-8f7c-4780-ab26-799f86fb3afc,montevideo-despachos-abogados,Estudio Jurídico JP,drajulietaperez.com,A,0,0.84,3508.3347770455703,0,0,,False,,,,sin_cobertura
+299ad5c8-a4b9-4b52-8a7a-39eedd5b286e,montevideo-despachos-abogados,Estudio Jurídico Labat & Jimenez,labatabogados.com,A,0,0.84,3643.0029626626333,3.5,0.002857744451732574,,False,,,,sin_cobertura
+2aed34c5-5248-4bba-9911-6966758368ac,montevideo-despachos-abogados,Estudio Jurídico Gularte & Asociados,estudiogularteyasociados.com.uy,A,3,0.6,5708.019044851707,30,0.004806613667631972,,True,3161,104,,
+5965c470-2aaa-4911-9987-a7a2c6acd014,montevideo-despachos-abogados,Estudio Jurídico López Portillo & Asoc.,facebook.com,A,1,,,,,HTTP Error 429: Too Many Requests,True,3487,274,,
+79e33411-f787-43b8-b443-e9f209e8a76e,montevideo-despachos-abogados,"Estudio Jurídico Meizoso, González y asociados",facebook.com,A,2,,,,,HTTP Error 429: Too Many Requests,True,3487,274,,
+e89e3b42-4002-48b4-9f59-1816877ad667,montevideo-despachos-abogados,Estudio Jurídico Notarial Tres Cruces/ Abogada Escribana,wa.me,B,9,0.77,4173.018565624632,0,0,,True,4911,139,,
+acf9fdc8-4cad-4d6f-80b3-6f5fc52710a7,montevideo-despachos-abogados,Estudio jurídico Mosqueira Méndez,mosqueiramendez.com.uy,B,30,,,,,HTTP Error 400: Bad Request,False,,,,sin_cobertura
+84d5b80c-1bd9-4074-a8db-9156d5e9a1f9,montevideo-despachos-abogados,Estudio jurídico Notarial,puppoyasociados.com.uy,A,34,,,,,HTTP Error 400: Bad Request,False,,,,sin_cobertura
+21560e71-b7a3-4422-95b8-f9608b9df9a0,montevideo-despachos-abogados,Estudio Jurídico PM,estudiojuridicopmuy.com,A,1,0.93,2670.0056760423813,78,0,,False,,,,sin_cobertura
+18fc69d7-3200-4cef-8ad2-8c750286b534,montevideo-despachos-abogados,Estudio Jurídico Ross y Asoc.,gestoriaross.com.uy,A,0,0.78,4434,83.49999999999955,0,,False,,,,sin_cobertura
+2ea14112-d5f4-4e89-9c0f-27b2d751b541,montevideo-despachos-abogados,Estudio Jurídico OLIVERA MÍGUEZ,oliveramiguez.com,A,0,0.39,15889.68292329041,675,0.07290253333313647,,False,,,,sin_cobertura
+95c1d4f5-df44-4b82-96a8-3767a16c7e23,montevideo-despachos-abogados,ESTUDIO JURÍDICO SMC ABOGADOS,linkedin.com,C,4,0.56,12936.419226525373,79,0.002178746451635477,,True,2253,153,,
+8a32c557-0da6-4225-b13a-b99fe01b6402,montevideo-despachos-abogados,Estudio Jurídico Soffer,juliosoffer.com,A,0,0.82,3690.1039791915387,0,0,,False,,,,sin_cobertura
+f503ac92-341b-4ba1-aeb4-1310b864d959,montevideo-despachos-abogados,Estudio Jurídico Suárez Bittencourt,estudiojuridicosb.com.uy,A,15,0.93,2424.961414446785,55.5,0.005636912932289276,,False,,,,sin_cobertura
+1f630306-4efc-492e-b248-f532adb9d8bf,montevideo-despachos-abogados,Estudio Jurídico y Notarial Claudio Sreidin,estudioclaudiosreidin.com,A,0,0.84,3001.5,0,0,,False,,,,sin_cobertura
+f050e2a8-def4-45b2-b30b-afcbe90cc018,montevideo-despachos-abogados,Estudio Juridico y Notarial MERCADANTE & CAMARDA,mercadantecamarda.com,A,1,0.91,3031,7,0,,False,,,,sin_cobertura
+7ce322eb-16bb-4efb-b157-5d3b5adcb107,montevideo-despachos-abogados,Estudio Mendive & Asociados,estudiomendive.com.uy,A,0,0.43,12792.580831874215,0,0.23835267544760735,,False,,,,sin_cobertura
+7c9d3da2-c4a8-4fc3-ae1b-38ecb4f39eab,montevideo-despachos-abogados,Estudio Profesional Angelino,estudioprofesionalangelino.blogspot.com,A,0,0.99,1565,0,0,,False,,,,sin_cobertura
+9e30e578-aff6-4954-94ff-438d650addd3,montevideo-despachos-abogados,Estudio Podestá,podesta.com.uy,A,0,0.55,12621.574510712835,0,0.1676551316208683,,False,,,,sin_cobertura
+ccec6ed6-b8bc-4b36-ac44-ae2e4738cc49,montevideo-despachos-abogados,Estudio RVA - Abogados & Escribanos,rva.com.uy,B,40,0.99,1700,0,0.037712310801313265,,True,1822,130,,
+985003f5-d550-49bc-8fe1-73d3f791c29c,montevideo-despachos-abogados,ESTUDIO RECONQUISTA,er.com.uy,B,2,0.36,12971.02723454496,495.5,0.2535699169348974,,True,4204,,,
+039f1a09-5830-434a-a48b-e7a8e883bfe3,montevideo-despachos-abogados,Estudio Salazar Balladares & Asoc.,estudiosalazar.uy,A,0,0.62,6480.392833479416,371,0,,False,,,,sin_cobertura
+76adcbe5-6008-4e2d-bb6d-d1fd8ff4cbd0,montevideo-despachos-abogados,Estudio Soneira & Asoc.,estudiosoneira.com,B,2,0.54,17215.343983617466,166.5,8.414534699955867e-05,,False,,,,sin_cobertura
+e8bdfe86-3f14-4a3c-9415-49f24bc34fbe,montevideo-despachos-abogados,Estudio Torres,estudiotorres.com.uy,A,2,0.56,17083.292595623956,0,0.0531001182586306,,False,,,,sin_cobertura
+33aaa073-584d-405e-af7c-d4d85d3e27b1,montevideo-despachos-abogados,Estudio Tesouro,estudiotesouro.com,A,0,0.48,7711.049099543687,330.5,6.914821187196936e-05,,False,,,,sin_cobertura
+7725e25e-73a7-4681-a71e-2f22de6864a7,montevideo-despachos-abogados,Estudio Trucido & Asociados,estudiotrucido.com,B,4,0.62,8754.46866403892,0,0,,False,,,,sin_cobertura
+f4225b99-9aaa-4c25-86dc-ed4e56878f26,montevideo-despachos-abogados,Facultad de Derecho | FDER-UDELAR,fder.edu.uy,B,1,,,,,HTTP Error 400: Bad Request,False,,,,sin_cobertura
+8d9ab55a-92ba-4580-9ad7-a515e3348447,montevideo-despachos-abogados,Estudiovazquez&asociados,estudiovazquezyasociados.uy,A,7,0.79,3791.702176467415,73,0.0005930192630427396,,False,,,,sin_cobertura
+e6babba3-3294-4d03-944d-9d5ca06a7e78,montevideo-despachos-abogados,Facultad de Derecho | UDELAR Anexo,fder.edu.uy,A,0,0.56,14903.5,3,0,,False,,,,sin_cobertura
+8ae65aae-8551-4848-9db5-4deb7a4a51cf,montevideo-despachos-abogados,Ferrere,ferrere.com,A,0,0.72,3891.894558898813,85.5,0.03393929384562753,,False,,,,sin_cobertura
+05807845-1a9b-419f-b065-f9d15762e558,montevideo-despachos-abogados,Fernandez Secco & Asociados,fernandezsecco.com,A,1,0.5,22031.21973086828,301,0.02551640340218712,,False,,,,sin_cobertura
+b892477a-4590-479f-81ff-b435a07cf15e,montevideo-despachos-abogados,Fischer Abogados,fischer.com.uy,A,0,0.58,9195.566737976938,97,0,,False,,,,sin_cobertura
+5981fb16-451f-47e8-a1a9-dd0e395034d3,montevideo-despachos-abogados,Forward - Estudio Contable y Jurídico en Uruguay,forwardestudio.com,A,0,0.95,2591.075278951509,0,0,,False,,,,sin_cobertura
+a5302abe-1f44-47b7-bea5-87cffd813af3,montevideo-despachos-abogados,Fossalto Real Estate,fossalto.com,A,0,0.68,11009.481998086772,138.5,0,,False,,,,sin_cobertura
+1dc5967d-8195-469d-8bc2-f838072041b1,montevideo-despachos-abogados,Fox & Lapenne,fox.com.uy,A,0,0.56,5529.697535378777,354,0.01283359421194218,,False,,,,sin_cobertura
+7e4e1c16-bd83-4bc8-8d05-b25f21b32289,montevideo-despachos-abogados,Galeano Abogados,galeanoabogados.com,A,1,0.66,3153,0,1.0138755670907893,,False,,,,sin_cobertura
+c7ee3ac6-85ff-48cc-871a-061a1e36c55a,montevideo-despachos-abogados,Goldstein Abogados,sites.google.com,A,1,0.74,3641.998047620202,330.4498331209461,0,,True,2751,145,,
+88a19a2e-d222-423f-98d0-5a014669abb5,montevideo-despachos-abogados,Graña Abogados,grana.uy,A,0,0.4,24732.683792085547,752.9999999999991,0.0021240415056502566,,False,,,,sin_cobertura
+616ccedc-9e25-4c7d-a213-d68f1e8641f6,montevideo-despachos-abogados,Grupo Unión / Asesoramiento Jurídico Integral,grupounion.com.uy,A,0,0.62,10164.194470710507,0,4.124590103614731e-05,,False,,,,sin_cobertura
+5f7a3a6a-347c-4b28-bb0e-c82437973fa6,montevideo-despachos-abogados,Grupo Confido,grupoconfido.com.uy,A,0,,,,0.001575858072609972,sin_auditorias,False,,,,sin_cobertura
+a7d97eca-62fd-4902-806f-d00d7d7875d1,montevideo-despachos-abogados,Hughes & Hughes,hughes.com.uy,A,41,0.57,17024.540795512465,208.5,1.806066137539935e-05,,False,,,,sin_cobertura
+5e56e3cd-4a86-4ec8-b637-b417e60aab0e,montevideo-despachos-abogados,Guyer & Regules,guyer.com.uy,B,64,0.56,21690.663280620425,125,8.622711594157674e-06,,True,4356,88,,
+f8245603-cb29-4249-a6b6-073329d4d0bd,montevideo-despachos-abogados,Iglesias Corbalán & Asociados,iglesiascorbalan.com.uy,A,0,0.42,10656.103147544862,343,0.20479345146792835,,False,,,,sin_cobertura
+a1e84fde-360a-4f9f-9405-447ed646e951,montevideo-despachos-abogados,Inmobiliaria Ruben Alvarez,estudiorubenalvarez.com.uy,A,0,0.58,5170.5566333805,289,0.0006997431243599664,,False,,,,sin_cobertura
+cf995fa0-1869-4103-81a0-af805ccebf9a,montevideo-despachos-abogados,Irigoyen & Asociados Estudio Jurídico,estudiojuridicomontevideo.com,B,2,1,792,0,0,,False,,,,sin_cobertura
+f29344c1-2aff-4553-8dd7-45a3a2d90bf2,montevideo-despachos-abogados,Inmobiliaria y Estudio Portones,inmobiliariaportones.com.uy,A,2,0.56,10962.372438875116,220,0.01331993037557704,,False,,,,sin_cobertura
+d68dbfc9-ee72-4392-b79a-ca92cd9793f3,montevideo-despachos-abogados,ITUY Law Firm,ituy.com.uy,A,2,0.4,21061.04988374489,130,0.3732381161887355,,False,,,,sin_cobertura
+ee800310-fbd9-478d-853d-931890cd1bd6,montevideo-despachos-abogados,Jackson Bertón | Legal + Contable,jackson.com.uy,A,0,0.47,19197.82617102001,461,0.0097705078125,,False,,,,sin_cobertura
+17f1eb2f-0056-4295-9eba-eabd3337dcb0,montevideo-despachos-abogados,Javier Barrios Bove | Estudio Jurídico,javierbarrios.uy,A,14,0.64,6698.722674049799,125,0,,True,2191,,,
+5fd7b3b4-4a68-4fee-8aee-9453a552f2e5,montevideo-despachos-abogados,Jaume & Sere,jaumeysere.net,A,0,0.69,4244.049194354627,92,0,,False,,,,sin_cobertura
+c8f73530-1302-4da8-9947-55e5c37f750b,montevideo-despachos-abogados,Jimenez de Arechaga,jimenezlegal.com.uy,A,23,0.7,4393.3711,0,0,,False,,,,sin_cobertura
+bdd9f390-5a66-4fe0-b4c5-ed2d9161346f,montevideo-despachos-abogados,Jorge Barrera & Asociados,estudiobarrera.com.uy,A,1,0.59,5613.589984291315,3,0.08202312410217191,,False,,,,sin_cobertura
+964df00a-71c9-401d-aaee-acce75dcf017,montevideo-despachos-abogados,JuicioLaboral.uy,juiciolaboral.uy,A,10,0.46,4618.348565334494,1340.5,0,,False,,,,sin_cobertura
+a130e60d-19c7-45fc-95ac-bae5305f8fa9,montevideo-despachos-abogados,KYO Muebles - Carpintería Ariel Domínguez SRL,kyomuebles.com.uy,A,0,0.45,16981.15702205137,417,0.00430065534794029,,False,,,,sin_cobertura
+6a06452e-7eb7-47ae-b972-6fc4c869ac05,montevideo-despachos-abogados,Lander - Abogados y Escribanos,lander.com.uy,A,0,0.2,25482.727868190716,560.9999999999982,0.8984840387901722,,False,,,,sin_cobertura
+d1e2e80a-4ec4-42da-9732-73d289e43499,montevideo-despachos-abogados,LEGALEX.UY - Abogados Laborales - Registro de Marcas,legalex.uy,A,7,0.86,3248.0063250310777,0,0.00839319068917864,,False,,,,sin_cobertura
+6e29f1fa-16a4-4d95-89c5-d7b7b07b0b71,montevideo-despachos-abogados,Legal 24,legal24.com.uy,A,0,0.51,69816.17296640783,250,0,,False,,,,sin_cobertura
+9d75bd13-7ba1-49d1-b353-6bc849a6bad1,montevideo-despachos-abogados,LegalMind Abogados,legalmind.com.uy,A,2,,2036,0,0.007215492228920259,sin_auditorias,False,,,,sin_cobertura
+4753d5b2-601f-4901-894c-48fba6479b4f,montevideo-despachos-abogados,Lombardo Silva Asociadas,lombardosilvaabogadas.com,A,0,0.66,9530.04488108514,86,0.0018618069287491283,,True,3527,175,,
+a35c7a16-78ba-400d-89b9-2b0686b6c8cd,montevideo-despachos-abogados,Lena & Asoc. Estudio Contable Jurídico Notarial,estudiolena.com,A,0,0.61,6185.5835053672745,217.9999999999991,0.0006016350316743149,,False,,,,sin_cobertura
+232d573d-4233-497a-8238-5e574e4c4ddf,montevideo-despachos-abogados,Martínez & Asociados - Estudio Jurídico,martinezyasociados.com.uy,A,0,0.62,15784.85422842182,275.5,0,,False,,,,sin_cobertura
+64272bbd-97fe-4822-abf5-8da910636034,montevideo-despachos-abogados,Mi Abogado,miabogado.uy,B,7,0.94,2342.004170087376,195.5,0.000660844840542779,,False,,,,sin_cobertura
+b595fcdb-bcf8-4b25-b0f4-8395c7eb120d,montevideo-despachos-abogados,Moeller IP Advisors,moellerip.com,A,0,0.79,3615.605641802441,197,0.001881376228703703,,True,4219,120,,
+819540b1-dab3-47b3-8488-310129ffb48c,montevideo-despachos-abogados,Molinari & Asociados,molinariyasociados.com.uy,A,2,1,1502,0,0,,False,,,,sin_cobertura
+fed2727d-cb88-4e99-8485-9bd6b20ad654,montevideo-despachos-abogados,Masterson Seguridad,masterson.com.uy,A,0,0.4,10962.982580539381,720,0.006081429392625549,,False,,,,sin_cobertura
+f86f6868-f4b0-4c45-8544-586d928e8df7,montevideo-despachos-abogados,Molinari Gatto Cuneo,mgc.com.uy,A,3,0.7,6487.369916795459,66,0.08950282181350053,,False,,,,sin_cobertura
+9506f83f-49c4-42fc-b038-af6bc593b24f,montevideo-despachos-abogados,"Molinari, Gatto, Cúneo - Abogados & Contadores",mgc.com.uy,A,0,0.69,6689.187764948384,71,0.08950282181350053,,False,,,,sin_cobertura
+a951490f-98a7-49f0-a25d-891d4e7fc8bc,montevideo-despachos-abogados,MP Abogados,mpabogados.uy,B,11,0.72,9098.192931098933,179,0,,False,,,,sin_cobertura
+75ebe0c1-e72e-413e-8993-8af649d0d9ab,montevideo-despachos-abogados,MS Abogados,msabogados.uy,B,4,0.59,6302.064845086033,328.5,0.00163967781528837,,True,3725,160,,
+97a72ecd-e508-41ca-8c47-9d5c378c45f7,montevideo-despachos-abogados,Municipio D,municipiod.montevideo.gub.uy,B,2,0.46,10735.094202915776,374.5,0,,True,2458,94,,
+d76e1c08-306c-459f-9ad6-0007f3b6f39a,montevideo-despachos-abogados,MTA Ingeniería,mtaingenieria.com,A,0,0.56,36335.56250282285,11,0.001321137379610462,,False,,,,sin_cobertura
+e8a5a46c-7c51-4798-8c8c-b79c7fe353db,montevideo-despachos-abogados,MUSSO & ASOCIADOS,1122.com.uy,A,0,0.71,4223.478218516384,280,3.487270931865768e-06,,True,1341,172,,
+28db80af-18ab-44d1-8df0-d36de4be162c,montevideo-despachos-abogados,MVDLegal,mvdlegal.uy,C,2,,,,,HTTP Error 400: Bad Request,False,,,,sin_cobertura
+6a3d977c-e1b0-462a-9ead-4878898db051,montevideo-despachos-abogados,NOBIS Soluciones Legales,nobissolucioneslegales.com,A,1,0.78,4351,0,0,,False,,,,sin_cobertura
+685d9051-d2ed-43e7-a707-90871aa258cf,montevideo-despachos-abogados,Ochs & Robaina Abogados,ochsyrobaina.com,A,0,0.82,3755.512390080177,130.5,0,,False,,,,sin_cobertura
+cafebced-ec9c-42c3-a571-931de1bf8ab7,montevideo-despachos-abogados,Olivera Abogados,olivera.com.uy,A,3,0.54,7549.425799875209,230,0.13630114575044033,,False,,,,sin_cobertura
+572d98aa-1bb6-4a1b-af56-bb90be71da16,montevideo-despachos-abogados,Nelcord Financial Services,nelcord.uy,A,0,,8414.847461021891,57,0.0032991687740962015,sin_auditorias,False,,,,sin_cobertura
+3269242a-9214-4261-9aca-17a58c9c02fb,montevideo-despachos-abogados,Orihuela | Abogados,orihuela.com.uy,A,0,0.63,10425.33296580574,40.60062112801643,0,,False,,,,sin_cobertura
+04e0232f-6ad9-49e5-9a26-314ca7f69a22,montevideo-despachos-abogados,OPH - Estudio Jurídico,oph.com.uy,A,0,0.72,4522.583711437039,199.5,0.039432162700987386,,False,,,,sin_cobertura
+e77388f8-422e-4015-8a80-b8276cbe5799,montevideo-despachos-abogados,OP Negocios Inmobiliarios,opnegociosinmobiliarios.uy,A,0,0.36,8067.5,0,0.48324817038691686,,True,2030,116,,
+4e356399-3b74-4bdf-9ace-81536c4c0e2a,montevideo-despachos-abogados,Pablo Duran & Clerici,pabloduran.com,A,0,,,,,HTTP Error 400: Bad Request,False,,,,sin_cobertura
+d1cac78e-f678-491e-bcc1-3c77637859f3,montevideo-despachos-abogados,Patriarca & Martínez | Estudio Jurídico,patriarcamartinez.com.uy,A,10,0.37,10727.34446704566,68,0.6297590756507639,,False,,,,sin_cobertura
+22d72a39-40bb-4a74-83ad-078e2348b282,montevideo-despachos-abogados,Pérez del Castillo & Asociados | Abogados,pdelc.com.uy,A,16,0.61,7915.053009015743,199.5,0,,True,2381,80,,
+2e8e0ffa-ecd2-44f4-8533-c3b24c2ac3a7,montevideo-despachos-abogados,Pittaluga Abogados,pittaluga.com,B,6,0.52,25132.60807348359,80.5,0.1059390312905545,,False,,,,sin_cobertura
+7e615181-c263-4ad0-ac45-98c933c2f60d,montevideo-despachos-abogados,PR Abogados,pereda.uy,A,0,0.58,10120.76661727711,57,0.1353551966621834,,False,,,,sin_cobertura
+609c01c9-f32e-473f-bb8d-7e27a4c30a2f,montevideo-despachos-abogados,Ramirez Xavier de Mello Abal,rxa.com.uy,A,1,0.84,3235.056092800596,0,0,,False,,,,sin_cobertura
+334e4f04-fa79-4d54-8b1d-c8c234978468,montevideo-despachos-abogados,ReclamamosUy - Abogado Accidentes Tránsito,reclamamosuy.com,A,0,0.82,2835.213341153661,377.5,0.0001517659951201526,,True,2433,304,,
+514924b1-04c8-4ba5-87d0-a1c3f3f3703c,montevideo-despachos-abogados,Riffaud Abogados,riffaud.uy,A,0,0.94,2842.997277260801,145,0,,False,,,,sin_cobertura
+3a6afb35-75fd-4f47-9c06-2dacdfba7e5f,montevideo-despachos-abogados,Posadas,ppv.com.uy,A,0,0.4,13512.97419250747,691.5,0.01278634354413847,,True,3207,116,,
+141a4eeb-8804-4e2e-bee5-c6b18f094fbd,montevideo-despachos-abogados,ResidenciasUy - Residencia Legal en Uruguay,uyresidencias.com,A,0,0.98,1951,0,2.034579193111859e-05,,True,5028,158,,
+5f26f2ef-5647-48ae-bf62-a080ab3b370b,montevideo-despachos-abogados,RM & ASOCIADOS ESTUDIO JURÍDICO NOTARIAL,rmyasociados.com,A,0,0.62,6665.470643694868,13,0,,False,,,,sin_cobertura
+2fb032a4-3b8b-46d1-9ddd-b0e75ab1df51,montevideo-despachos-abogados,Rodó & Asociados,estudiorodo.uy,A,0,0.57,24246.48584904986,279,0.003809079487221129,,False,,,,sin_cobertura
+b2705020-0d2d-470b-914e-2edb46a425be,montevideo-despachos-abogados,Romay Consultores,romay.uy,B,4,,,,,HTTP Error 400: Bad Request,False,,,,sin_cobertura
+33193df9-b921-49e9-be4a-abf9bc8e6a43,montevideo-despachos-abogados,Rosenbaum Coto,rosenbaumcoto.com.uy,A,0,0.5,5844.510739995879,354,0.10177106984348731,,False,,,,sin_cobertura
+a05605f0-7820-4266-9289-9c924a1937ed,montevideo-despachos-abogados,Saldain & Asociados,saldain.com,A,0,0.67,4896.5,0,0,,False,,,,sin_cobertura
+76b27fbc-08b6-4ac9-b074-193400f1f03e,montevideo-despachos-abogados,Silveira & Algorta - Ciudad Vieja,silveira-algorta.com.uy,B,1,0.6,6747.220925103442,0,0,,False,,,,sin_cobertura
+f61d568c-3b2e-4c97-843d-b28839527647,montevideo-despachos-abogados,Sanguinetti & Asociados,sanguinetti.uy,B,2,,,,,HTTP Error 400: Bad Request,False,,,,sin_cobertura
+c4ae2cf7-215c-42d5-b061-a90f18d4d70d,montevideo-despachos-abogados,Rueda Abadi Pereira,rap.com.uy,A,0,0.43,29003.59472471557,205,0.1818591596502305,,False,,,,sin_cobertura
+e208b465-bb3b-4ea0-820b-984ef037b315,montevideo-despachos-abogados,SOCIEDAD FOMENTO DEFENSA AGRARIA,sfda.com.uy,A,0,0.96,2385.1056073237078,20.5,0,,False,,,,sin_cobertura
+ff02a7ca-e6a6-4c3a-b190-0469b7d85e30,montevideo-despachos-abogados,SR Abogado | Experto Legal en Montevideo y Todo Uruguay,abogadopais.uy,A,11,0.93,2107.0143655200977,236.00000000000045,0.0026737864027501406,,True,1828,159,,
+7a693a72-96fe-425f-9388-9e41ea216c28,montevideo-despachos-abogados,S.O.S. LABORAL Abogados Laborales Montevideo,soslaboral.com.uy,B,8,0.47,5351.703166049056,617,0,,False,,,,sin_cobertura
+ca8298a4-8731-4120-9d42-90b48ded80ff,montevideo-despachos-abogados,SR & Asociados,srasociadosuy.com,A,0,0.63,5187.124167941151,249.5,0.002553038876849324,,False,,,,sin_cobertura
+d73630c0-3303-4b80-b263-3d7e49b98c00,montevideo-despachos-abogados,Transportes Decre S.A,decre.com.uy,A,0,0.66,6267.50525409058,19,0,,False,,,,sin_cobertura
+ce0d91a7-b23a-4091-9332-286225447aec,montevideo-despachos-abogados,Tramec S.A.,tramecsa.com,A,0,0.46,6879.278005505323,0,0.4658407280155131,,False,,,,sin_cobertura
+fa7a922a-e250-453f-a49b-b1d8d963c8b6,montevideo-despachos-abogados,Trecca y Asociados,treccayasociados.com.uy,B,3,0.76,2722.0451112482997,521,0.014984247925195518,,False,,,,sin_cobertura
+c8e9d703-6bce-40f8-a733-4dfd7aa9c278,montevideo-despachos-abogados,Untitled SLC,untitled-slc.com,A,0,0.27,9889.7357531788,602.378785317921,0.4472048063555238,,False,,,,sin_cobertura
+86991d2f-422f-4fab-b0b4-ed31b4c1fe31,montevideo-despachos-abogados,tuAccidente uy - Abogado accidentes de tránsito,tuaccidente.uy,B,1,0.77,2190.531763784645,500.5,0.004902605052596157,,True,3321,201,,
+028f9b6d-4bcb-4a3f-8cc7-beee1afde026,montevideo-despachos-abogados,Varela y Varela Abogados,varelayvarela.com.uy,B,1,0.63,7312.021179260681,0,0.11373764144597555,,False,,,,sin_cobertura
+df5ed987-4a85-40e3-aa60-b9a230de931d,montevideo-despachos-abogados,VendoMiJuicio.com,vendomijuicio.com,A,0,0.65,6096.794818628945,88,0,,False,,,,sin_cobertura
+e8e8443b-a606-4312-8237-e4a46e4544d7,montevideo-despachos-abogados,Verónica Oxley - Escribana & Abogada,veronicaoxley.uy,A,0,0.7,4861.813339848348,25,0.0006568580122547894,,False,,,,sin_cobertura
+ae16e05d-f442-42af-9db1-808af891030f,montevideo-despachos-abogados,Vázquez Sibils y Asociados Estudio de Abogados,estudiovazquezsibils.uy,B,32,0.62,6802.819219483942,18,0.004730804802994951,,False,,,,sin_cobertura
+ee2cd3ae-b2ad-4056-b33c-0053c07752b7,montevideo-medicina-estetica,ACSTUDIO (by Ana Corbezola),acstudio.uy,A,0,0.64,5056.012820079597,158,0.0001108544761206307,,False,,,,sin_cobertura
+f696575a-6794-4890-bb35-f5262e216678,montevideo-medicina-estetica,Advance Dental & Facial,dentaladvanceuy.com,B,10,0.99,2113.545752139211,57.5,0.004273711501890629,,False,,,,sin_cobertura
+acf80713-e904-4089-9215-cea4422d5673,montevideo-medicina-estetica,"Agus Antúnez | Cejas, Pestañas, Maquillaje & Peinados",agusantunez.koob.uy,A,0,0.65,25084.06293394244,70,0.006690830015964908,,False,,,,sin_cobertura
+21400329-1854-4f40-b3e6-35d9bd492940,montevideo-medicina-estetica,Agus García Studio,agora.red,A,0,0.88,3631.0972812564637,12.5,0.006451268243292647,,False,,,,sin_cobertura
+9ad75d6d-1a3a-4866-8188-34d3aafdd3ee,montevideo-despachos-abogados,VIRTUS – Recuperación de Activos,virtus-ra.com,A,0,0.6,10457.000677108765,9,0.001907657357776556,,False,,,,sin_cobertura
+72e4fcc9-d1cd-4b05-b429-1d8dc41b6d71,montevideo-medicina-estetica,Alfonsina Sosa -Quiromasajista Y Cosmetóloga,bit.ly,A,0,0.5,23392.847312813516,265,0.002193345486247258,,True,3431,146,,
+fc2fa85f-c474-46f3-a4df-7e744b75aa39,montevideo-medicina-estetica,Alicia Risotto,aliciarisotto.com,A,0,0.5,11131.05535783019,358.5,0.006937571315871979,,False,,,,sin_cobertura
+e80d6f64-6aff-4940-b51d-babd6a508435,montevideo-medicina-estetica,Amani Estético Especializado,amani.koob.uy,A,0,0.67,6860.052955592111,74,0.01037563495229341,,False,,,,sin_cobertura
+ad2c03fd-29da-4f80-93de-a294f562e1db,montevideo-medicina-estetica,Altheia - Clínica Estética,altheiauy.com,A,0,0.55,15527.374062903527,359.5,0.03793824320248665,,False,,,,sin_cobertura
+64186fca-164a-4b98-b7d6-dd0a39d115d0,montevideo-medicina-estetica,Amatista Centro de Bienestar y Estética Integral,amatistacentroestetico.com,B,4,0.8,3727.844348451088,77.5,0.06143164110622009,,False,,,,sin_cobertura
+d5baa8b5-5f3c-416d-bf27-513669b9495a,montevideo-medicina-estetica,AM Estética Dental Montevideo,amesteticadental.uy,A,0,0.93,3076,36,0,,False,,,,sin_cobertura
+be6a1db7-35fe-4a16-9ad0-72aa014e7942,montevideo-medicina-estetica,"Andrea Nión Cosmética, terapias manuales y. Tec especializada en drenaje linfático y rehabilitación deportiva .",facebook.com,A,0,,,,,HTTP Error 429: Too Many Requests,True,3487,274,,
+50a021c1-9209-4e2e-bc89-b02925605b90,montevideo-medicina-estetica,Ambar estética integral,ambarestetica.uy,B,1,0.55,17514.5,0,0,,False,,,,sin_cobertura
+2ec04b3d-4e90-4e8e-8b2c-2b5ed92ad336,montevideo-medicina-estetica,Analía Martin Nutrición y Estética,analiamartin.com.uy,A,1,0.53,4108.563434351821,225.5,0.35902953587526065,,False,,,,sin_cobertura
+23279802-1019-4b50-83d0-8a762dc6e959,montevideo-medicina-estetica,ANIVEL BEAUTY,anivel-beauty.netlify.app,A,0,0.84,3466.697129795559,0,0.01263294169744731,,False,,,,sin_cobertura
+cc61a888-99aa-4614-ad05-0855c9ed094a,montevideo-medicina-estetica,antobeautyart,antobeautyart.com,A,0,0.7,5444.729405,0,0,,False,,,,sin_cobertura
+914363d2-13ad-45ee-b7e9-1b6e8a0e1a3d,montevideo-medicina-estetica,AN•VA | Salud & Estética de la Piel |Anabel Silva Cosmetóloga y cosmiatra,consultorioanva.site.agendapro.com,A,0,0.25,23349.3968908595,422.00000000000364,1.052988545745799,,False,,,,sin_cobertura
+0768ea43-7b71-4567-a0c5-ec3d64bda2aa,montevideo-medicina-estetica,Armonización Facial,armonizacionfacial.uy,B,61,,,,,HTTP Error 400: Bad Request,False,,,,sin_cobertura
+68d78870-f5e8-4bac-85cd-c382b5cf4735,montevideo-medicina-estetica,Armonía y Terapia (PARA LA MUJER),1122.com.uy,A,0,0.53,5334.684396612889,891,3.487270931865768e-06,,True,1341,172,,
+7be57f3f-1df0-4dd8-864b-ce8f36ffea21,montevideo-medicina-estetica,Aruma depilacion integral Unisex,facebook.com,A,0,,,,,HTTP Error 429: Too Many Requests,False,,,,sin_cobertura
+c30c823a-6eb9-4a21-b151-84356b54ccec,montevideo-medicina-estetica,ART INTELLIGENT BUILDING,artintelligentbuilding.com.uy,A,0,0.73,4161,0,0,,False,,,,sin_cobertura
+784937a9-d964-4f4b-abb1-08bb5b045ba5,montevideo-medicina-estetica,Aura Studio | Salón de uñas,aurastudio.site.agendapro.com,A,0,0.54,23840.959849517574,181,0.011774189500228103,,False,,,,sin_cobertura
+49c5b07f-5fc1-4487-ad99-5a58fe09f745,montevideo-medicina-estetica,Axis One Clinic | Quiropraxia en Montevideo,axisoneclinic.com,A,0,0.85,3631,65.5,0,,False,,,,sin_cobertura
+f65a071f-d0e3-4e4e-81aa-3d89d7430a5d,montevideo-medicina-estetica,Ateneo Médico,ateneomedico.org,A,0,0.18,35177.978524786246,1384.0000000000036,0.382480255164034,,False,,,,sin_cobertura
+030fc294-35f2-420d-9662-e15cd18bac2a,montevideo-medicina-estetica,Beauty Center,beautycenter.com.uy,B,2,0.54,16393.396915009154,169,0,,False,,,,sin_cobertura
+01ec950f-2413-4bc8-9474-86d47d969d2e,montevideo-medicina-estetica,Beauty Peel,instagram.com,C,4,0.52,14160.002545504596,917.5,0.0556598049101692,,True,3748,304,,
+8c76500b-5106-4f20-8201-bfd673b76ec5,montevideo-medicina-estetica,Beauty Is Centro estético by Natalia Rodríguez,beautyis.com.uy,B,2,,9751,0,0.025573439279884452,sin_auditorias,False,,,,sin_cobertura
+f64e5067-2620-4bb7-90ac-f051bf2aa189,montevideo-medicina-estetica,Beauty Planet Centro,beautyplanet.com.uy,A,1,,,,,HTTP Error 400: Bad Request,False,,,,sin_cobertura
+db208101-ec68-4209-8bd6-86a2168c9bfa,montevideo-medicina-estetica,Beauty Planet (en Barrio 3 Cruces),beautyplanet.com.uy,A,0,,,,,HTTP Error 400: Bad Request,False,,,,sin_cobertura
+9367acd9-2d83-47e2-b293-143320615860,montevideo-medicina-estetica,Beauty Planet Carrasco,beautyplanet.com.uy,A,0,,,,,HTTP Error 400: Bad Request,False,,,,sin_cobertura
+a950cf03-9531-42f3-aa6f-76ea087f6853,montevideo-medicina-estetica,Beauty Planet Punta Carretas,beautyplanet.com.uy,A,0,,,,,HTTP Error 400: Bad Request,False,,,,sin_cobertura
+f35a2923-70c7-43d5-b052-f34db373d637,montevideo-medicina-estetica,Beauty Planet Pocitos,beautyplanet.com.uy,A,0,,,,,HTTP Error 400: Bad Request,False,,,,sin_cobertura
+2a75b46b-7f4b-4c07-b565-92b396800e2c,montevideo-medicina-estetica,Belle | Beauty House,web.bewe.co,A,0,0.56,11939.2373425,0,0,,False,,,,sin_cobertura
+b661469d-6417-42ae-af9d-5f0c1deaf8a1,montevideo-medicina-estetica,belle Cosmetología Médica,facebook.com,A,0,0.84,3565.8655479485024,3.5,0,,True,3487,274,,
+f70b8976-73dc-492c-be7c-e4af9988a396,montevideo-medicina-estetica,Bendita Vanidad,benditavanidad.com.uy,A,0,0.42,9359.148085964182,0,0.5379296393040814,,False,,,,sin_cobertura
+cd3c2711-5df6-433d-86e9-9b58793fbf01,montevideo-medicina-estetica,BLESSED CENTRO DE ESTÉTICA MALVIN,blessed.com.uy,A,0,0.7,4272.5,0.5,0.03900664241024285,,False,,,,sin_cobertura
+09fae91c-53eb-4f7f-817e-0efb4801f39e,montevideo-medicina-estetica,Bethel Spa,bethelspa.com,A,0,0.53,16739.302647892662,138.5,0.08682795208462103,,False,,,,sin_cobertura
+ac48ce51-2faa-47aa-97db-8771438a6f75,montevideo-medicina-estetica,Bioestimulación,bioestimulacion.org,A,9,0.38,9421.107889585212,1945.999999999999,0,,True,1859,94,,
+f3361893-23aa-48f9-8acf-a03061a9e000,montevideo-medicina-estetica,BLESSED Centro de Estética Pocitos,blessed.com.uy,A,0,0.89,3156,0,0.03900664241024285,,False,,,,sin_cobertura
+0f7ab2d1-d765-4ad0-8844-f1137dfe6317,montevideo-medicina-estetica,Blu Nails Spa,blunailsspa.site.agendapro.com,A,0,0.24,23123.474244438312,405,0.9602973748635185,,False,,,,sin_cobertura
+fa56d97c-98dd-4909-8012-658448e5c2e9,montevideo-medicina-estetica,Boah Beauty House,boahbeautyhouse.site.agendapro.com,A,0,0.27,28450.897927206064,263,1.1305550894463572,,False,,,,sin_cobertura
+fdf339fc-acac-49de-ab4f-3e8e0f9e4082,montevideo-medicina-estetica,by Carie,vev.co,A,0,0.66,5464.395420018274,281.45303814710724,0.04263068612151554,,False,,,,sin_cobertura
+3a10171d-9c00-4e6b-9f4b-36e743983065,montevideo-medicina-estetica,CALU - Salón de uñas,book.weibook.co,A,0,0.5,12682.086454087348,430,0.13491146083720454,,True,2856,752,,
+048d7ea7-a20a-4f82-9a89-2f68a7a10fc7,montevideo-medicina-estetica,Body Planet by Beauty Planet,bodyplanet.com.uy,A,0,0.4,21783.523270568123,432.5,0.1311368764517242,,False,,,,sin_cobertura
+43fde598-aa09-4f3a-92f8-f6f31886d892,montevideo-medicina-estetica,Candelaria Fernández STUDIO,cfstudio.koob.uy,A,0,0.66,7021.52502708416,98,0.006690830015964908,,False,,,,sin_cobertura
+fb6a916d-acba-4a48-b1bb-fada63737156,montevideo-medicina-estetica,Carolina Cash Studio & Academy,carolinacashstudio.com,A,0,0.99,1660.0807209842715,0,0,,False,,,,sin_cobertura
+bc3bce74-6039-4466-b6a4-f3ef86dc7107,montevideo-medicina-estetica,Carol Cosmetologa y esteticista,carolresaltatubelleza.my.canva.site,A,0,0.36,23765.85368973262,859,0,,False,,,,sin_cobertura
+a62c44e7-4ef8-4d93-ab1a-9bf026a7efa1,montevideo-medicina-estetica,Casani Sucursal Cordón,casani.com.uy,A,0,0.61,17754.885047594882,486,0.0014969349839267997,,False,,,,sin_cobertura
+73cff6e3-ceae-4326-8a95-7b632338b20a,montevideo-medicina-estetica,Casiana,casiana.com.uy,A,0,0.62,7738.287788666205,175.5,0,,False,,,,sin_cobertura
+0861b475-fd7e-4828-bb8d-ca7d189f16c2,montevideo-medicina-estetica,CASMU,casmu.com.uy,A,0,0.49,18496.315445013537,253,0.06833871629882379,,False,,,,sin_cobertura
+602638ef-ca94-4178-9bd8-62846fd4cbc5,montevideo-medicina-estetica,Centro 3D10 Fisioterapia,centro3d10.uy,A,0,0.58,8551.36377577117,286.5,0.0004015670698355751,,True,3651,,,
+44cffa2f-c4bf-49a1-b40a-13e5cf129429,montevideo-medicina-estetica,Centro Dermatológico,centro-dermatologico.com.uy,B,8,0.4,12550.033160171402,223.5,0.3714129134545864,,False,,,,sin_cobertura
+d6719297-1183-4c1f-92cd-a83e771a332e,montevideo-medicina-estetica,Centro Estético Bella Donna,belladonna.com.uy,B,1,,,,,HTTP Error 400: Bad Request,False,,,,sin_cobertura
+4915d352-5558-47d6-a4ad-ce1b7202d6b4,montevideo-medicina-estetica,Centro Estetico Be Queen,facebook.com,A,0,0.78,4082.3969510631578,12.5,0,,False,,,,sin_cobertura
+965a6856-a80a-4132-bf2a-6e340fe9ccfd,montevideo-medicina-estetica,Centro Estético G,agora.red,A,0,0.82,3961.0500704078695,18.5,0.006451268243292647,,False,,,,sin_cobertura
+0acac3c0-7829-4054-9089-bd9fb685e3c8,montevideo-medicina-estetica,Centro Estético Dental,centroesteticodental.com.uy,A,0,0.41,19081.371060789934,365,0.1515806941678268,,False,,,,sin_cobertura
+e76b1d15-1e7c-4966-af7a-7445aacc3609,montevideo-medicina-estetica,Centro Estético Integral Beauty Up,beautyup.site.agendapro.com,A,0,0.4,21726.7567895916,852.5,0.005326805732516989,,False,,,,sin_cobertura
+ac01b780-4636-4117-a347-c12299be63bd,montevideo-medicina-estetica,Centro Estetico Mooi,facebook.com,A,0,,,,,HTTP Error 429: Too Many Requests,True,3487,274,,
+a32db558-a9b3-4fce-a12b-3c74cc56bb91,montevideo-medicina-estetica,Centro EVE Tricología | Especialistas en Cuero Cabelludo y Cabello,centroeve.uy,A,0,0.61,8595.5013521497,42.5,0.0632811433135411,,False,,,,sin_cobertura
+c6da15d4-b614-4978-a51a-a6493342905e,montevideo-medicina-estetica,Centro Láser,centrolasermucam.com.uy,B,7,0.73,6240,0,0,,True,2995,107,,
+5cf087af-61cb-4126-be9c-3dfc10ba1f99,montevideo-medicina-estetica,Centro Estético Sandra Silva,centroesteticosandrasilva.com,B,3,0.47,7816.018587891727,2116.1530380499535,0.011144146329298863,,False,,,,sin_cobertura
+0089a785-681d-4e19-9a8f-657426a0c89e,montevideo-medicina-estetica,Centro Laser Dermatológico,cld.com.uy,B,7,1,647,0,0,,False,,,,sin_cobertura
+1ced795c-8bb7-4a15-b486-7850d3d407cf,montevideo-medicina-estetica,Che Gurisa ESTÉTICA DERMA CORPORAL,chegurisa.com,A,0,0.9,2586.504865329345,173.5,0,,False,,,,sin_cobertura
+dfab1223-667c-49ec-9818-64800e6bf459,montevideo-medicina-estetica,Centro Médico Estético Butterfly - Carrasco,instagram.com,C,7,0.5,14920.001526673968,828,0.0556598049101692,,False,,,,sin_cobertura
+f4729fd6-1b81-4f7c-9e52-8a42f53c7fe6,montevideo-medicina-estetica,Centro Vascular,centrovascular.com,A,0,0.55,21014.62815160958,72.5,0,,False,,,,sin_cobertura
+d19f2c7e-7652-4523-8247-4997f3c66938,montevideo-medicina-estetica,Claudia López Medicina Estética,calendar.app.google,B,1,1,1120,0,0,,False,,,,sin_cobertura
+d3814f1a-84f1-4dbd-8fa1-99e3d591aab0,montevideo-medicina-estetica,Clara Maven,claramaven.com,A,0,0.61,8583.41226340887,207.00232219125155,0,,False,,,,sin_cobertura
+cc1fd21d-1291-4463-a416-917fb818d779,montevideo-medicina-estetica,Clínica Cemei Estética,cemeiestetica.com.uy,A,55,0.34,25416.504467659153,1091,0.001190455594087037,,False,,,,sin_cobertura
+4d611ba0-0fb3-4e2f-9c0b-89c3124de76e,montevideo-medicina-estetica,Clínica Avril,avril.com.uy,A,28,0.3,7362.156930026981,887,0.20374288273211444,,False,,,,sin_cobertura
+b2f36e12-27fb-4254-901c-6b6072a6e610,montevideo-medicina-estetica,Clínica Armonizarte,armonizarte.uy,A,2,0.62,11224.069960926041,39,3.368031148677987e-05,,False,,,,sin_cobertura
+0edf5715-9fc0-4c0e-a20d-b0c9dca5a288,montevideo-medicina-estetica,Clínica de Cirugía Plástica Dr. Carlos Arrué,facebook.com,A,0,0.84,3565.3475141528647,5,0,,True,3487,274,,
+56677183-5492-4a08-835c-ccd52e95c15b,montevideo-medicina-estetica,Clínica de Estética Médica ALMA LÁSER,almalaser.uy,B,30,0.81,2997.21365,0,0.008604720586374633,,False,,,,sin_cobertura
+4b75d712-c5ea-4bed-9554-e4a8a41000c4,montevideo-medicina-estetica,Clínica de Cirugía Carrasco,cirugiacarrasco.com.uy,B,10,0.64,8398.736890125816,81,0,,False,,,,sin_cobertura
+86c5099a-5330-47d8-a2ea-a3f60fe03fc6,montevideo-medicina-estetica,Clinica Dra Magali Chaparro,instagram.com,C,13,,,,,HTTP Error 500: Internal Server Error,True,3748,304,,
+2a0a5126-8c1a-40f9-8f95-57957ee4e91f,montevideo-medicina-estetica,Clínica Dra. Natalia González Laino,dranataliagonzalezlaino.com,B,4,,,,,HTTP Error 400: Bad Request,False,,,,sin_cobertura
+366d2756-a2b6-4303-9370-012397a5a04a,montevideo-medicina-estetica,Clínica Dra. Fernanda Carrau Dermatología & Medicina Estética,instagram.com,C,2,0.49,14149.00844276987,1204.5,0.0556598049101692,,True,3748,304,,
+d4b5ec7d-564c-4c7f-a24d-9cd1eea4a7bc,montevideo-medicina-estetica,Clinica Dermalife,dermalife.com.uy,A,1,0.46,17540.302318867085,456,0,,False,,,,sin_cobertura
+74ae9010-ae14-47d6-baa4-d9a93bd3aae1,montevideo-medicina-estetica,Clínica Eiraldi - Implantes - Estética dental - Diseño de sonrisa - Alineadores Invisibles,clinicaeiraldi.my.canva.site,A,0,0.55,39151,73.5,0,,False,,,,sin_cobertura
+33bc3e43-4f69-4033-a26f-edbefcf774f2,montevideo-medicina-estetica,Clínica Elbaum,clinicaelbaum.com,B,2,0.49,19852.926989101838,358,0.1022625713473169,,False,,,,sin_cobertura
+88a31666-9a0d-47e0-83a0-785faae3fea9,montevideo-medicina-estetica,Clínica Estética Brunett,brunettestetica.com,A,1,0.96,2647,0,0.006867182497371493,,False,,,,sin_cobertura
+34562fa2-d8f2-42d1-b006-24cfdffbbe25,montevideo-medicina-estetica,Clínica Estética Alma Estudio Wellness,almaestudiowellness.com,A,2,0.58,14141.068202409813,201,0,,False,,,,sin_cobertura
+23718ff3-c8b5-4305-913e-96214138860d,montevideo-medicina-estetica,Clínica Estética Colón,clinicaesteticacolon.com,B,7,,,,,HTTP Error 400: Bad Request,False,,,,sin_cobertura
+ca597329-f3bd-4b13-a96d-2385bf0fa396,montevideo-medicina-estetica,Clínica Fossati,clinicafossati.com.uy,A,8,0.56,13263.051032054804,66,0.05294385411962323,,False,,,,sin_cobertura
+9e110c49-4b81-4593-9f60-0fe8cb635173,montevideo-medicina-estetica,Clínica Estética Présage,clinicapresage.com.uy,A,116,0.38,19418.957573285385,774.5,0.00215036003713444,,False,,,,sin_cobertura
+ed4c9883-c1b7-4574-b23d-30caeb06a2e9,montevideo-medicina-estetica,Clínica Gala,clinicagala.com.uy,B,17,0.43,14549.539221746527,728.5,0.02461851977198787,,False,,,,sin_cobertura
+6e8cf14f-75de-4d96-8839-907170c0586f,montevideo-medicina-estetica,Clínica Mannaz - Medicina Estética Integral,clinicamannaz.com.uy,B,21,,,,,HTTP Error 400: Bad Request,False,,,,sin_cobertura
+540e3c87-c324-446d-a6e8-fa55e1be379d,montevideo-medicina-estetica,Clinica Montevideo Skin,montevideoskin.uy,A,28,1,607,0,0,,False,,,,sin_cobertura
+7bfa61a1-cf9f-4a09-bb7d-4c6ec545cf1b,montevideo-medicina-estetica,Clinica Laser Light,laserlight.com.uy,A,9,0.36,16126.162269019427,190,0.3642691310547811,,False,,,,sin_cobertura
+b3ba9ae0-8d82-4864-b8be-d22d9be97f11,montevideo-medicina-estetica,CLINICA MONTERO Acupuntura,clinicamontero.com.uy,A,0,0.7,8024.966434975521,27.5,0.0169189453125,,False,,,,sin_cobertura
+4e84851b-405c-4c92-a7f0-799d7ca05cbc,montevideo-medicina-estetica,Clínica Piso 22,wa.link,A,23,0.95,2806.5,24.5,0,,False,,,,sin_cobertura
+f7ecc4cd-e784-4edd-ba3b-f03ebb19c31d,montevideo-medicina-estetica,Clínica Porteiro & Pincelli,porteiropincelli.com.uy,A,1,0.61,8678.1199375,104,0,,False,,,,sin_cobertura
+28e44506-0fc6-4ce5-9b86-736c03a7502f,montevideo-medicina-estetica,Clinica Odontológica Biosmile,biosmile.uy,A,0,0.56,18608.74192242307,127,0,,False,,,,sin_cobertura
+63473df8-2d52-47ec-9af0-53f141da9313,montevideo-medicina-estetica,Clinica Ventós,alvaroventos.com.uy,A,0,0.96,2362.3927053848474,0,0.0001329985700657158,,False,,,,sin_cobertura
+18884953-a4a6-4310-93a2-4c13decfe5e4,montevideo-medicina-estetica,Clinica Renova,clinicarenova.com.uy,B,3,,,,,HTTP Error 400: Bad Request,False,,,,sin_cobertura
+7d789d53-3f28-4361-9163-76e41f532d69,montevideo-medicina-estetica,Clínica & Spa Adriana Modernell,spaadrianamodernell.com,B,7,0.54,21502.847413302734,101,0.13938204531214113,,True,3689,99,,
+f2fac24b-e024-4b70-92d3-253ba241c69c,montevideo-medicina-estetica,Clinica Wolff,clinicawolff.com.uy,B,20,0.64,6755.971433117455,0,0.0326064224113199,,True,2629,82,,
+09de0059-0126-4d22-82a4-14d55b352fa9,montevideo-medicina-estetica,Clínica Yess Penino | Nanopigmentación | Microblading | Nanoblading | Nanolips | Láser Co2,yesspenino.com,A,0,0.65,9061.79960553447,129.5,0.0792393110036142,,True,2780,,,
+a0af8424-39e0-48d4-b10a-a6e9ac3ba12c,montevideo-medicina-estetica,Concepto OM - Carrasco,conceptoom.com.uy,A,0,1,762,0,0,,True,1277,175,,
+5b6f5eb0-7695-4f94-89d1-eefdf1c85114,montevideo-medicina-estetica,COCO uñas Montevideo,agora.red,A,0,0.88,3331.115787340121,49.5,0.006451268243292647,,False,,,,sin_cobertura
+7abcb99b-3408-4dd4-b9d2-a47e5c0307d5,montevideo-medicina-estetica,Consultorio de Medicina Estética Dra. Adriana Galleno,instagram.com,C,6,,,,,HTTP Error 500: Internal Server Error,True,3748,304,,
+5dfd8a2e-45c4-4323-bed8-24feebc2e6c0,montevideo-medicina-estetica,Consultorio Clínico Dra. Otero,draotero.com,B,1,0.79,4354.652626192525,0,0,,False,,,,sin_cobertura
+f238d335-22d7-4942-bc46-7e1330073488,montevideo-medicina-estetica,Consultorio Médico Láser,cml.com.uy,A,5,0.87,3199.328211153552,0,0.000438386720242233,,False,,,,sin_cobertura
+1f571032-64d5-472a-b7bf-dd0c3ee45661,montevideo-medicina-estetica,Consultorio de Implantología y Estética Dental Dr. German Barrios,germanbarrios.com.uy,A,0,0.58,4877.259189566814,525.9999999999991,0,,False,,,,sin_cobertura
+b7e79282-2897-48fe-b996-c9cc096b7018,montevideo-medicina-estetica,Consultorio estético Virginia Gil,virginiagil.com.uy,B,6,0.41,11537.395595938895,433.4999999999991,0.1687148922713979,,True,3230,,,
+d4cfaffb-8c99-47c5-a897-178b41e432c6,montevideo-medicina-estetica,Corte ansioso,sites.google.com,A,0,0.69,3670.9970463739783,441,0,,True,2751,145,,
+eb92ea88-c626-4245-8ac9-14068db38c06,montevideo-medicina-estetica,Cosme uy,cosmeuy.koob.uy,A,0,0.68,6442.875397638672,13,0.006690830015964908,,False,,,,sin_cobertura
+cae930bf-88e1-4438-8747-2654a987e3e1,montevideo-medicina-estetica,Cosmetología Las Josefinas,karigiorello.site.agendapro.com,A,0,0.25,25750.395854435796,446,0.5126308816532592,,False,,,,sin_cobertura
+77ed8aaf-8092-413e-8df5-e13f3c4a3765,montevideo-medicina-estetica,Cronos Medicina Estética,cronosmedicinaestetica.com,B,5,,,,,HTTP Error 400: Bad Request,False,,,,sin_cobertura
+17f70d4f-b1a4-4ba4-9e45-5d02ba38ec02,montevideo-medicina-estetica,CubaSky Estética,fresha.com,A,0,0.41,6376.043258597574,2197.000000000002,0,,True,2208,194,,
+4b357b36-fbae-4478-af9e-fd50d2a6725f,montevideo-medicina-estetica,Danna Studio Uy,fresha.com,A,0,0.41,6376.043258597574,2197.000000000002,0,,True,2208,194,,
+f341b635-fdf5-411b-9bdb-9094bf94ec1c,montevideo-medicina-estetica,DAYANNA RABUÑAL,dayannarabunal.com,A,0,0.33,14402.675477566703,1419.4999999999982,0,,False,,,,sin_cobertura
+dade6ee1-13d6-4277-a792-024f9c0cfa5f,montevideo-medicina-estetica,Depilación Láser Uruguay,depilasionlaseruruguay.com,A,0,0.62,12062.58130355894,49,0,,False,,,,sin_cobertura
+e2040674-bbb9-43c0-9a3c-b5c82dd4896b,montevideo-medicina-estetica,Depilación Laser Definitiva y Estética | Clínica Jamelia,clinicajamelia.com,A,0,0.8,1819.04468933397,437,0.0005346278278928482,,True,2922,,,
+052e0c9c-2a90-42ee-9107-74bde067c871,montevideo-medicina-estetica,DepiLife,depilife.com.uy,A,0,0.56,12633.49102100599,428,0.00026961763372454115,,False,,,,sin_cobertura
+e238e5cc-ad05-446d-a555-4cd4e86cb8a1,montevideo-medicina-estetica,DepiLife,depilife.com.uy,A,0,0.56,12633.49102100599,428,0.00026961763372454115,,False,,,,sin_cobertura
+a68f03f8-c04d-42ad-82ee-dc0c8e335c66,montevideo-medicina-estetica,DepiLife,depilife.com.uy,A,0,0.56,12633.49102100599,428,0.00026961763372454115,,False,,,,sin_cobertura
+05363239-b522-4980-a96d-8e303e58e35e,montevideo-medicina-estetica,DepiLife,depilife.com.uy,A,0,0.6,9931.59440891952,323,0.013868961939263232,,False,,,,sin_cobertura
+323622f2-a3a6-47c9-bf89-6b71d7fca843,montevideo-medicina-estetica,Dermocel CosmetologiaMedica,dermocel.com.uy,B,1,0.95,2732,0,0.03330912446955587,,False,,,,sin_cobertura
+6f8b830b-e2a2-4493-b5c0-3a2529d10e18,montevideo-medicina-estetica,DepiLife Tres Cruces,depilife.com.uy,A,0,0.51,8328.543782739092,543.5,0.013735798156599893,,True,1521,126,,
+bb4dfd47-a2de-4ec9-8308-39213ed90e9f,montevideo-medicina-estetica,Dermatólogo en Montevideo Dra. Gimena Vidal,bit.ly,A,1,0.42,23622.379778709364,531.5,0.008869212745947687,,True,2405,127,,
+f60f97aa-b615-49d1-9e4e-a0a0f8e8415c,montevideo-medicina-estetica,Dermoliss (Lylián Browarski) - Cosmetología Médica,pielsaludable.com.uy,A,0,0.79,3543.519253716073,0,0,,False,,,,sin_cobertura
+a87d570f-dcf8-4dc1-a7b7-439dad3389e0,montevideo-medicina-estetica,Dermokare Medicina y estética,dermokare.uy,A,34,0.61,6181.033552121042,75,0,,False,,,,sin_cobertura
+6412f161-410f-4a44-b848-8b716f3fcb72,montevideo-medicina-estetica,Divina Estetica By Noelia,1122.com.uy,A,0,0.71,5130.287391275682,295.5,3.487270931865768e-06,,True,1341,172,,
+09440390-29b0-4bce-9b2d-b143c421cdc7,montevideo-medicina-estetica,Doctora Caplan,dracaplan.com,A,0,0.72,3301.0440871066166,449.4999999999991,0.020525579051321338,,False,,,,sin_cobertura
+eeb8d87b-2a28-426b-b6c3-6b118c7e7c79,montevideo-medicina-estetica,Dra. Camila Eustathiou - Medicina Estética,instagram.com,C,9,,,,,HTTP Error 500: Internal Server Error,True,3748,304,,
+1dabdf3d-4c35-4308-b7f3-33a76a514d58,montevideo-medicina-estetica,Dra. Adriana Mazzullo Clínica Dental,clinicamazzullo.com,A,0,0.82,3301.5618198706316,0,0.1517669828125716,,False,,,,sin_cobertura
+bb53b79e-6e8d-4e7c-ac8b-a7a882b50a3c,montevideo-medicina-estetica,Dra. Beatriz Manaro,dramanaro.com,A,0,0.58,11504.879187738736,164,0.003395519009440952,,False,,,,sin_cobertura
+072e5bd3-94a8-4577-a1fc-b9d1eecaaa2e,montevideo-medicina-estetica,Dra Denisse Delgado,denissedelgado.uy,A,0,0.56,9708.905249444826,137.0000000000009,0.1601049679905595,,False,,,,sin_cobertura
+02cd6417-704d-4e0f-9c92-2c474c5bbd30,montevideo-medicina-estetica,Dra. Mariana Vlaeminch /Medicina estética y láser,wa.me,B,17,0.95,2416.026516254977,21,1.583891334906054e-05,,True,4911,139,,
+259ae8b5-62d4-4c4b-998f-147a2c19bdeb,montevideo-medicina-estetica,Dra. Margarita Ramirez,margaritaramirez.uy,A,0,0.83,2770.1695634742737,16,0.0001456646987760476,,False,,,,sin_cobertura
+5de6087a-694b-4679-8445-aa1634e29878,montevideo-medicina-estetica,Dr. Martín Fernández Galup - Cirujano Plástico,artemclinic.com,A,0,0.95,1773.18854,0,0.01062011234247394,,False,,,,sin_cobertura
+78e32a2c-2610-4e74-a39c-a3418a0a3a1a,montevideo-medicina-estetica,Elisadepilaciones (Sistema Español),elisadepilaciones.simplybook.me,A,0,0.37,20487.4625327548,984,0.09914547308823851,,False,,,,sin_cobertura
+cbb84171-3986-4282-8ed9-02666c61274e,montevideo-medicina-estetica,Duam Dermoestética Uruguay,duam.com.uy,A,0,0.65,8102.110501726631,179.5,0.003757517407628712,,True,1384,150,,
+f55e7b5e-aa5b-4edb-95dd-c26c2edb1222,montevideo-medicina-estetica,EMME Cosmetologia Cientifica,facebook.com,A,0,,,,,HTTP Error 500: Internal Server Error,True,3487,274,,
+71e157f2-19fb-4975-ab88-f33c25b0ca82,montevideo-medicina-estetica,ElyCare Studio - Cosmetología,elycarestudio.com,A,0,0.68,8620.05473004866,3,0.007242669224132765,,False,,,,sin_cobertura
+bf57cc56-d421-4f6a-87b3-3540995883f0,montevideo-medicina-estetica,Dr. Manuel Alvarez Antiga,drmanuelalvarezantiga.com,A,4,0.5,14140.527194911403,269,0,,False,,,,sin_cobertura
+4543911b-7ce6-4f96-9c17-ab6b28bfdbc8,montevideo-medicina-estetica,Erika Nails,erikastudio.koob.uy,A,0,0.77,4039.7033460337443,9,0.0002812625497408173,,False,,,,sin_cobertura
+11ff46bd-80e6-4b53-a652-ebf669622d36,montevideo-medicina-estetica,Essentia estética,book.plandok.com,A,0,0.43,10934.261334364099,728.5,0.001090089918729461,,True,3519,279,,
+34563739-d273-48ab-87b0-df3f9550d66a,montevideo-medicina-estetica,Escuela y salón de belleza Geraldine Meira,geraldinemeira.com,A,0,0.48,12405.29944659973,54,0.206407507455631,,False,,,,sin_cobertura
+ffaae643-a418-441b-926b-24c6eaff3f8b,montevideo-medicina-estetica,ESTETICA DENTAL,m.facebook.com,A,0,,,,,HTTP Error 500: Internal Server Error,True,3652,268,,
+50542629-46d7-4d46-aa0b-f4ffa1525cd3,montevideo-medicina-estetica,Estética con Salud,facebook.com,A,0,,,,,HTTP Error 429: Too Many Requests,True,3487,274,,
+fc869094-cfcc-4ca4-9851-ed3cd280e848,montevideo-medicina-estetica,Estética Cephra,agendapro.com,A,0,0.42,8384.50239568783,1589.0000000000018,0,,True,1948,289,,
+f15c7d86-bd4f-4709-926b-1035218c9b2f,montevideo-medicina-estetica,Estética Espacio Hifu,espaciohifu.com,A,0,0.56,16289.597312014346,391.5,0.014617465041905682,,True,3056,106,,
+9f9da5cc-87a0-4467-88f2-186d9e3995fd,montevideo-medicina-estetica,Estética Fany,esteticafany.site.agendapro.com,A,0,0.24,23497.397927223363,397,0.9090541232798097,,False,,,,sin_cobertura
+784a548d-3c0c-49dc-8b9e-d93dd75cb83c,montevideo-medicina-estetica,Estética Pia Brajus,esteticapiabrajus.com,A,0,0.68,5693.040984999999,0,0,,False,,,,sin_cobertura
+99b5ae35-6407-4416-8def-bd51b9c1558e,montevideo-medicina-estetica,Estética VM,esteticavm.com,A,0,0.67,3336.9431869634805,0,0.3827460510328068,,False,,,,sin_cobertura
+e376ac1e-fc11-465a-907b-94235bef62b8,montevideo-medicina-estetica,Estética Integral ASTI,centrodeesteticaintegralasti.site.agendapro.com,A,0,0.38,9305.001914439192,2397.999999999999,0,,False,,,,sin_cobertura
+1ba7338b-2b58-42b5-8c59-0ae909ad925f,montevideo-medicina-estetica,Estética Yai,esteticayai.com.uy,A,0,0.57,16981.02455867771,159.5,0.036958072027694966,,False,,,,sin_cobertura
+17a600e9-1537-4079-b88c-310566490409,montevideo-medicina-estetica,estudio x PAO CID,paocid.com,A,0,0.63,11701.075354412873,130,0.0002659056123748899,,False,,,,sin_cobertura
+9f72bedf-f18f-401d-b0a0-61d5e1506ddf,montevideo-medicina-estetica,Fillers Medicina Estética | Armonización Facial en Uruguay,fillers.uy,A,14,0.86,3306.7083658647825,0,0.004548190553221995,,True,4429,,,
+b0a3251d-7e0a-4bf5-910d-508133cef203,montevideo-medicina-estetica,Eugenia Brandes Centro de Terapias Alternativas - Ciudad Vieja,eugeniabrandes.com,A,0,0.55,21826,102,0,,False,,,,sin_cobertura
+90ea0a94-7f73-4592-a584-4ca9335d5533,montevideo-medicina-estetica,Gardenia Estética de piel,gardeniaestetica.com,A,0,0.69,33180.490626479506,186,0,,False,,,,sin_cobertura
+f28fcf7c-4707-4d51-bbba-6e3c74888af6,montevideo-medicina-estetica,GC STUDIO,gcstudio.koob.uy,A,0,0.65,12614.55550775925,7,0.006690830015964908,,False,,,,sin_cobertura
+d39fa582-2a5a-45bd-b58e-9ab68d09214a,montevideo-medicina-estetica,GILUEST Estética,facebook.com,A,0,,,,,HTTP Error 500: Internal Server Error,True,3487,274,,
+c192a075-53f9-4b1e-89f3-5c691ae7b4f0,montevideo-medicina-estetica,Futura Estetica,futuraestetica.com.uy,A,4,0.56,10657.00670297804,211.5,0.157958687727825,,False,,,,sin_cobertura
+b4f37b6f-1303-43e6-a498-06f030b6260d,montevideo-medicina-estetica,Gemini Studio By Lu,geministudiobylu.setmore.com,A,0,0.4,17913.049340509046,1263,0,,False,,,,sin_cobertura
+3c9578ff-d870-48be-be5e-65eb7ddb46d7,montevideo-medicina-estetica,Giovana Cóppola - Estética Avanzada,giovanacoppola.com,A,0,0.6,10875.809279028133,112.99250667566412,0,,False,,,,sin_cobertura
+0a1890b4-d697-45ee-9d3d-4d05e93e6fb5,montevideo-medicina-estetica,Giu studio,book.weibook.co,A,0,0.46,12814.589821192403,689,0.09504867353615867,,True,2856,752,,
+50a7e158-84c3-4281-8151-26bc3b1358e5,montevideo-medicina-estetica,Golden Studio(barberia- estetica femenina),book.weibook.co,A,0,0.49,12736.069961196847,597.3488446614156,0.09588777804513608,,True,2856,752,,
+cf2436b9-3dd4-4982-b00c-2f072767421b,montevideo-medicina-estetica,Harmony by Lola,harmonybylola.com.uy,A,9,0.58,15308.926866534228,109,0,,False,,,,sin_cobertura
+77fd6233-cd6d-4029-a771-0a84a7edec8d,montevideo-medicina-estetica,HARTWICH MEDICINA ESTÉTICA,hartwichmedicinaestetica.com.uy,B,2,,,,,HTTP Error 400: Bad Request,False,,,,sin_cobertura
+5efd4825-936c-468b-8881-ab2ab6b5f532,montevideo-medicina-estetica,Help! Centro Estético,agendarme.com.uy,A,1,0.73,4502,0,0,,True,4645,206,,
+cfe91f0c-ec70-43fc-9518-1ab7c5a3173b,montevideo-medicina-estetica,HP Estudio de belleza,book.weibook.co,A,0,0.46,12814.589821192403,689,0.09504867353615867,,True,2856,752,,
+5bca5b20-7655-4a61-8094-c516d8167553,montevideo-medicina-estetica,Gretta - The Beauty Lab,fresha.com,A,0,0.48,5176.047892753121,2131.000000000002,0,,True,2208,194,,
+9ae20ffe-2447-41d1-b1ed-ed095e28a950,montevideo-medicina-estetica,Joaquín Espino maquillaje integral,facebook.com,A,0,,,,,HTTP Error 429: Too Many Requests,True,3487,274,,
+11e3459b-c212-48d9-9aa6-9521a7a70103,montevideo-medicina-estetica,Henko Estética Integral,henkoestetica.com,B,1,0.49,10173.173916827542,194,0.21561815891979444,,False,,,,sin_cobertura
+05779ef7-9340-4f3a-b593-a0c29426e6c2,montevideo-medicina-estetica,Kattlen_Viettro_Estética 👑🌸🌼,facebook.com,A,0,,,,,HTTP Error 429: Too Many Requests,True,3487,274,,
+ad2f579a-afb9-4f49-8233-5d581f1897c7,montevideo-medicina-estetica,Iara Esteticista,iaraesteticista091018425.my.canva.site,A,0,0.56,9901,74.5,0,,False,,,,sin_cobertura
+0a7eab60-bb14-4da4-96aa-783cd5852b0d,montevideo-medicina-estetica,KADIN - Peluquería y Estética,kadinuruguay.com.uy,A,1,0.62,14071.639850000005,0,0.00039969487757860204,,False,,,,sin_cobertura
+1c17784d-2bdc-41c4-944b-f79b5f7da3f3,montevideo-medicina-estetica,KerenMartinez.uy Peinados y Maquillaje,keren.uy,A,0,,,,0.01124429223749406,sin_auditorias,False,,,,sin_cobertura
+db4f566b-5ed5-499a-bb62-579cdfcb88eb,montevideo-medicina-estetica,Kirenia Level Up,1122.com.uy,A,0,0.73,2337.8420162267307,699,3.487270931865768e-06,,True,1341,172,,
+a135aaa2-121c-42e4-bc63-09d149ab0957,montevideo-medicina-estetica,Kikka,linktr.ee,A,0,0.38,7091.463817859108,1172,0.1045527035236938,,True,2860,268,,
+bc47601f-f6f0-41ac-a263-1378506d738f,montevideo-medicina-estetica,L'acqua Beauty. Estética.,linktr.ee,A,0,0.38,7091.463817859108,1172,0.1045527035236938,,True,2860,268,,
+cb8e6f54-9d15-48c3-9608-477c147ed764,montevideo-medicina-estetica,Kinesiología Estética,kinesiologiaestetica.site.agendapro.com,A,0,0.38,9040.386719830502,2434,0,,False,,,,sin_cobertura
+72c11cf5-a59b-45d9-93e1-4a25f8cc0209,montevideo-medicina-estetica,LC Estilista Profesional,ig.me,A,0,0.45,16121.507212951488,1169,0.0556598049101692,,False,,,,sin_cobertura
+d1acba03-6518-4d0a-a536-9b3021e5743a,montevideo-medicina-estetica,LA CROIX CLINIC By Lizet Lacroix | Nanopigmentación | Nanoblading,lacroix.com.uy,A,0,0.5,14104.234768209211,434,0,,True,4721,70,,
+0a978467-7c71-4436-98ef-f5aebe32aff1,montevideo-medicina-estetica,Lecanat,lecanat.com.uy,A,0,0.55,12156.019996208463,0,0.05889363659893479,,False,,,,sin_cobertura
+cc56280e-7ca7-4644-bd3a-a541675b6068,montevideo-medicina-estetica,Lifting de pestañas & cejas,link.agendapro.com,A,0,0.39,10735.740650793952,1367.5,0,,True,2910,120,,
+2ea04659-e9fb-44ac-9ddf-80f71ea3e22b,montevideo-medicina-estetica,Lipolaser MVD,lipolaser.com.uy,A,1,0.54,7008.181276967096,285.9999999999982,0,,False,,,,sin_cobertura
+5c02f024-d125-4cf8-839f-f94c4bbfca30,montevideo-medicina-estetica,LIVE Salud y Estética Integral,liveestetica.com.uy,A,5,0.46,3185.913733472698,390.2296271512887,0.6392345482674286,,False,,,,sin_cobertura
+06cb15ed-e5e0-4e1c-ab4e-9440d8d56681,montevideo-medicina-estetica,LU MONTERO ESTILISTA,1122.com.uy,A,0,0.37,12447.732094402454,1005.8763489652174,0,,True,1341,172,,
+ffa30e39-7935-451b-bf73-f7b29fa4e0e6,montevideo-medicina-estetica,Malva Depilación y Spa de Uñas,malva.uy,A,0,0.61,6281.334419749218,587,0,,False,,,,sin_cobertura
+16b79e73-2430-4398-aab9-c3a7a9edbf54,montevideo-medicina-estetica,MALVA,malva.uy,A,0,0.61,6281.334419749218,587,0,,False,,,,sin_cobertura
+73aa09cf-2546-4ef6-b923-6f0664db2fcb,montevideo-medicina-estetica,LMAX Studio | Alisados Premium,agora.red,A,0,0.64,6172.19022279366,309.5,0,,True,3003,217,,
+17c2d002-92ca-4c75-9148-81412a18dcde,montevideo-medicina-estetica,MA Medicina Estética,maestetica.uy,A,1,0.5,8121.5,3,0.822975567252406,,False,,,,sin_cobertura
+6fa75846-957e-4c1d-9499-f722c84b0e46,montevideo-medicina-estetica,Manon Clínica Estética y Dermatología,esteticamanon.com,A,1,0.99,1810,79,0.0008869074782562179,,False,,,,sin_cobertura
+922dfdf3-8a47-4c7b-88fb-293740bf3338,montevideo-medicina-estetica,Mantra Medicina Estética,instagram.com,C,5,0.55,14150.00416711275,717,0.0556598049101692,,True,3748,304,,
+c69c147b-9bad-4afe-bb10-239e26093f08,montevideo-medicina-estetica,María Salón de Belleza,facebook.com,A,0,,,,,HTTP Error 429: Too Many Requests,True,3487,274,,
+584309ea-c39f-4690-b441-d8685940a598,montevideo-medicina-estetica,MARTINEZ Centro Estético Unisex,facebook.com,A,0,0.82,3749.0584918533864,5.5,0,,True,1104,494,,
+8cd37050-1ec4-4586-aafa-09ddd99abdb9,montevideo-medicina-estetica,María Beauty,mariabeauty.uy,A,0,0.93,2416.3103076125653,141.0000000000009,0.001039032715698371,,False,,,,sin_cobertura
+0ae41d03-42bb-4a38-a35c-c7ee935dbce6,montevideo-medicina-estetica,Medicina Estética Dra. Ximena Mato Weigel,instagram.com,C,8,0.55,14150.00416711275,717,0.0556598049101692,,True,3748,304,,
+abfd184e-1a45-40b1-9fe7-38f59c432289,montevideo-medicina-estetica,MD Clínica Estética,mdclinicaestetica.company.site,A,1,1,755,0,0,,False,,,,sin_cobertura
+a8d79461-7fd2-4848-917b-12372cd8da78,montevideo-medicina-estetica,"Martu Farías Makeup Studio (Maquillaje, peinado, uñas, pestañas y cejas)",zalon.app,A,0,0.87,3184.02931172507,203,0.02419624251666889,,False,,,,sin_cobertura
+47aad312-84f1-44cd-855a-5583d9b77027,montevideo-medicina-estetica,MEDICLINIQ,medicliniq.uy,A,44,0.57,11086.948137286869,159,0,,False,,,,sin_cobertura
+b453e6b3-35c0-46e4-a78a-79022c3210cf,montevideo-medicina-estetica,Moon Estética Corporal,moonesteticauy.my.canva.site,A,0,0.74,10653,0,0,,False,,,,sin_cobertura
+4caa32be-c7cc-4772-9e56-70a4e1b7f36b,montevideo-medicina-estetica,Mi Beauty Studio,instagram.com,C,1,0.52,14770.000189117183,696.5,0.0556598049101692,,False,,,,sin_cobertura
+38606b26-20e9-4a6e-a864-ca31f140c7a4,montevideo-medicina-estetica,Medis Group,casmu.com.uy,A,0,0.48,16796.850536274273,291,0.06172153622208261,,True,2380,147,,
+143fa725-143f-4f75-b587-956b0154383c,montevideo-medicina-estetica,Murillo Medicina Estética,murillomedicina.com,A,38,0.85,3821.2680891564764,0,0.009676829799781659,,False,,,,sin_cobertura
+2341637c-0d6f-43e1-9e59-0fa7e892b32a,montevideo-medicina-estetica,Muna Estética,munaestetica.site.agendapro.com,A,0,0.24,25748.895854405462,423,1.049377837002015,,False,,,,sin_cobertura
+ed6d0c95-199d-4235-a30a-90dbc162fb7c,montevideo-medicina-estetica,Nail Bar by Amén,amenspa.com,A,0,0.64,3158.295220304869,603.5,0.01585426330566406,,False,,,,sin_cobertura
+74c3dcb0-5c80-4aed-b5aa-d37a403cffb3,montevideo-medicina-estetica,NailsbyAri,agora.red,A,0,0.86,3661.106719449538,42.5,0.006451268243292647,,False,,,,sin_cobertura
+313bfaf8-9f53-46b1-9ccd-ea91adf9bb80,montevideo-medicina-estetica,Nails Maria vargas,1122.com.uy,A,0,0.78,3625.6367610760126,293,3.487270931865768e-06,,True,1341,172,,
+e4b1732c-a192-4949-b8a7-5a549b21b6f2,montevideo-medicina-estetica,MVD Smile odontología,mvdsmile.com,A,0,,,,,The read operation timed out,False,,,,sin_cobertura
+f1af7d12-7566-4bed-a358-07c1c405e763,montevideo-medicina-estetica,Natural Beauty,naturalbeauty.site.agendapro.com,A,0,0.24,23422.39586271321,418,1.4145588009946894,,False,,,,sin_cobertura
+e9ce940a-fc1c-4e95-b9a2-828c1c69d71a,montevideo-medicina-estetica,Oh Lalá Nails,ohlalanails.com,A,0,0.71,10338.263320262316,58,0.0003647407004328696,,False,,,,sin_cobertura
+318b1c66-435f-40fc-acf1-29477ce9bf73,montevideo-medicina-estetica,Odontoestética Consultorio Tres Cruces,odontoestetica.uy,A,0,0.87,2979.7134776643584,0,0.0003375086094527752,,True,2846,,,
+4d1bf620-184f-4ed7-8b9f-db7ea80233cf,montevideo-medicina-estetica,Odonata Boutique SPA,odonataspa.com,A,2,0.67,3828.003042876473,543.5000000000018,0.006340932846069336,,False,,,,sin_cobertura
+8781925e-3b90-47be-ba1c-d2938151f3b3,montevideo-medicina-estetica,Patricia Prieto Terapeuta,facebook.com,A,0,,,,,HTTP Error 429: Too Many Requests,True,3487,274,,
+59dcb0a0-b754-4efa-af3f-a8c5aa178010,montevideo-medicina-estetica,PAO • Academia de Cejas,agora.red,A,0,0.97,2551.1166419411065,40,0.006451268243292647,,True,3003,217,,
+4aa4917d-1007-4aaf-a40f-41390b248998,montevideo-medicina-estetica,Pauli Pocitos Estética & Masajes,zalon.app,B,1,,,,,HTTP Error 400: Bad Request,False,,,,sin_cobertura
+bff07ad1-c118-49cc-9df4-8d6afa8817cb,montevideo-medicina-estetica,Peluquería a domicilio Ale Fonseca,facebook.com,A,0,,,,,HTTP Error 429: Too Many Requests,True,3487,274,,
+104f21e7-4bf0-46ca-bfe3-bfa968274e33,montevideo-medicina-estetica,Pau Fasola Cosmetología Médica Integrativa,paufasola.com,A,0,0.56,13231,26,0,,False,,,,sin_cobertura
+47f01b59-215b-45c9-98be-db237df5f59b,montevideo-medicina-estetica,Peluquería Maira Estilista (Estetica Integral Unisex),mairaestilista.com,A,0,0.88,3795.6038019530624,15.5,0,,False,,,,sin_cobertura
+d93cf29f-b78c-4bdc-8de9-c7fca3f414e1,montevideo-medicina-estetica,PELUQUERIA Y SPA DCD DIANITA UÑAS BELLAS,1122.com.uy,A,0,0.97,1565.86381,0,0,,True,1341,172,,
+7ca228b2-0c04-4fd2-9cfb-77c45674fa33,montevideo-medicina-estetica,PrAna Estética Capilar,facebook.com,A,0,,,,,HTTP Error 429: Too Many Requests,True,3487,274,,
+05fa0428-1c46-4860-ad66-3f5156a7601b,montevideo-medicina-estetica,PATO_STUDIO,bio.site,A,0,0.38,8133.0556566004025,353,0.3273961302517412,,True,2860,202,,
+317a0d7a-d973-42e0-b942-01c64d03a872,montevideo-medicina-estetica,PICK UP FABULASH,fabulash.com.uy,A,0,0.6,5755.292948501097,232.5,0.08282501791517272,,False,,,,sin_cobertura
+80d261ae-e0f6-4452-9b69-ece8171ea184,montevideo-medicina-estetica,Privilege,privilege.com.uy,A,10,0.98,2281,4,0,,False,,,,sin_cobertura
+ef295a6c-fff3-4af0-8bb9-a316d7bc0379,montevideo-medicina-estetica,Raquel Torres,m.facebook.com,A,0,0.93,2792.425454860172,7,0,,True,3652,268,,
+c7893eec-7b13-44c3-b612-20b7a25f4a4d,montevideo-medicina-estetica,Pro Beauty Studio,agora.red,A,0,0.9,3181.1016780816644,67.5,0.006451268243292647,,False,,,,sin_cobertura
+a91ee2e7-0821-43ee-9ec9-3163d8f33a93,montevideo-medicina-estetica,Pura Estética,instagram.com,C,2,0.51,14919.002945201057,738.5,0.0556598049101692,,False,,,,sin_cobertura
+73540de4-401f-4dfc-b0e2-9ce500b348a3,montevideo-medicina-estetica,REDESCUBRI TU SONRISA Odontologia Integral,facebook.com,A,0,,,,,HTTP Error 429: Too Many Requests,True,3487,274,,
+25515c7c-3062-434b-b96f-84928a9119ff,montevideo-medicina-estetica,RHODIUM PLASTIC SURGERY,rhodiumplasticsurgery.com,B,1,0.73,5157.490985988552,138.5,0,,False,,,,sin_cobertura
+031a5853-8cb2-4979-b434-605322ef3e77,montevideo-medicina-estetica,RELAX ESTÉTICA,relaxesteticacentro.com,A,2,,,,,HTTP Error 500: Internal Server Error,False,,,,sin_cobertura
+24602277-3f57-4e47-a9ea-ca9ac2fd7753,montevideo-medicina-estetica,Ritual Skincare Studio,ritualskincare.koob.uy,A,0,0.65,7354.5537665533775,6,0.006690830015964908,,False,,,,sin_cobertura
+69df45f2-6887-4f8b-be81-dfd677e9ff3e,montevideo-medicina-estetica,Rofi Estética,fresha.com,A,0,0.47,5176.086489545213,1972.5000000000018,0,,True,2208,194,,
+29a919d4-f34e-4229-964b-4ea94111b8de,montevideo-medicina-estetica,RH studio uy,fresha.com,A,0,0.47,5176.086489545213,1972.5000000000018,0,,True,2208,194,,
+fe1c5586-361c-4ffc-a6cc-a0b7a8373ba6,montevideo-medicina-estetica,Salud y Estética,saludyestetica.uy,B,12,0.73,5006.513770537751,178.5,0.0004892609986059319,,False,,,,sin_cobertura
+3485f95a-40ae-4f78-b062-3dfb3e1bce65,montevideo-medicina-estetica,Sara Centro Estético,centroesteticosara.netlify.app,A,0,0.74,5061.709753801404,35,0.0001444898823171605,,False,,,,sin_cobertura
+1a185987-0911-4ded-86d8-b174bdc1fe96,montevideo-medicina-estetica,Sandra depilaciones,sandradepilaciones.com.uy,A,0,0.54,7801.633876927922,3.5,0.2214208439304144,,False,,,,sin_cobertura
+3ebfe215-268c-44b8-a0bd-4f835aba9bd3,montevideo-medicina-estetica,Sentir Centro Estetico,sentircentroestetico.koob.uy,A,0,0.66,12851.056885367363,26,0.006688110166364922,,False,,,,sin_cobertura
+70a51f1d-b837-454b-81c7-c134d5f8b497,montevideo-medicina-estetica,Siena Medicina Estética,sienaesthetic.com,A,5,0.77,3637.5,0,0.01666201836068336,,False,,,,sin_cobertura
+6db9be6a-b807-4f1d-98b2-d39001265ca3,montevideo-medicina-estetica,Skin by Nicole Cosmetóloga,agora.red,A,0,0.94,2851.0402517582943,91,0.006451268243292647,,True,3003,217,,
+2d45b827-2344-4859-b074-8a8cd9a6fad3,montevideo-medicina-estetica,Simétrico Estudio Montevideo - perfilado de Cejas & Estética Facial,simetricoestudio.setmore.com,A,0,0.4,11651.028323792732,1428,0,,False,,,,sin_cobertura
+98a47af7-5af4-4172-a503-54c676f439f0,montevideo-medicina-estetica,Sofi Skin Care,sofiskincare.koob.uy,A,0,0.64,9554.06178979969,72,0.006690830015964908,,False,,,,sin_cobertura
+fdc7a316-bbba-4b8d-aafb-523883feeed5,montevideo-medicina-estetica,SkinCare Medicina Estética,skincare.com.uy,B,15,0.25,20896.15826515004,523,0.4543806475491031,,False,,,,sin_cobertura
+927a7e6c-ead3-4c7a-a533-3e0f3afb5e5a,montevideo-medicina-estetica,SkinCare Uy,skincare.com.uy,B,3,0.34,17401.308218377497,330.5,0.4543806475491031,,True,,,,
+665238dc-c136-4e79-a120-3a6263f73e17,montevideo-medicina-estetica,STUDIO BY FLOR,wa.link,A,0,0.93,2956.5,3,0,,False,,,,sin_cobertura
+22a8dcb9-cc6f-4cb0-a30c-d31c5af29ae8,montevideo-medicina-estetica,Studio Lia,studiolia.onhercules.app,A,0,0.63,26633.91980925371,189.00000000000045,0,,False,,,,sin_cobertura
+d0cd2a67-6d51-4ee9-a0dd-f5a6db4eef3c,montevideo-medicina-estetica,Tanning House | Bronceado Orgánico & Spray Tan,tanninghouse.uy,A,0,0.77,4756.5,5,0,,False,,,,sin_cobertura
+c807840b-8a95-467c-97b0-16f53c40e881,montevideo-medicina-estetica,STYLO SIGLO XXI,stylosiglo21.com.uy,A,0,0.65,7890,91,0.1005848955936817,,False,,,,sin_cobertura
+2cc051fb-707b-4fb7-89e9-decc83508ad6,montevideo-medicina-estetica,Urban Skin / Forma Urbana,formaurbana.skin,A,0,0.37,15359.681143534432,322.5,0.2531107159967162,,False,,,,sin_cobertura
+7eb5b985-9af4-4ba8-9e1f-4f92444582ea,montevideo-medicina-estetica,Unika Beauty Studio,unika.uy,A,0,0.67,6301.289211517521,54,0.0001954300628337576,,False,,,,sin_cobertura
+04ce32e3-1547-4b9f-aa78-31151d492d3f,montevideo-medicina-estetica,ULTIMATUM DEPILACION,ultimatum.com.uy,A,0,0.63,5317.515926358108,0,0,,False,,,,sin_cobertura
+6708251e-af25-44d7-8909-89704a541956,montevideo-medicina-estetica,Valkirias,facebook.com,A,0,,,,,HTTP Error 429: Too Many Requests,True,3487,274,,
+48aad911-39b7-429b-890f-fff1ca540b53,montevideo-medicina-estetica,UruSmile Clínica de Estética Dental,urusmile.com.uy,A,0,0.51,10081.304217220899,394,0.00010450054552514362,,False,,,,sin_cobertura
+12db74db-4238-4c40-ac42-56617198f52c,montevideo-medicina-estetica,VAIG Depilación Láser Definitiva y Estética Integral Para Hombres y Mujeres,vaigdepilacionlaser.com,A,0,0.82,3256.097830627692,315.9899146187813,0,,False,,,,sin_cobertura
+4c69f8c5-fbab-4f8f-8716-b2d42feb8976,montevideo-medicina-estetica,VARÓNICO Estética Masajes y Depilación Láser Masculina,depilacionlasermasculina.com,A,0,0.59,5674.888291250016,552,0,,False,,,,sin_cobertura
+df16095c-60c2-4503-925e-b04b4f891644,montevideo-medicina-estetica,vialaser depilacíon láser,vialaser.uy,A,0,0.88,3539.5524793215686,134.5,3.670839503043988e-05,,False,,,,sin_cobertura
+35fe1179-2fa1-493f-867a-4132c55fdb7a,montevideo-medicina-estetica,Vianova Estética,vianova.uy,B,2,0.62,7702.075182992073,185.5002273830578,0,,False,,,,sin_cobertura
+0cf19c51-6323-4e5e-b9da-957e08be728d,montevideo-medicina-estetica,We_nosotras Centro Estético_Peluquería,facebook.com,A,0,,,,,HTTP Error 429: Too Many Requests,True,3487,274,,
+8365e068-162e-47bb-bafe-8978137b42e5,montevideo-medicina-estetica,Virginia Varela Studio,virginiavarelastudio.uy,A,1,0.7,5098,11,0.004100761240124275,,False,,,,sin_cobertura
+a53fdd7f-5811-4d74-b177-6a38f778cf44,montevideo-medicina-estetica,Wonder Studio,sites.google.com,A,0,0.63,5419.49732992616,228,0,,True,2751,145,,
+aa059262-8d02-4406-a010-0437c53bca68,montevideo-medicina-estetica,VS Spa de Manos y Pies,vsspa.site.agendapro.com,A,0,0.2,23047.3958544325,556,1.274527139186078,,False,,,,sin_cobertura
+16d201e7-a404-4131-8da4-03cbac9fa572,montevideo-medicina-estetica,YOU Studio,youstudiouy.com,A,0,0.76,4098.231019869357,0,0,,False,,,,sin_cobertura
+554d6b13-632b-4625-83a6-3b5d9f5693c0,montevideo-medicina-estetica,ZenPies Podología | Montevideo,zenpies.com,A,0,0.66,6941.4490433212,197,0,,True,2351,,,
+4352ab02-0c92-43aa-8c80-4764e1a299a9,montevideo-medicina-estetica,ZeGa Studio,zegastudio.setmore.com,A,0,0.49,4562.50205252988,1108.5,0,,False,,,,sin_cobertura
+dad7eb6e-33a4-4a12-ad0f-e38de062b26c,montevideo-medicina-estetica,Yida Pérez López® Manicura & Pedicura Cuban style,linktr.ee,A,0,0.4,6789.66738876151,1048,0.1045527035236938,,True,2860,268,,
+db45a8b5-776f-4bd1-b654-4c7be21b2e24,montevideo-medicina-estetica,Ziba Studio,bigu.ai,A,0,0.97,2328,141.5,0,,False,,,,sin_cobertura

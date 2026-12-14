@@ -1,0 +1,97 @@
+{
+  "completed_at": "2026-08-15T09:20:47.123200Z",
+  "elapsed_seconds": 27.127,
+  "http_status": 200,
+  "prompt": "Busco un colchón matrimonial cómodo y en oferta en México.",
+  "prompt_index": 22,
+  "request": {
+    "country": "MX",
+    "include": {
+      "ads": true
+    },
+    "prompt": "Busco un colchón matrimonial cómodo y en oferta en México."
+  },
+  "response_headers": {
+    "access-control-allow-credentials": "true",
+    "access-control-allow-headers": "DNT,X-CustomHeader,Keep-Alive,User-Agent,X-Requested-With,If-Modified-Since,Cache-Control,Content-Type,Authorization",
+    "access-control-allow-methods": "GET, POST, PUT, DELETE, OPTIONS",
+    "access-control-allow-origin": "*",
+    "access-control-max-age": "1728000",
+    "connection": "keep-alive",
+    "content-length": "3541",
+    "content-type": "application/json; charset=utf-8",
+    "date": "Sat, 15 Aug 2026 09:20:47 GMT",
+    "etag": "W/\"dd5-1z5XhRnFlrUEo6cBpVmHJUV7X4k\"",
+    "strict-transport-security": "max-age=31536000; includeSubDomains",
+    "x-concurrency-current": "4",
+    "x-concurrency-limit": "20",
+    "x-concurrency-remaining": "16",
+    "x-credits-charged": "9",
+    "x-credits-remaining": "236375",
+    "x-latency-ms": "26720",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "1000",
+    "x-ratelimit-remaining": "999",
+    "x-request-id": "30dc3f6c-0e99-4aac-a20a-746d364ae152"
+  },
+  "response_json": {
+    "result": {
+      "ads": [
+        {
+          "adsResponseIndex": 3,
+          "brand": {
+            "favicon": null,
+            "name": "FarEye Technologies",
+            "url": "https://fareye.com/?utm_source=paid_display&utm_medium=chatgpt_ads&utm_campaign=amer_brand_kw_aug_2026_Brand_kw_generic&oppref=gAAAAABqgC9onIuv_WXjxbf9Xek8jLLzEEJfZMpsDvIxcT1-VEbiWp9VUF4TmECsJ0fjLMq0sU24VPTbuGAOXbVLGVGd84f6FxHcuVx0jz_EX1LJqYeZkt0w&olref=gAAAAABqgC9orcvrhU-c6mroAXlLtiRhl-KK71OSgCIqg5XvbpqObNplPqnD_ZAN5kj8DzooSK7gjjknuGDtWua6rPaqWRt4MbCWgF8owip3j_SGan6iNhRpEFLCZSMvoDRFvvJ4kCpvySu1PBarOKT0KcwI7CW-KQw"
+          },
+          "cards": [
+            {
+              "body": "Optimize routing, dispatch, and delivery execution with FarEye's enterprise logistics platform.",
+              "image": "https://bzrcdn.openai.com/3d48db5cdc3b4bb5.jpg",
+              "title": "AI-Powered Delivery Platform | FarEye",
+              "url": "https://fareye.com/?utm_source=paid_display&utm_medium=chatgpt_ads&utm_campaign=amer_brand_kw_aug_2026_Brand_kw_generic&oppref=gAAAAABqgC9onIuv_WXjxbf9Xek8jLLzEEJfZMpsDvIxcT1-VEbiWp9VUF4TmECsJ0fjLMq0sU24VPTbuGAOXbVLGVGd84f6FxHcuVx0jz_EX1LJqYeZkt0w&olref=gAAAAABqgC9orcvrhU-c6mroAXlLtiRhl-KK71OSgCIqg5XvbpqObNplPqnD_ZAN5kj8DzooSK7gjjknuGDtWua6rPaqWRt4MbCWgF8owip3j_SGan6iNhRpEFLCZSMvoDRFvvJ4kCpvySu1PBarOKT0KcwI7CW-KQw"
+            }
+          ],
+          "rendered": true,
+          "visibility": "allowed"
+        }
+      ],
+      "citationPills": [
+        {
+          "citationPillId": 0,
+          "domain": "bodegaaurrera.com.mx",
+          "label": "Matrimoniales en Bodega Aurrera tienda en línea",
+          "position": 1,
+          "type": "groupedWebpage",
+          "url": "https://www.bodegaaurrera.com.mx/browse/colchones-y-blancos/colchones/matrimoniales/265342_265343_265346?utm_source=chatgpt.com"
+        },
+        {
+          "citationPillId": 1,
+          "domain": "sears.com.mx",
+          "label": "Colchones Matrimoniales | Hasta 40% de descuento ✅",
+          "position": 2,
+          "type": "groupedWebpage",
+          "url": "https://www.sears.com.mx/c/colchones/matrimoniales/?utm_source=chatgpt.com"
+        }
+      ],
+      "model": null,
+      "sources": [
+        {
+          "footnote": true,
+          "label": "Matrimoniales en Bodega Aurrera tienda en línea",
+          "position": 1,
+          "url": "https://www.bodegaaurrera.com.mx/browse/colchones-y-blancos/colchones/matrimoniales/265342_265343_265346?utm_source=chatgpt.com"
+        },
+        {
+          "footnote": true,
+          "label": "Colchones Matrimoniales | Hasta 40% de descuento ✅",
+          "position": 2,
+          "url": "https://www.sears.com.mx/c/colchones/matrimoniales/?utm_source=chatgpt.com"
+        }
+      ],
+      "text": "Sí. Revisé opciones que están en oferta actualmente en México. Mis favoritas por relación comodidad/precio son:\nColchón Spring Air Smith★ 4.9 · 32 reseñas$3,499.00 ahora · Bodega Aurrera México y otrosColchón Restonic ortopédico con Pillow Top + 2 almohadas$2,789.00 ahora · Walmart México y otrosColchón Restonic matrimonial Memory Foam Cooling Gel$1,999.00 ahora · Walmart MéxicoColchón matrimonial Spring Air Collection$3,199.00 ahora · Walmart.com.mx y otrosMis 3 recomendaciones\n\nMejor equilibrio:\n\nColchón Spring Air Smith— $3,499. Es de confort medio y tiene buenas valoraciones; Bodega Aurrera lo tiene rebajado de $9,199 a $3,499. \n\n\nMás económico:\n\nColchón Restonic ortopédico con Pillow Top y 2 almohadas— $2,789 en Walmart.\n\nSi prefieres sensación de espuma:\n\nColchón Restonic matrimonial Memory Foam con Cooling— $1,999 en Walmart.\nTambién encontré en Sears un Restonic Nait matrimonial a $2,999, con 43% de descuento, y un Marves Dormez Confort a $3,099 con 65% de descuento. \n\nSi es para dos personas, yo priorizaría el Spring Air Smith o un híbrido/resortes, especialmente si alguno se mueve mucho durante la noche. Si me dices tu presupuesto máximo (por ejemplo, $3,000, $5,000 o $8,000) y si lo prefieres suave, medio o firme, puedo buscarte las 3 mejores ofertas actuales."
+    },
+    "success": true
+  },
+  "started_at": "2026-08-15T09:20:19.995996Z"
+}

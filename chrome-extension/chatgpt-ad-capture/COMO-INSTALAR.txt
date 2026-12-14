@@ -1,0 +1,34 @@
+CreceRank ChatGPT ads — instalar en Chrome
+==========================================
+
+1. Descomprimí este zip. Queda la carpeta chatgpt-ad-capture
+   (adentro tiene que estar manifest.json).
+
+2. Chrome → perfil nuevo (no incógnito) → chrome://extensions
+   → Modo desarrollador (arriba a la derecha) → Cargar descomprimida
+   → elegí la carpeta chatgpt-ad-capture.
+
+3. En ese mismo perfil:
+   - chatgpt.com con cuenta Free o Go (no Plus)
+   - CreceRank admin (mejor crecerank.onrender.com para copiar el token)
+
+4. Token: en CreceRank abrí Testing → Biblioteca de anuncios → Chrome
+   → Copiar token admin.
+   Si esa pestaña aún no está, en la consola (F12):
+   copy(localStorage.getItem('crecerank_access_token'))
+
+5. Click en el icono de la extensión:
+   API: https://crecerank.onrender.com
+   Pegá el token
+   País: ES (si estás en España, sin VPN)
+   Prompts: 5
+   Pausa: 15
+   Guardar → Empezar
+
+Dejá la pestaña de ChatGPT visible. El primer prompt abre un chat;
+el resto siguen en el mismo hilo. Esta versión: cada corrida usa
+prompts que todavía no corriste; Empezar y Recuperar no se pueden a
+la vez; Recuperar solo vuelve a chats donde ya vio ads (no recorre
+todo el historial). Si un ad no trae URL o solo muestra el dominio,
+se guarda igual y este popup te pide el link. Si Recargar no alcanza,
+desinstalá y cargá este zip otra vez.

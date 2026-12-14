@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "CreceRank ChatGPT ads",
+  "version": "0.1.18",
+  "description": "Pega prompts semilla en tu ChatGPT ya logueado, espera, y guarda ads en la biblioteca CreceRank.",
+  "action": {
+    "default_title": "CreceRank ads",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": ["storage", "tabs", "scripting"],
+  "host_permissions": [
+    "https://chatgpt.com/*",
+    "https://chat.openai.com/*",
+    "https://app.crecerank.com/*",
+    "https://crecerank.onrender.com/*",
+    "http://localhost:8000/*",
+    "http://127.0.0.1:8000/*",
+    "http://localhost:5173/*",
+    "http://127.0.0.1:5173/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://chatgpt.com/*", "https://chat.openai.com/*"],
+      "js": ["page-hook.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": ["https://chatgpt.com/*", "https://chat.openai.com/*"],
+      "js": ["extract.js", "prompts.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
