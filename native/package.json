@@ -20,7 +20,7 @@
     "react-native": "0.81.2",
     "react-native-macos": "^0.81.7",
     "react-native-webview": "^13.16.1",
-    "react-native-windows": "^0.81.22"
+    "react-native-windows": "^0.81.45"
   },
   "devDependencies": {
     "@babel/core": "^7.25.2",
