@@ -1,7 +1,7 @@
 import { expect, test } from '@playwright/test'
-import { attachPageScreenshot, captureAuthenticatedPages, login, openLoginPage } from './helpers.js'
+import { attachPageScreenshot, canRunAuthenticatedE2E, captureAuthenticatedPages, login, openLoginPage } from './helpers.js'
 
-test.describe('CreceRank production smoke tests', () => {
+test.describe('CreceRank unauthenticated smoke tests', () => {
   test('login page renders the email sign-in form', async ({ page }, testInfo) => {
     try {
       await openLoginPage(page)
@@ -21,6 +21,11 @@ test.describe('CreceRank production smoke tests', () => {
       throw err
     }
   })
+
+})
+
+test.describe('CreceRank authenticated staging tests', () => {
+  test.skip(!canRunAuthenticatedE2E(), 'Requires an explicit staging or local URL and test credentials outside CI.')
 
   test('authenticated pages load for the Playwright account', async ({ page }, testInfo) => {
     test.setTimeout(300_000)

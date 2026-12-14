@@ -4,8 +4,21 @@ import fs from 'node:fs'
 import { ensureRunId, getRunDir, recordScreenshot, screenshotFileName } from './gallery.js'
 import { AUTH_PAGES } from './pages.js'
 
-const TEST_EMAIL = process.env.E2E_EMAIL || 'playwright@crecerank.com'
-const TEST_PASSWORD = process.env.E2E_PASSWORD || 'playwright@crecerank.com'
+const TEST_EMAIL = process.env.E2E_EMAIL
+const TEST_PASSWORD = process.env.E2E_PASSWORD
+
+export function canRunAuthenticatedE2E() {
+  if (process.env.CI || !TEST_EMAIL?.trim() || !TEST_PASSWORD) return false
+  try {
+    const target = new URL(process.env.E2E_BASE_URL)
+    const host = target.hostname.toLowerCase().replace(/\.$/, '')
+    return ['http:', 'https:'].includes(target.protocol)
+      && !/(^|\.)crecerank\.com$/.test(host)
+      && !['crecerank.onrender.com', 'crecerank-frontend.onrender.com'].includes(host)
+  } catch {
+    return false
+  }
+}
 
 export { AUTH_PAGES }
 
@@ -16,6 +29,9 @@ export async function openLoginPage(page) {
 }
 
 export async function login(page) {
+  if (!canRunAuthenticatedE2E()) {
+    throw new Error('Authenticated E2E requires a local or staging URL and explicit test credentials outside CI.')
+  }
   await page.addInitScript(() => {
     localStorage.setItem('crecerank_locale', 'es')
     localStorage.setItem('crece_onboarding_dashboard_v1', '1')
