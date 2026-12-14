@@ -763,6 +763,7 @@ export default function AdminPilotoMails() {
                                   title={`Mail ${sendDetail.id}`}
                                   className="h-[min(32rem,60vh)] w-full bg-white"
                                   srcDoc={sendDetail.html}
+                                  sandbox=""
                                 />
                               ) : (
                                 <p className="p-4 text-sm text-crece-muted">Sin HTML para este envío.</p>
@@ -909,6 +910,7 @@ export default function AdminPilotoMails() {
                   title="Preview Mail 1"
                   className="h-[min(28rem,55vh)] w-full bg-white"
                   srcDoc={preview.html || ''}
+                  sandbox=""
                 />
               </div>
             </>
